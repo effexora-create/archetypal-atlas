@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 00 · start here · next [01 Working Framework](01%20-%20Working%20Framework.md)
 >
-> Living resource of the Archetypal Work project. Version 3.65, last updated 2026-12-07. About 1,229,000 words across ninety-five parts, 972 indexed entries, and the sixty-four I Ching situations.
+> Living resource of the Archetypal Work project. Version 3.66, last updated 2026-12-07. About 1,231,000 words across ninety-five parts, 972 indexed entries, and the sixty-four I Ching situations.
 
 ---
 
