@@ -1,8 +1,8 @@
 # Layer VIII - Symbols
 
-> Archetypal Atlas · part 120 · [Index](00%20-%20Index%20and%20Map.md) · previous [118 Backgrounds - Eras and the I Ching](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md) · next [121 Symbols - Animals, Continued](121%20-%20Symbols%20-%20Animals%20Continued.md)
+> Archetypal Atlas · part 120 · [Index](00%20-%20Index%20and%20Map.md) · previous [119 Backgrounds - Eras and the I Ching](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md) · next [121 Symbols - Animals, Continued](121%20-%20Symbols%20-%20Animals%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-11-24.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Archetypes that arrive in a concrete body. The behavior of the thing itself carries real information about the archetype. This part holds the layer's opening and the first animals, from the Beaver to the Whale.*
 
@@ -242,5 +242,5 @@ The pheasant is named after a river. Greek *phasianos* is the bird of the Phasis
 
 ---
 
-> Archetypal Atlas · part 120 · [Index](00%20-%20Index%20and%20Map.md) · previous [118 Backgrounds - Eras and the I Ching](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md) · next [121 Symbols - Animals, Continued](121%20-%20Symbols%20-%20Animals%20Continued.md)
+> Archetypal Atlas · part 120 · [Index](00%20-%20Index%20and%20Map.md) · previous [119 Backgrounds - Eras and the I Ching](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md) · next [121 Symbols - Animals, Continued](121%20-%20Symbols%20-%20Animals%20Continued.md)
 >

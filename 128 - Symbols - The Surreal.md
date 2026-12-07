@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 128 · [Index](00%20-%20Index%20and%20Map.md) · previous [127 Symbols - Plants, Continued](127%20-%20Symbols%20-%20Plants%20Continued.md) · next [140 Equivalence Index](140%20-%20Equivalence%20Index.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Layer VIII, section VIII.7 - images whose meaning lies in the rule of reality they break, opened by their two makers, the Surrealist and the Neo-Surrealist.*
 
@@ -110,7 +110,7 @@ In a session the figure shows in a level, funny account of something that should
 **Lines of transformation:** Collision → subtraction is the line from the Surrealist [S]. Found picture → world built by a crowd [E]. Unease → shared form [C]. Underground → institution, when the picture becomes a studio film and a season's style [E]. Deadpan → numbness is the degeneration [C]. Uneasy → homesick, when the empty mall is slowed and longed for, is the turn into the Dreamwave (VI.5) [S].
 
 ### The Faceless
-*Surreal image · kin - the Other, the Persona, and the Shadow (V.1), the Double (seed, V.1), the Doll (VIII.3), the Living Object, and the Headless and the Speaking Head (seeds, VIII.7), the Surrealist (VIII.7), the Algorithm (VI.5), the Egregore (VI.4), the Carefree Dreamer (V.9), FEAR and PANIC/GRIEF (I.2), SURFACE (I.1)*
+*Surreal image · kin - the Other, the Persona, and the Shadow (V.1), the Double (V.1), the Doll (VIII.3), the Living Object, and the Headless and the Speaking Head (seeds, VIII.7), the Surrealist (VIII.7), the Algorithm (VI.5), the Egregore (VI.4), the Carefree Dreamer (V.9), FEAR and PANIC/GRIEF (I.2), SURFACE (I.1)*
 
 A child less than an hour old, who has never seen anything, will turn her head to follow three blots arranged as two above and one below, and will lose interest when the same three blots are turned upside down. Before she knows milk from hunger she knows where to look. A face is the first address anyone has. You go to it to find out whether you are safe, whether you are liked, whether what you just said arrived, and all your life you will check it the way you check a door you have locked. This entry begins with a face that has everything, and closes it.
 
@@ -204,7 +204,7 @@ What makes a glitch hard to bear is that nobody did it. A mind that sees a seam 
 *Imagined:* the doubled line, the stray sentence about the star that arrives a paragraph early, and the stutter, which are the form's own. The history of the word, the election, the star, the misremembered pictures, and the artist's manifesto are reported from the sources.
 
 ### The Phantom
-*Surreal image · kin - the Faceless (VIII.7), the Etheric Template (I.5), the Double (seed, V.1), the Ancestor (V.6), the family roles (V.6), the Digital Echo (VI.5), the Funeral and the Aftermath (VII.6), the Ruins (VII.3), the Exile (VII.5), Thanatos (V.7)*
+*Surreal image · kin - the Faceless (VIII.7), the Etheric Template (I.5), the Double (V.1), the Ancestor (V.6), the family roles (V.6), the Digital Echo (VI.5), the Funeral and the Aftermath (VII.6), the Ruins (VII.3), the Exile (VII.5), Thanatos (V.7)*
 
 #### One
 
@@ -255,7 +255,7 @@ A ghost comes back to a place. A phantom is the place, still set, still aching, 
 *Imagined:* the empty third part and the reader's filling of it, and the soldier's three weeks. The island, the invented officer and the term, the survey of the hospital staff, the extra plate, the analysts' phantom, and the charts' abbreviation are reported from the sources.
 
 ### The Latent Apparition
-*Surreal image · kin - the Glitch, the Faceless, the Phantom, and the Hybrid (VIII.7), the Living Object and the Zone (seeds, VIII.7), the Archetypal Image (VIII.5), the Algorithm, the Assistant, the Avatar, and the Digital Echo (VI.5), the Egregore and the Spirit of the Times (VI.4), the Shadow, the Persona, and the Great Mother (V.1), the Double (seed, V.1), the Mirror (seed, VIII.3), the Surrealist (VIII.7), FEAR and SEEKING (I.2)*
+*Surreal image · kin - the Glitch, the Faceless, the Phantom, and the Hybrid (VIII.7), the Living Object and the Zone (seeds, VIII.7), the Archetypal Image (VIII.5), the Algorithm, the Assistant, the Avatar, and the Digital Echo (VI.5), the Egregore and the Spirit of the Times (VI.4), the Shadow, the Persona, and the Great Mother (V.1), the Double (V.1), the Mirror (seed, VIII.3), the Surrealist (VIII.7), FEAR and SEEKING (I.2)*
 
 #### Seed 1878
 

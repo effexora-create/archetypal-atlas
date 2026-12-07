@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 152 · [Index](00%20-%20Index%20and%20Map.md) · previous [151 Substrate - The Subtle Body, Continued](151%20-%20Substrate%20-%20The%20Subtle%20Body%20Continued.md) · next [153 Substrate - The Subtle Body, Part Four](153%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Four.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Layer I, section I.5 continued - the Throat, the Knees, the Earth Star, and the Etheric Template, which finish the reading of the body from above the head to below the feet, then the thirteen-centre map with the Cheeks and the Chin on the face, the High Heart in the upper chest, and the Navel.*
 
@@ -357,7 +357,7 @@ The far end is another person. The chin that juts at a stranger is the menace th
 *Imagined:* the crossing of the bars as the frame of the body, and the hands that let go between them. The pose and the question of the map, the word for the chin, the kidney's window, the two edges, the boxers' chin, the jungle gym and the falls, the gibbons, the jaw in awe and trance, the chin rest, the violinist's hand, the point under the lip, the lock, and the bones of the ear are reported from the sources.
 
 ### The High Heart
-*Subtle center · kin - the Heart, the Shoulders, the Solar Plexus, the Soul Star, the Chin, the Cheeks, and the Diamond Eye (I.5), the Elbows and the Spleen (I.5), the Throat and the Breasts (I.5), the Lata'if (I.5), the Wind (II.3), the Angel, the Empath, and the Chakra Healer (V.11), the Herald (V.9), the Court (VII.5), the Funeral (Mourning) (VII.6), PANIC/GRIEF and CARE (I.2), Disease avoidance (I.3), the Clavicle Centre (I.5), the Hara (I.5)*
+*Subtle center · kin - the Heart, the Shoulders, the Solar Plexus, the Soul Star, the Chin, the Cheeks, and the Diamond Eye (I.5), the Elbows and the Spleen (I.5), the Throat and the Breasts (I.5), the Lata'if (I.5), the Wind (II.3), the Angel, the Empath, and the Chakra Healer (V.11), the Herald (V.9), the Court (VII.5), the Funeral (Mourning) (VII.6), PANIC/GRIEF and CARE (I.2), Disease avoidance (I.3), the Clavicle Centre (I.5), the Hara (I.5), the Wrists (I.5)*
 
 When the emperor Taizong of Tang asked to read the diary of his activity and repose, the record his court kept of everything he did in a day, his diarist Chu Suiliang refused him. The diarists write down the good and the bad, he said, and no ruler had ever been shown what was written of him. Did he write down the bad as well, the emperor asked. It was his office, Chu answered, and he would not dare to leave it out. A minister standing by said that if Chu left it out, everyone else would write it down anyway.
 

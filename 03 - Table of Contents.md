@@ -6,7 +6,7 @@
 
 *Every archetype in the atlas in one list, part by part and section by section, with each section in its own place and the parts of a section one after another. A name in bold opens its full entry. Under the full entries, the short entries of a section come first, and then the members of its families and the rows of its fixed tables, grouped by the framework or table they come from, each linked to the section where it is described. Seeds are listed in italics, as places held for entries still to be built, and a ground of Layer VII kept to its eleven fields is a seed with a link to its fields. A name written in full somewhere in the atlas is listed only there, in bold, so that each written archetype appears once, and a table row that names a different thing sharing a word keeps its place, PLAY among the affective systems beside Play (līlā), and the Five Phases, shown as phases, beside the elements.*
 
-412 entries under a heading of their own, 329 short entries, family members, and table rows, and 188 seeds.
+424 entries under a heading of their own, 328 short entries, family members, and table rows, and 203 seeds.
 
 Front and back matter - [00 Index and Map](00%20-%20Index%20and%20Map.md) · [01 Working Framework](01%20-%20Working%20Framework.md) · [02 Reading Tools and Method](02%20-%20Reading%20Tools%20and%20Method.md) · [07 Concept Finder](07%20-%20Concept%20Finder.md) · [110 Backgrounds - Theory and Method](110%20-%20Layer%20VII%20-%20Backgrounds%20-%20Theory%20and%20Method.md) · [140 Equivalence Index](140%20-%20Equivalence%20Index.md) · [141 Worked Readings](141%20-%20Worked%20Readings.md) · [142 Corpus Cross-Reference](142%20-%20Corpus%20Cross-Reference.md) · [143 Corpus Cross-Reference, Continued](143%20-%20Corpus%20Cross-Reference%20Continued.md) · [144 Worked Readings, Continued](144%20-%20Worked%20Readings%20Continued.md) · [149 Maintenance and Build Queue](149%20-%20Maintenance%20and%20Build%20Queue.md)
 
@@ -62,35 +62,47 @@ Front and back matter - [00 Index and Map](00%20-%20Index%20and%20Map.md) · [01
 
 ---
 
-## [14 Substrate - The Affective Systems](14%20-%20Substrate%20-%20The%20Affective%20Systems.md)
+## [14 Substrate - Image Schemas, Part Five](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md)
 
-### [I.2 Primary affective systems [E]](14%20-%20Substrate%20-%20The%20Affective%20Systems.md#i2-primary-affective-systems-e)
+### [I.1 Image schemas, part five [E]](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#i1-image-schemas-part-five-e)
 
-- **[SEEKING](14%20-%20Substrate%20-%20The%20Affective%20Systems.md#seeking)**
-- **[RAGE](14%20-%20Substrate%20-%20The%20Affective%20Systems.md#rage)**
-- **[FEAR](14%20-%20Substrate%20-%20The%20Affective%20Systems.md#fear)**
-- **[PLAY](14%20-%20Substrate%20-%20The%20Affective%20Systems.md#play)**
-- **[PANIC/GRIEF](14%20-%20Substrate%20-%20The%20Affective%20Systems.md#panicgrief)**
+- **[MASS-COUNT](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#mass-count)**
+- **[OBJECT](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#object)**
+- **[COLLECTION](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#collection)**
+
+Seeds - *SCALE* · *MATCHING* · *CONTACT*
 
 ---
 
-## [15 Substrate - Affects and Motives](15%20-%20Substrate%20-%20Affects%20and%20Motives.md)
+## [16 Substrate - The Affective Systems](16%20-%20Substrate%20-%20The%20Affective%20Systems.md)
 
-### [I.2 Primary affective systems, continued [E]](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i2-primary-affective-systems-continued-e)
+### [I.2 Primary affective systems [E]](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#i2-primary-affective-systems-e)
 
-- **[CARE](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#care)**
-- **[LUST](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#lust)**
+- **[SEEKING](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#seeking)**
+- **[RAGE](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#rage)**
+- **[FEAR](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#fear)**
+- **[PLAY](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#play)**
+- **[PANIC/GRIEF](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#panicgrief)**
 
-### [I.3 Fundamental social motives [E]](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e)
+---
 
-- **[Self-protection](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#self-protection)**
-- **[Disease avoidance](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#disease-avoidance)**
+## [17 Substrate - Affects and Motives](17%20-%20Substrate%20-%20Affects%20and%20Motives.md)
 
-Social motives - [Affiliation](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Status](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Mate seeking](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Mate retention](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Kin care](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e)
+### [I.2 Primary affective systems, continued [E]](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i2-primary-affective-systems-continued-e)
 
-### [I.4 Elemental forces as a family - the eight trigrams [M]](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
+- **[CARE](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#care)**
+- **[LUST](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#lust)**
 
-Trigrams - [☰ Qian](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☷ Kun](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☳ Zhen](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☵ Kan](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☶ Gen](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☴ Xun](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☲ Li](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☱ Dui](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
+### [I.3 Fundamental social motives [E]](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e)
+
+- **[Self-protection](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#self-protection)**
+- **[Disease avoidance](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#disease-avoidance)**
+
+Social motives - [Affiliation](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Status](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Mate seeking](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Mate retention](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Kin care](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e)
+
+### [I.4 Elemental forces as a family - the eight trigrams [M]](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
+
+Trigrams - [☰ Qian](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☷ Kun](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☳ Zhen](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☵ Kan](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☶ Gen](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☴ Xun](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☲ Li](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☱ Dui](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
 
 ---
 
@@ -167,8 +179,9 @@ Trigrams - [☰ Qian](15%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-ele
 - **[The Clavicle Centre](155%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Six.md#the-clavicle-centre)**
 - **[The Three Channels](155%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Six.md#the-three-channels)**
 - **[The Hara](155%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Six.md#the-hara)**
+- **[The Wrists](155%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Six.md#the-wrists)**
 
-Seeds - *The Inner Ear* · *The Hands* · *The Wrists* · *The Three Cinnabar Fields* · *The Conception Vessel* · *The Five Sheaths and the Aura* · *The Tree on the Body*
+Seeds - *The Inner Ear* · *The Hands* · *The Ankles* · *The Three Cinnabar Fields* · *The Conception Vessel* · *The Five Sheaths and the Aura* · *The Tree on the Body* · *The Vibrational Medicine*
 
 ---
 
@@ -183,7 +196,16 @@ Seeds - *The Inner Ear* · *The Hands* · *The Wrists* · *The Three Cinnabar Fi
 - **[The Saṃskāra](156%20-%20Substrate%20-%20The%20Inner%20Instrument.md#the-saṃskāra)**
 - **[The Atman](156%20-%20Substrate%20-%20The%20Inner%20Instrument.md#the-atman)**
 
-Seeds - *The Witness* · *The Antahkarana*
+---
+
+## [157 Substrate - The Inner Instrument, Continued](157%20-%20Substrate%20-%20The%20Inner%20Instrument%20Continued.md)
+
+### [I.6 The inner instrument, continued [M/P/E]](157%20-%20Substrate%20-%20The%20Inner%20Instrument%20Continued.md#i6-the-inner-instrument-continued-mpe)
+
+- **[The Kama-Manas](157%20-%20Substrate%20-%20The%20Inner%20Instrument%20Continued.md#the-kama-manas)**
+- **[The Antahkarana](157%20-%20Substrate%20-%20The%20Inner%20Instrument%20Continued.md#the-antahkarana)**
+
+Seeds - *The Witness*
 
 ---
 
@@ -244,10 +266,10 @@ Seeds - *The Lunar Mansions*
 
 - **[Pisces](22%20-%20Principles%20-%20The%20Zodiac.md#pisces)**
 - **[Aries](22%20-%20Principles%20-%20The%20Zodiac.md#aries)**
+- **[Taurus](22%20-%20Principles%20-%20The%20Zodiac.md#taurus)**
 - **[Gemini](22%20-%20Principles%20-%20The%20Zodiac.md#gemini)**
 - **[Cancer](22%20-%20Principles%20-%20The%20Zodiac.md#cancer)**
 - **[Virgo](22%20-%20Principles%20-%20The%20Zodiac.md#virgo)**
-- **[Libra](22%20-%20Principles%20-%20The%20Zodiac.md#libra)**
 
 ---
 
@@ -255,22 +277,30 @@ Seeds - *The Lunar Mansions*
 
 ### [II.4 The zodiac (true sidereal), continued [E/M/P]](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#ii4-the-zodiac-true-sidereal-continued-emp)
 
+- **[Libra](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#libra)**
 - **[Scorpius](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#scorpius)**
 - **[Ophiuchus](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#ophiuchus)**
 - **[Capricornus](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#capricornus)**
 - **[Aquarius](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#aquarius)**
-- **[Orion](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#orion)**
-
-Seeds - *Taurus* · *Leo* · *Sagittarius* · *Antares* · *Andromeda* · *Cetus* · *Cassiopeia*
 
 ---
 
-## [24 Principles - The Houses](24%20-%20Principles%20-%20The%20Houses.md)
+## [24 Principles - The Zodiac, Part Three](24%20-%20Principles%20-%20The%20Zodiac%20Part%20Three.md)
 
-### [II.5 The houses [P/M/E]](24%20-%20Principles%20-%20The%20Houses.md#ii5-the-houses-pme)
+### [II.4 The zodiac (true sidereal), part three [E/M/P]](24%20-%20Principles%20-%20The%20Zodiac%20Part%20Three.md#ii4-the-zodiac-true-sidereal-part-three-emp)
 
-- **[The 2nd House](24%20-%20Principles%20-%20The%20Houses.md#the-2nd-house)**
-- **[The 10th House](24%20-%20Principles%20-%20The%20Houses.md#the-10th-house)**
+- **[Orion](24%20-%20Principles%20-%20The%20Zodiac%20Part%20Three.md#orion)**
+
+Seeds - *Leo* · *Sagittarius* · *Antares* · *Andromeda* · *Cetus* · *Cassiopeia*
+
+---
+
+## [25 Principles - The Houses](25%20-%20Principles%20-%20The%20Houses.md)
+
+### [II.5 The houses [P/M/E]](25%20-%20Principles%20-%20The%20Houses.md#ii5-the-houses-pme)
+
+- **[The 2nd House](25%20-%20Principles%20-%20The%20Houses.md#the-2nd-house)**
+- **[The 10th House](25%20-%20Principles%20-%20The%20Houses.md#the-10th-house)**
 
 Seeds - *The 1st House* · *The 3rd House* · *The 4th House* · *The 5th House* · *The 6th House* · *The 7th House* · *The 8th House* · *The 9th House* · *The 11th House* · *The 12th House*
 
@@ -286,6 +316,8 @@ Seeds - *The 1st House* · *The 3rd House* · *The 4th House* · *The 5th House*
 
 Short entries - [Separation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Liminality](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Incorporation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc)
 
+Seeds - *The Self-Initiation*
+
 ---
 
 ## [31 Processes - Alchemical Operations](31%20-%20Processes%20-%20Alchemical%20Operations.md)
@@ -295,11 +327,10 @@ Short entries - [Separation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-
 - **[The Nigredo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-nigredo)**
 - **[The Cauda Pavonis](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-cauda-pavonis)**
 - **[The Albedo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-albedo)**
+- **[The Citrinitas](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-citrinitas)**
 - **[The Rubedo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-rubedo)**
 
 Short entries - [Calcinatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Solutio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Coagulatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Sublimatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Mortificatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Separatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Coniunctio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [The color stages](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c)
-
-Colour stages - [Citrinitas](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c)
 
 Seeds - *Fermentatio, Multiplicatio, and Projectio* · *Circulatio*
 
@@ -386,6 +417,8 @@ Short entries - [Hero's Journey](35%20-%20Processes%20-%20Narrative%20Arcs%20and
 
 Plotkin's stages - [Innocent in the Nest](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp) · [Explorer in the Garden](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp) · [Soul Apprentice at the Wellspring](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp) · [Master in the Grove of Elders](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp) · [Sage in the Mountain Cave](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp)
 
+Seeds - *The Healing Process*
+
 ---
 
 ## [38 Processes - The Major Arcana and the Clocks of a Life](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md)
@@ -447,7 +480,7 @@ Seeds - *The Zero-Point Field*
 
 Short entries - [Smith](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Logos and Word](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Breath](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Diver](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Sacrificed One](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Fire-thief](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Trickster as culture-bringer](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Muse](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Midwife](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Gardener](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Destroyer-Renewer](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Divine Twins](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m)
 
-Seeds - *The Bricoleur* · *The Artificer*
+Seeds - *The Bricoleur* · *The Artificer* · *The Builder*
 
 ---
 
@@ -506,8 +539,7 @@ Short entries - [Wise Old Man and Wise Old Woman](51%20-%20Figures%20-%20The%20J
 - **[Puer and Puella Aeternus](52%20-%20Figures%20-%20The%20Jungian%20Core%20Part%20Three.md#puer-and-puella-aeternus)**
 - **[The Senex](52%20-%20Figures%20-%20The%20Jungian%20Core%20Part%20Three.md#the-senex)**
 - **[The Precocious Child](52%20-%20Figures%20-%20The%20Jungian%20Core%20Part%20Three.md#the-precocious-child)**
-
-Seeds - *The Double*
+- **[The Double](52%20-%20Figures%20-%20The%20Jungian%20Core%20Part%20Three.md#the-double)**
 
 ---
 
@@ -759,7 +791,7 @@ Short entries - [The Damsel](73%20-%20Figures%20-%20The%20Classical%20Cast%20Par
 - **[The Workaholic](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-workaholic)**
 - **[The Teacher and the Student](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-teacher-and-the-student)**
 
-Seeds - *The Martyr* · *The Hermit* · *The Servant* · *The Judge* · *The Priest and Priestess* · *The Visionary* · *The Vampire* · *The Thief* · *The Devil* · *The Knight* · *The Technician* · *The Ninja* · *The Miser* · *The Seducer* · *The Avenger*
+Seeds - *The Martyr* · *The Hermit* · *The Servant* · *The Judge* · *The Priest and Priestess* · *The Visionary* · *The Vampire* · *The Thief* · *The Devil* · *The Knight* · *The Technician* · *The Ninja* · *The Quantum Physicist* · *The Ecologist* · *The Zootechnician* · *The Dog Breeder* · *The Miser* · *The Seducer* · *The Avenger*
 
 ---
 
@@ -820,7 +852,15 @@ Seeds - *The Martyr* · *The Hermit* · *The Servant* · *The Judge* · *The Pri
 - **[The Djinn](83%20-%20Figures%20-%20Subtle%20Practice%20Part%20Four.md#the-djinn)**
 - **[The Jnani](83%20-%20Figures%20-%20Subtle%20Practice%20Part%20Four.md#the-jnani)**
 
-Seeds - *The Dowser* · *The Constellator* · *The Ascended Master* · *The Faux Psychic* · *The Higher Self* · *The Intuitive Healer*
+---
+
+## [84 Figures - Subtle Practice, Part Five](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md)
+
+### [V.11 Figures of subtle practice, part five [M/P/E]](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md#v11-figures-of-subtle-practice-part-five-mpe)
+
+- **[The Herbalist](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md#the-herbalist)**
+
+Seeds - *The Dowser* · *The Constellator* · *The Ascended Master* · *The Faux Psychic* · *The Higher Self* · *The Intuitive Healer* · *The Astrologer* · *The Acupuncturist* · *The Reiki Healer* · *The Reiki Master* · *The Hypnotherapist* · *The Aromatherapist*
 
 ---
 
@@ -833,7 +873,7 @@ Seeds - *The Dowser* · *The Constellator* · *The Ascended Master* · *The Faux
 - **[Saudade](100%20-%20Layer%20VI%20-%20Collective%20and%20Systemic.md#saudade)**
 - **[Jeong](100%20-%20Layer%20VI%20-%20Collective%20and%20Systemic.md#jeong)**
 
-Seeds - *Amae* · *Sisu*
+Seeds - *Amae* · *Sisu* · *Nostalgia*
 
 ---
 
@@ -989,52 +1029,62 @@ Seeds - *[The Hearth (Home)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20
 - **[The Birth](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-birth)**
 - **[The Funeral (Mourning)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-funeral-mourning)**
 - **[The Vigil](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-vigil)**
-- **[The Betrayal](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-betrayal)**
 
-Seeds - *[The Defeat](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-defeat)* · *[The Siege](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-siege)* · *[The Harvest](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-harvest)* · *[The Famine (Drought)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-famine-drought)* · *[The Flood](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-flood)* · *[The Wildfire](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-wildfire)* · *[The Storm](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-storm)* · *[The Calm (Doldrums)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-calm-doldrums)* · *[The Feast](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-feast)* · *[The Wedding (Union)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-wedding-union)* · *[The Coronation (Ascent to Authority)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-coronation-ascent-to-authority)* · *[The Exodus](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-exodus)* · *[The Homecoming](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-homecoming)* · *[The Trial (Judgment)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-trial-judgment)* · *[The Contest (Tournament)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-contest-tournament)* · *[The Plague (Contagion)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-plague-contagion)* · *[The Windfall](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-windfall)* · *[The Reckoning](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-reckoning)* · *[The Revolution (Uprising)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-revolution-uprising)* · *[The Truce](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-truce)* · *[The Long Winter](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-long-winter)* · *[The Thaw](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-thaw)* · *[The Golden Age (a personal peak)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-golden-age-a-personal-peak)* · *[The Aftermath](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-aftermath)* · *The Diagnosis*
-
----
-
-## [117 Backgrounds - Seasons and Weather](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md)
-
-### [VII.7 Seasons, phases, and times of day](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
-
-- **[The Night](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-night)**
-
-Short entries - [Frye's four seasonal mythoi](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [The Five Phases (Wu Xing)](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [The times of day](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [The phases of the moon](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
-
-Seasons - [Spring](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Summer](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Autumn](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Winter](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
-
-Five Phases - [Wood phase](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Fire phase](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Earth phase](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Metal phase](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Water phase](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
-
-Times of day - [Dawn](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Morning](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Noon](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Afternoon](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Dusk](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Midnight](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Before dawn](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
-
-Phases of the moon - [New moon](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Waxing moon](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Full moon](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Waning moon](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Dark moon](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
-
-### [VII.8 Weather [M/C]](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc)
-
-- **[The Aurora](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-aurora)**
-- **[The Eclipse](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-eclipse)**
-- **[The Rainbow](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-rainbow)**
-
-Weather - [Fog](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Rain](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Heat](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Frost](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Clear sky](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Snow](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Thunder and lightning](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc)
+Seeds - *[The Defeat](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-defeat)* · *[The Siege](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-siege)* · *[The Harvest](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-harvest)* · *[The Famine (Drought)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-famine-drought)* · *[The Flood](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-flood)* · *[The Wildfire](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-wildfire)* · *[The Storm](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-storm)* · *[The Calm (Doldrums)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-calm-doldrums)* · *[The Feast](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-feast)* · *[The Wedding (Union)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-wedding-union)* · *[The Coronation (Ascent to Authority)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-coronation-ascent-to-authority)* · *[The Exodus](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-exodus)* · *[The Homecoming](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-homecoming)* · *[The Trial (Judgment)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-trial-judgment)* · *[The Contest (Tournament)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-contest-tournament)* · *[The Plague (Contagion)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-plague-contagion)* · *[The Windfall](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-windfall)* · *[The Reckoning](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-reckoning)* · *[The Revolution (Uprising)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-revolution-uprising)* · *[The Truce](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-truce)*
 
 ---
 
-## [118 Backgrounds - Eras and the I Ching](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md)
+## [117 Backgrounds - Events and Conditions, Continued](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md)
 
-### [VII.9 Collective eras [M/P/E]](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe)
+### [VII.6 Events and conditions, continued [M/C]](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#vii6-events-and-conditions-continued-mc)
 
-- **[The Apocalypse](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#the-apocalypse)**
-- **[The Crisis](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#the-crisis)**
+- **[The Golden Age (a personal peak)](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-golden-age-a-personal-peak)**
+- **[The Betrayal](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-betrayal)**
 
-Short entries - [The mythic ages](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [The four turnings](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Integrative and disintegrative phases](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [The Interregnum](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Acceleration](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Renaissance](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe)
+Seeds - *[The Long Winter](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-long-winter)* · *[The Thaw](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-thaw)* · *[The Aftermath](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-aftermath)* · *The Diagnosis* · *The Conundrum*
 
-Collective eras - [Golden, Silver, Bronze, Heroic, and Iron ages](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Yugas](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [High](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Awakening](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Unraveling](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe)
+---
 
-### [VII.10 The sixty-four situations of the I Ching [M]](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m)
+## [118 Backgrounds - Seasons and Weather](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md)
 
-I Ching situations - [1 The Creative](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [2 The Receptive](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [3 Difficulty at the Beginning](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [4 Youthful Folly](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [5 Waiting (Nourishment)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [6 Conflict](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [7 The Army](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [8 Holding Together (Union)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [9 The Taming Power of the Small](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [10 Treading (Conduct)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [11 Peace](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [12 Standstill (Stagnation)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [13 Fellowship with Men](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [14 Possession in Great Measure](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [15 Modesty](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [16 Enthusiasm](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [17 Following](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [18 Work on What Has Been Spoiled](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [19 Approach](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [20 Contemplation (View)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [21 Biting Through](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [22 Grace](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [23 Splitting Apart](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [24 Return (The Turning Point)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [25 Innocence (The Unexpected)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [26 The Taming Power of the Great](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [27 The Corners of the Mouth (Providing Nourishment)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [28 Preponderance of the Great](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [29 The Abysmal (Water)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [30 The Clinging, Fire](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [31 Influence (Wooing)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [32 Duration](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [33 Retreat](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [34 The Power of the Great](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [35 Progress](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [36 Darkening of the Light](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [37 The Family](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [38 Opposition](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [39 Obstruction](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [40 Deliverance](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [41 Decrease](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [42 Increase](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [43 Break-through (Resoluteness)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [44 Coming to Meet](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [45 Gathering Together (Massing)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [46 Pushing Upward](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [47 Oppression (Exhaustion)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [48 The Well](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [49 Revolution (Molting)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [50 The Caldron](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [51 The Arousing (Shock, Thunder)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [52 Keeping Still, Mountain](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [53 Development (Gradual Progress)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [54 The Marrying Maiden](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [55 Abundance (Fullness)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [56 The Wanderer](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [57 The Gentle (Wind)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [58 The Joyous, Lake](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [59 Dispersion (Dissolution)](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [60 Limitation](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [61 Inner Truth](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [62 Preponderance of the Small](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [63 After Completion](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [64 Before Completion](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m)
+### [VII.7 Seasons, phases, and times of day](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
+
+- **[The Night](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-night)**
+
+Short entries - [Frye's four seasonal mythoi](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [The Five Phases (Wu Xing)](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [The times of day](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [The phases of the moon](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
+
+Seasons - [Spring](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Summer](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Autumn](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Winter](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
+
+Five Phases - [Wood phase](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Fire phase](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Earth phase](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Metal phase](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Water phase](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
+
+Times of day - [Dawn](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Morning](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Noon](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Afternoon](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Dusk](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Midnight](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Before dawn](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
+
+Phases of the moon - [New moon](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Waxing moon](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Full moon](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Waning moon](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day) · [Dark moon](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii7-seasons-phases-and-times-of-day)
+
+### [VII.8 Weather [M/C]](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc)
+
+- **[The Aurora](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-aurora)**
+- **[The Eclipse](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-eclipse)**
+- **[The Rainbow](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-rainbow)**
+
+Weather - [Fog](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Rain](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Heat](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Frost](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Clear sky](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Snow](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc) · [Thunder and lightning](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weather-mc)
+
+---
+
+## [119 Backgrounds - Eras and the I Ching](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md)
+
+### [VII.9 Collective eras [M/P/E]](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe)
+
+- **[The Apocalypse](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#the-apocalypse)**
+- **[The Crisis](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#the-crisis)**
+
+Short entries - [The mythic ages](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [The four turnings](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Integrative and disintegrative phases](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [The Interregnum](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Acceleration](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Renaissance](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe)
+
+Collective eras - [Golden, Silver, Bronze, Heroic, and Iron ages](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Yugas](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [High](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Awakening](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Unraveling](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe)
+
+### [VII.10 The sixty-four situations of the I Ching [M]](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m)
+
+I Ching situations - [1 The Creative](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [2 The Receptive](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [3 Difficulty at the Beginning](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [4 Youthful Folly](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [5 Waiting (Nourishment)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [6 Conflict](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [7 The Army](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [8 Holding Together (Union)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [9 The Taming Power of the Small](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [10 Treading (Conduct)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [11 Peace](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [12 Standstill (Stagnation)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [13 Fellowship with Men](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [14 Possession in Great Measure](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [15 Modesty](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [16 Enthusiasm](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [17 Following](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [18 Work on What Has Been Spoiled](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [19 Approach](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [20 Contemplation (View)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [21 Biting Through](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [22 Grace](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [23 Splitting Apart](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [24 Return (The Turning Point)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [25 Innocence (The Unexpected)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [26 The Taming Power of the Great](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [27 The Corners of the Mouth (Providing Nourishment)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [28 Preponderance of the Great](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [29 The Abysmal (Water)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [30 The Clinging, Fire](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [31 Influence (Wooing)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [32 Duration](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [33 Retreat](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [34 The Power of the Great](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [35 Progress](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [36 Darkening of the Light](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [37 The Family](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [38 Opposition](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [39 Obstruction](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [40 Deliverance](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [41 Decrease](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [42 Increase](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [43 Break-through (Resoluteness)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [44 Coming to Meet](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [45 Gathering Together (Massing)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [46 Pushing Upward](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [47 Oppression (Exhaustion)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [48 The Well](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [49 Revolution (Molting)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [50 The Caldron](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [51 The Arousing (Shock, Thunder)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [52 Keeping Still, Mountain](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [53 Development (Gradual Progress)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [54 The Marrying Maiden](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [55 Abundance (Fullness)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [56 The Wanderer](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [57 The Gentle (Wind)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [58 The Joyous, Lake](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [59 Dispersion (Dissolution)](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [60 Limitation](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [61 Inner Truth](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [62 Preponderance of the Small](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [63 After Completion](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m) · [64 Before Completion](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m)
 
 ---
 
@@ -1078,7 +1128,7 @@ Images of the Hornet - [Autumn hornet](120%20-%20Layer%20VIII%20-%20Symbols.md#v
 - **[The Puma](122%20-%20Symbols%20-%20Animals%20Part%20Four.md#the-puma)**
 - **[The Ibis](122%20-%20Symbols%20-%20Animals%20Part%20Four.md#the-ibis)**
 
-Seeds - *The Serpent* · *The Wolf* · *The Eagle* · *The Raven* · *The Spider* · *The Butterfly* · *The Bee* · *The Horse* · *The Stag* · *The Fox* · *The Hare* · *The Frog* · *The Turtle* · *The Dragon* · *The Phoenix* · *The Unicorn* · *The Peacock* · *The Beetle*
+Seeds - *The Serpent* · *The Wolf* · *The Eagle* · *The Raven* · *The Spider* · *The Butterfly* · *The Bee* · *The Horse* · *The Stag* · *The Fox* · *The Hare* · *The Frog* · *The Turtle* · *The Dragon* · *The Phoenix* · *The Unicorn* · *The Peacock* · *The Beetle* · *The Alpaca*
 
 ---
 
@@ -1145,8 +1195,9 @@ Seeds - *The Knot* · *The Cross* · *The Black Hole*
 - **[The Pomegranate](127%20-%20Symbols%20-%20Plants%20Continued.md#the-pomegranate)**
 - **[The Cannabis](127%20-%20Symbols%20-%20Plants%20Continued.md#the-cannabis)**
 - **[The Peyote](127%20-%20Symbols%20-%20Plants%20Continued.md#the-peyote)**
+- **[The Amaranth](127%20-%20Symbols%20-%20Plants%20Continued.md#the-amaranth)**
 
-Seeds - *The World Tree* · *The Oak* · *The Birch* · *The Linden* · *The Rose* · *The Palm Tree* · *The Vanilla* · *The Turmeric* · *The Amaranth* · *The Aloe Vera* · *The Mint* · *The Comfrey*
+Seeds - *The World Tree* · *The Oak* · *The Birch* · *The Linden* · *The Rose* · *The Palm Tree* · *The Vanilla* · *The Turmeric* · *The Aloe Vera* · *The Mint* · *The Comfrey*
 
 ---
 

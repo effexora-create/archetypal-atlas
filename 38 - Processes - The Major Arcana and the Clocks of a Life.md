@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 38 · [Index](00%20-%20Index%20and%20Map.md) · previous [37 Processes - Journey Templates, Part Three](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md) · next [40 Layer IV - Creation](40%20-%20Layer%20IV%20-%20Creation.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-11-26.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Layer III, sections III.8 and III.9 - the Major Arcana as a developmental sequence with the World, and the clocks of a life with Kairos, the Planetary Returns, and the Karma, with Death and Justice as seeds of the Arcana*
 
@@ -76,7 +76,7 @@ And in Polish the dead do not end either. They go down from this world, *schodz�
 The other families of this layer say how a life moves between archetypes, and this one says when. Two kinds of time meet in it, the cycle that comes round on schedule and can be counted ahead, and the moment that comes once and has to be recognized as it passes. A reading that places someone inside a process needs both to say whether the person stands early, late, or on time. The age-linked stages of developmental psychology and the timing of the rites belong here as it grows.
 
 ### Kairos
-*Clock of a life · kin - the Planetary Returns (III.9), the Ego-Self Axis Cycle (III.3), Rebirth (III.7), Saturn, Mercury, and Jupiter (II.1), the Trickster (V.1), the Gambler and the Entrepreneur (V.9), the Weaver (IV.2), the Windfall and the Trial (Judgment) (VII.6), the Crossroads and the Threshold (Door, Gate) (VII.4), the Hourglass, the Arrow, and the Thread (seeds, VIII.3), the Glitch (VIII.7), the Allotment (V.1), SEEKING and FEAR (I.2), the Clavicle Centre (I.5), the Metanoia (III.7), the Karma (III.9), the 10th House (II.5)*
+*Clock of a life · kin - the Planetary Returns (III.9), the Ego-Self Axis Cycle (III.3), Rebirth (III.7), Saturn, Mercury, and Jupiter (II.1), the Trickster (V.1), the Gambler and the Entrepreneur (V.9), the Weaver (IV.2), the Windfall and the Trial (Judgment) (VII.6), the Crossroads and the Threshold (Door, Gate) (VII.4), the Hourglass, the Arrow, and the Thread (seeds, VIII.3), the Glitch (VIII.7), the Allotment (V.1), SEEKING and FEAR (I.2), the Clavicle Centre (I.5), the Metanoia (III.7), the Karma (III.9), the 10th House (II.5), the Golden Age (a personal peak) (VII.6)*
 
 #### The bow
 

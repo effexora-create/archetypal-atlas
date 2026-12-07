@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 114 · [Index](00%20-%20Index%20and%20Map.md) · previous [113 Backgrounds - Thresholds and Passages](113%20-%20Backgrounds%20-%20Thresholds%20and%20Passages.md) · next [115 Backgrounds - Social and Built Grounds, Continued](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-11-25.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Layer VII, section VII.5 - communities, institutions, houses, and the places people build or gather in, continued in part 115.*
 
@@ -13,7 +13,7 @@
 ## VII.5 Social and built grounds [C/M]
 
 ### The Community
-*Social ground · kin - the Hearth, the Court, the City, the Inn, the Carnival, and the Bathhouse (VII.5), the Feast and the Funeral (VII.6), the Spirit of the Times and the Egregore (VI.4), the Beaver and the Hornet (VIII.1), the Boiler Room (VII.5), the Cemetery (VII.5)*
+*Social ground · kin - the Hearth, the Court, the City, the Inn, the Carnival, and the Bathhouse (VII.5), the Feast and the Funeral (VII.6), the Spirit of the Times and the Egregore (VI.4), the Beaver and the Hornet (VIII.1), the Boiler Room (VII.5), the Cemetery (VII.5), COLLECTION (I.1)*
 
 It begins with a call. A roof has to go up before the rain, a field has to be reaped before the weather turns, the potatoes have to be out of the ground faster than one household can dig, and so a family in a Polish village sends word round and calls a *tłoka*. Then the ground shows itself in the only way it can, by who comes. The neighbours arrive with their own tools, work all day for nothing, and in the evening sit at the table of the house that called them, eat, drink, and often dance. The custom ran under related names from the Baltic to the Black Sea, *talka*, *toloka*, *talkoot*, and an ethnographer of the late nineteenth century noticed that whatever the work, it always ended in a feast. The Community is the ground made of the answer to a call. Southern Africa puts its law into one sentence, *umuntu ngumuntu ngabantu*, a person is a person through other persons, and the ground holds together by the same thing it produces, which is belonging.
 
@@ -158,7 +158,7 @@ The rooms that could be measured come to a hundred and fifteen square metres on 
 *Imagined:* the square house and its measurements, the tour, and the door in the hall at the end. The dream, the father's lecture, the tale, the widow's house, the memory palace, the novel, the photograph, and the pit are reported.
 
 ### The City
-*Social ground · kin - the Community, the Marketplace, the Court, the Temple, the Hearth, the Exile, and the Prison (VII.5), the Threshold, the Crossroads, and the Labyrinth (VII.4), the Ruins and the Island (VII.3), the Plague, the Siege, and the Flood (VII.6), the Apocalypse (VII.9), the Egregore and the Spirit of the Times (VI.4), the Cemetery (VII.5)*
+*Social ground · kin - the Community, the Marketplace, the Court, the Temple, the Hearth, the Exile, and the Prison (VII.5), the Threshold, the Crossroads, and the Labyrinth (VII.4), the Ruins and the Island (VII.3), the Plague, the Siege, and the Flood (VII.6), the Apocalypse (VII.9), the Egregore and the Spirit of the Times (VI.4), the Cemetery (VII.5), MASS-COUNT (I.1)*
 
 When Romulus founded Rome, Plutarch says, he yoked a bull and a cow to a plough with a bronze share and cut a deep furrow around the line of the walls, and wherever a gate was to stand the men lifted the plough and carried it over the gap. That is why the Romans held the whole wall sacred except the gates. If the gates were holy too, Plutarch explains, the city could not without sacrilege bring in what it needs and carry out what is unclean (*Romulus* 11). The holiness of the city has gaps cut in it on purpose. Remus jumped over the furrow in mockery, the story goes on, and was killed for it, the first person to cross the line where no gate was. The City is the principle of the permeable enclosure, a wall that makes density possible and gates that keep it alive, a place where many lives are held close enough to multiply one another, and where everything turns on what may pass in and out, and on what terms.
 
@@ -299,7 +299,7 @@ A reader meets the City when an asker lives among many, in sentences such as "th
 - *Mistaken for* - the Prison, once the work has stopped being chosen
 
 ### The Laboratory
-*Built ground · kin - the Workshop (Forge), the School, and the Library and the Museum (VII.5), the Island (VII.3), the alchemical operations (III.2), Mercury (II.1), the Magician (V.2), the Scientist (V.9), the Boiler Room (VII.5), the Wizard (V.9)*
+*Built ground · kin - the Workshop (Forge), the School, and the Library and the Museum (VII.5), the Island (VII.3), the alchemical operations (III.2), Mercury (II.1), the Magician (V.2), the Scientist (V.9), the Boiler Room (VII.5), the Wizard (V.9), the Herbalist (V.11)*
 
 Some stretches of a life are for finding out. A person takes a year to see whether they can live alone, tries a practice for ninety days and writes down what happens, sets up a business small enough to fail, moves in with someone on the understanding that it is a trial, stops drinking for a month to see who they are without it. Something is set apart from the rest of life on purpose, a few conditions are fixed, the rest is held steady, and the person watches what happens and keeps a record. That is the Laboratory as a ground, a sealed place where conditions are set deliberately so that something can show what it does, entered with a question, run in repetitions, and the one ground on which a failure counts as a result.
 

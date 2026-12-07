@@ -3,8 +3,13 @@
 The project's search cannot follow links, so the mirror holds each part with
 the targets of its links between parts removed and the link words kept:
 "[the Whale](121%20-%20Symbols%20-%20Animals%20Continued.md#the-whale)"
-becomes "the Whale". Nothing else in a part changes. The folder keeps the
-full parts and stays the source of truth.
+becomes "the Whale". Since v3.65 the copy is a card copy. In the parts of the
+layers (10 to 139 and 150 to 159) every entry that has a card keeps its
+heading, its kin line, its eleven fields if it is a ground, the paragraph that
+says what it speaks in, and its card, and its body is left to the full part,
+which the repository effexora-create/archetypal-atlas holds. Seeds, short
+entries, tables, section openings, and the front matter and reference parts
+stay whole. The folder keeps the full parts and stays the source of truth.
 
 Commands (run from anywhere; paths may be relative):
 
@@ -79,9 +84,44 @@ def read(path):
         return fh.read()
 
 
+REPO = "effexora-create/archetypal-atlas"
+
+
+def cards(text, name):
+    num = int(name.split(" ")[0])
+    if not (10 <= num < 140 or 150 <= num < 160):
+        return text
+    segs = re.split(r"(?m)^(?=#{2,3} )", text)
+    out = []
+    for seg in segs:
+        if not seg.startswith("### ") or "**Core principle:**" not in seg:
+            out.append(seg)
+            continue
+        lines = seg.split("\n")
+        head = [lines[0]]
+        rest = "\n".join(lines[1:]).lstrip("\n")
+        if rest.startswith("*"):
+            kin, _, rest = rest.partition("\n")
+            head += [kin]
+        core = rest.index("**Core principle:**")
+        body, card = rest[:core], rest[core:]
+        keep = []
+        f = body.find("#### The ground in eleven fields")
+        if f >= 0:
+            e = body.find("#### The six fields", f)
+            keep.append(body[f:e if e >= 0 else len(body)].strip())
+        speech = [p for p in body.split("\n\n") if " speaks in " in p or " speak in " in p]
+        if speech:
+            keep.append(speech[0].strip())
+        note = ("*The body of this entry stands in the full part, " + name + ", in the folder and in the repository " + REPO + ".*")
+        out.append("\n".join(head) + "\n\n" + note + "\n\n" + ("\n\n".join(keep) + "\n\n" if keep else "") + card.rstrip("\n") + "\n\n")
+    return "".join(out)
+
+
 def lean_bytes(path):
     raw = read(path)
     text, n = strip_links(raw.decode("utf-8"))
+    text = cards(text, os.path.basename(path))
     return raw, text.encode("utf-8"), n
 
 

@@ -1,10 +1,10 @@
 # Backgrounds - Events and Conditions
 
-> Archetypal Atlas · part 116 · [Index](00%20-%20Index%20and%20Map.md) · previous [115 Backgrounds - Social and Built Grounds, Continued](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md) · next [117 Backgrounds - Seasons and Weather](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md)
+> Archetypal Atlas · part 116 · [Index](00%20-%20Index%20and%20Map.md) · previous [115 Backgrounds - Social and Built Grounds, Continued](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md) · next [117 Backgrounds - Events and Conditions, Continued](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-11-27.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
-*Layer VII, section VII.6 - grounds defined by something happening, from the Victory to the Aftermath.*
+*Layer VII, section VII.6 - grounds defined by something happening, from the Victory to the Vigil. The section continues in part 117.*
 
 ---
 
@@ -117,7 +117,7 @@ The ground speaks in we did it, I finally won, they can't touch me now, I proved
 - *Mistaken for* - the Windfall, which was never sown
 
 ### The Abundance
-*Event ground · kin - the Harvest, the Windfall, the Feast, the Golden Age, and the Victory (VII.6), the Jungle (VII.3), Jupiter (II.1), the Mushroom (VIII.2), hexagram 55 (VII.10), the Carefree Dreamer (V.9), FULL-EMPTY (I.1), the Elysian Fields (VII.3), the 2nd House (II.5), the White Hole (VIII.4)*
+*Event ground · kin - the Harvest, the Windfall, the Feast, the Golden Age, and the Victory (VII.6), the Jungle (VII.3), Jupiter (II.1), the Mushroom (VIII.2), hexagram 55 (VII.10), the Carefree Dreamer (V.9), FULL-EMPTY (I.1), the Elysian Fields (VII.3), the 2nd House (II.5), the White Hole (VIII.4), the Golden Age (a personal peak) (VII.6)*
 
 A new clay pot, new rice, milk, a fire at the front door. They wait.
 
@@ -330,7 +330,7 @@ In a reading the Birth is the ground of a phase in which something is being born
 - *Mistaken for* - the lesser coniunctio (III.2), a fusion that will have to separate again
 
 ### The Funeral (Mourning)
-*Event ground · kin - the Birth, the Vigil, the Wedding (Union), the Homecoming, and the Long Winter (VII.6), the Waiting Room (Limbo) and the Hearth (Home) (VII.5), the Cemetery (VII.5), the Sanzu River (VII.4), the Threshold (Door, Gate) (seed, VII.4), the Underworld (VII.3), the Night (VII.7), the Ancestor (V.6), the Psychopomp (V.11), Demeter and Persephone (V.3), the Orphan (V.9), the Digital Echo (VI.5), Han and Żal (VI.1), the Initiation (III.1), the Descent (III.7), PANIC/GRIEF and CARE (I.2), Kin care (I.3), LINK and CYCLE (I.1), Saturn and the Moon (II.1), the Earth and the Water (II.3), the Owl and the Stork (VIII.1), the Necromancer (V.11), the Nigredo (III.2), PROCESS (I.1), the Cannabis (VIII.6)*
+*Event ground · kin - the Birth, the Vigil, the Wedding (Union), the Homecoming, and the Long Winter (VII.6), the Waiting Room (Limbo) and the Hearth (Home) (VII.5), the Cemetery (VII.5), the Sanzu River (VII.4), the Threshold (Door, Gate) (seed, VII.4), the Underworld (VII.3), the Night (VII.7), the Ancestor (V.6), the Psychopomp (V.11), Demeter and Persephone (V.3), the Orphan (V.9), the Digital Echo (VI.5), Han and Żal (VI.1), the Initiation (III.1), the Descent (III.7), PANIC/GRIEF and CARE (I.2), Kin care (I.3), LINK and CYCLE (I.1), Saturn and the Moon (II.1), the Earth and the Water (II.3), the Owl and the Stork (VIII.1), the Necromancer (V.11), the Nigredo (III.2), PROCESS (I.1), the Cannabis (VIII.6), MASS-COUNT (I.1)*
 
 About seventy-eight thousand years ago at Panga ya Saidi, a cave in the hills behind the Kenyan coast, someone dug a pit, laid in it a child of about three on its side with the knees drawn up, apparently wrapped in something that has perished, with its head resting on what may have been a pillow, and covered it over. María Martinón-Torres and her colleagues, who published the find, named the child Mtoto, the Swahili for child, and it is the oldest known burial in Africa (*Nature*, 2021). Every people since has given its dead some form of leave-taking, and most have given the living a time apart around it. The Funeral is the ground of a death already complete and of the mourning that follows, the hours of the body in the house, the rite that carries it out, the meal after, and the months of black or white or silence, and it asks the living to do two things at once, to let the dead go and to keep them.
 
@@ -563,150 +563,7 @@ In a reading the Vigil shows when a person is waiting with full attention for so
 
 **Lines of transformation:** Guard duty → vigil is the conversion when a watch imposed becomes a watch chosen [S]. Anxious waiting → presence is the line of the deep night, the second wind in which waiting for becomes being with [C/S]. Vigil → hypervigilance is the degeneration of a watch that has lost its object [E]. Watcher → Carefree Dreamer is the conversion of the one who learns to stand down (V.9) [C/S]. Night of arms → dubbing is the line of the knight, a self kept awake and remade by morning [M]. Wake → funeral is the succession of the vigil kept for the dead (VII.6) [M]. Lone watcher → relay is the maturation of a vigil shared [S]. Darkness → first flame → dawn is the line of the Easter Vigil [M].
 
-### The Long Winter
-- *Light* - rest, dormancy, inner work, seeds protected underground
-- *Shadow* - depression, scarcity, darkness lasting longer than expected
-- *Pace* - erosive and suspended
-- *Prospect / refuge* - low prospect, refuge by the fire
-- *Opportunities* - storage, stories, planning the spring
-- *Conditions* - cold, scarcity, limited movement
-- *Asks* - store, conserve warmth, tell stories by the fire
-- *Inhabitants* - the Old Woman of winter, the storyteller, the sleeper
-- *Signs* - a prolonged dormant season
-- *Exit* - the Thaw
-- *Mistaken for* - the Wasteland
-
-### The Thaw
-- *Light* - feeling returns, movement after freeze, spring arriving
-- *Shadow* - meltwater floods, the pain of feeling as numbness lifts
-- *Pace* - gradual, accelerating into torrent
-- *Prospect / refuge* - widening prospect, refuge melting
-- *Opportunities* - new growth, reconnection
-- *Conditions* - instability, mud
-- *Asks* - patience with returning feeling, clear channels for the meltwater
-- *Inhabitants* - the first bird, the awakening sleeper
-- *Signs* - emotions returning after a long numbness
-- *Exit* - spring growth
-- *Mistaken for* - the Flood
-
-### The Golden Age (a personal peak)
-- *Light* - flourishing, everything aligned
-- *Shadow* - complacency, the belief that it will last forever
-- *Pace* - cyclical and gradual, with a feeling of timelessness
-- *Prospect / refuge* - high prospect, high refuge
-- *Opportunities* - creative fullness, generosity, building lasting structures
-- *Conditions* - the rigidity trap beginning to form (III.4)
-- *Asks* - gratitude, preparation for change, being "like the sun at midday" (I Ching hexagram 55, Abundance) without grieving the decline that follows noon
-- *Inhabitants* - the Ruler, the Sage, the Lover
-- *Signs* - things work, the life feels in season
-- *Exit* - decline, or a graceful handover
-- *Mistaken for* - the Victory
-
-### The Aftermath
-- *Light* - assessment, rebuilding, the quiet after catastrophe
-- *Shadow* - shock, survivor's guilt
-- *Pace* - viscous
-- *Prospect / refuge* - smoke clearing, makeshift refuge
-- *Opportunities* - triage, salvage, solidarity among survivors
-- *Conditions* - depletion, shock
-- *Asks* - triage, rest, rebuilding
-- *Inhabitants* - the Survivor, the rescuer, the dead
-- *Signs* - the time right after a crisis
-- *Exit* - reconstruction
-- *Mistaken for* - the Ruins. The Aftermath is the time right after, and the Ruins are the long dwelling among what remains.
-
-### The Betrayal
-*Event ground · kin - the Trial (Judgment), the Reckoning, the Truce, the Siege, the Defeat, the Wedding (Union), the Aftermath, and the Vigil (VII.6), the Underworld (VII.3), the Exile and the Prison (VII.5), the Orphan and the Impostor (V.9), the Trickster and the Inner Child (V.1), the Wounded Child and the Detached Protector (V.5), the Twin Flame and the Ancestor (V.6), Accidental Adversaries (VI.2), the Gallbladder (I.5), the Water (II.3), Scorpius (II.4), PANIC/GRIEF and RAGE (I.2), LINK (I.1)*
-
-A father stands his small son on the stairs and tells him to jump into his arms. The boy jumps, and the father catches him. He sets him a step higher and says jump, and the boy jumps, and the father catches him. Then he sets him higher still and says jump, and the boy jumps, and the father steps back and lets him fall, and as the boy lies crying on the floor the father tells him that this will teach him never to trust anyone, not even his own father. James Hillman opened a lecture to the Guild of Pastoral Psychology in 1964 with that joke, and asked what kind of father does this and why the joke is told at all. His answer was that the joke is a story of initiation. A child cannot become a person of their own while the arms are always there, and the first betrayal, however cruel, is what ends the paradise of primal trust and pushes a life out into its own. The Betrayal is the ground of the hour when someone a person leaned on with their whole weight steps back. It is an event that happens only inside trust, since a stranger can harm and only an intimate can betray, and the ground it opens is one of the most crowded in any reading.
-
-#### The jump
-
-The ground begins before the event, in the weight a person put on another without noticing it. A child leans on a parent this way, and a partner, a friend, a teacher, a church, a firm, or a country can be leaned on just as fully. The trust is a posture more than a decision, the body's assumption that the floor will be there, and its depth is measured only when the floor goes. This is why Hillman insisted that betrayal belongs to the same order as trust. The two are one relation seen at two moments. A person who has never been betrayed has never leaned their whole weight on anyone, and the readings that bring this ground most often bring it to people who trusted well.
-
-#### The step back
-
-Then the arms are not there. A message on a phone, a word in the wrong mouth, a signature on the other side, a sentence in a letter, a sudden understanding of something that has been true for years. The body knows before the mind. People describe the floor dropping, the stomach falling, a cold that starts in the hands, and many describe the strange calm of the first hour, the clarity of someone who has fallen and not yet felt the landing. What breaks in that hour is a picture of the world in which this person was safe. The injury to the picture is often worse than the injury itself, which is why a small betrayal by a close person can hurt more than a large harm by a stranger. The ground's first ask is to let the fall be a fall, and to stop asking oneself whether it really happened.
-
-#### Knowing and not knowing
-
-Sometimes the fall is postponed for years, and the postponement is not weakness. Jennifer Freyd's betrayal trauma theory (1994, 1996) began from a puzzle about memory. Children abused by a caregiver they depended on were more likely to lose the memory of it than children harmed by strangers, and Freyd argued that the forgetting does a job. A child who must stay attached to the person hurting them cannot afford to know what is being done, so the knowledge is kept out of reach so that the attachment can continue. With Pamela Birrell she later called the wider pattern betrayal blindness (*Blind to Betrayal*, 2013), the way adults, too, fail to see the affair, the fraud, or the abuse in a household, a workplace, or a congregation, because seeing it would cost them the relation they live inside. On this ground not knowing is a form of loyalty. A reader who meets it asks what the person needed to keep, and does not hurry the knowing.
-
-#### The kiss
-
-The oldest image of the ground puts the betrayal inside the sign of closeness itself. In the garden of Gethsemane Judas tells the guards that the one he kisses is the man, and he greets his teacher and kisses him (Matthew 26.48-49), and Luke has Jesus ask whether he betrays the Son of Man with a kiss (22.48). The kiss is what makes betrayal different from enmity. An enemy comes from outside with a sword, and a betrayer comes from inside with the gestures of the bond, so that every later kiss, every friendly word, every handshake carries a question it did not carry before. This is the long damage of the ground. A person who was betrayed by a kiss cannot easily take a kiss again, and the reader often meets them years later suspicious of exactly the gestures that would heal them. The thirty pieces of silver give the ground its other theme. Most betrayals are paid for, with money, advancement, safety, or love elsewhere, and the betrayer usually finds the payment smaller than it looked.
-
-#### The denial
-
-The second betrayal of the Passion is quieter and closer to most lives. Peter, who had sworn he would die before he denied his teacher, sits in the courtyard of the high priest's house while the trial goes on inside, and when a servant girl says that he was with the man from Galilee he says he does not know him, three times, and the cock crows, and he remembers, and goes out and weeps bitterly (Matthew 26.69-75). Peter's betrayal is made of fear. Nothing is gained by it except safety for one night. This is the form most people commit, the friend not defended at the table, the colleague left alone in the meeting, the child not believed. The ground is generous here in a way Judas's story is not. Peter weeps, and weeping is where his story turns. The one who betrays from fear can come back, and the ground asks them to come back through grief.
-
-#### The ice
-
-Dante put the betrayers at the bottom of hell, in cold. The ninth circle is Cocytus, a lake frozen so hard that it does not creak, and the traitors are fixed in it at depths that follow whom they betrayed, kin in Caina, homeland or party in Antenora, guests in Ptolomea, and lords and benefactors in Judecca, where the souls are wholly covered, like straws in glass (*Inferno* 32 to 34). At the centre Lucifer beats his wings, and the wind of his beating is what keeps the lake frozen. The image is exact about the psychology of the ground. Betrayal freezes. The betrayed person stops at the moment of the fall and keeps it whole, the way ice keeps the air of a single winter (the Water, II.3), and the betrayer often freezes too, unable to look back at what they did. The wings that keep the lake frozen are the endless motion of grievance and self-justification, beating and beating and going nowhere.
-
-#### Who is called the traitor
-
-The ground is also a place where names are given, and the names are often given by the winners. Malintzin, a Nahua woman given as a slave to Cortés, who became his interpreter, his adviser, and the mother of his son, was remembered in Mexico as La Malinche, and her name became *malinchismo*, the preference for the foreign over one's own. Octavio Paz read her as the violated mother of the nation, the *chingada*, whom a people both rejects and comes from (*El laberinto de la soledad*, 1950), and later Chicana writers asked what loyalty a girl sold by her own people owed to them. Poland has the opposite figure. Adam Mickiewicz's Konrad Wallenrod (1828) is a Lithuanian who rises to lead the Teutonic Knights in order to destroy them from within, and *wallenrodyzm* became a name for treason practised as patriotism, admired and distrusted at once. The ground asks who was owed loyalty, by whom, and who decided. A person called a traitor by a family for leaving a religion, a marriage, or a family trade is standing in Malintzin's place, and some of them were the only honest ones in the house.
-
-#### The betrayal that saves
-
-Joseph's brothers stripped him of his coat, threw him into a pit, and sold him to traders going down to Egypt, and told their father that a wild beast had eaten him (Genesis 37). Years later, when he is the second man in Egypt and they stand before him in a famine without knowing him, he tells them that they meant it for evil and God meant it for good, to save many people alive (50.20). This is the line Hillman cared about most. Betrayal can be an initiation, the fall from the stairs that makes a person their own, the pit that leads to Egypt. The ground offers it without promising it, and it never belongs to the betrayer to claim. A father who steps back may not say afterwards that he did it for the boy's good. The meaning can be found only by the one who fell.
-
-#### The ways a person goes wrong afterwards
-
-Hillman named the dead ends of the ground, and readers meet all of them. Revenge keeps the betrayer at the centre of a life for years. Denial of the other's worth, the sudden discovery that the beloved was always worthless, protects the betrayed from grief and throws away everything that was true in the bond. Cynicism makes the father's lesson a law, trust no one, and lives in it alone. Self-betrayal is the person who, having been betrayed, betrays what was best in themselves, closes, hardens, and becomes the one who steps back. And the paranoid defence demands guarantees from every new love, loyalty tests, passwords, proofs, so that no one can ever let the person fall again, and no one can come close enough to catch them. Each of these is a way of staying in the ice.
-
-#### Inside the institution
-
-The ground has grown larger in the modern world, because people lean on institutions as children lean on parents. Carly Parnitzke Smith and Jennifer Freyd named institutional betrayal (*American Psychologist*, 2014), the harm a university, an army, a hospital, or a church does when it fails to prevent abuse within it or answers a report of it with silence, disbelief, or punishment, and their studies found that this second harm deepens the first, so that people betrayed by the institution after an assault fare worse than people harmed by the assault alone. The opposite, which Freyd calls institutional courage, is an institution that believes, investigates, and says what happened. In a reading this explains why some people seem to grieve a workplace or a parish more than any person in it. The arms that stepped back were the arms of a whole house.
-
-#### The affair
-
-The most common betrayal a reader hears is the one in a couple. Shirley Glass, who studied infidelity for decades, described it as a change in walls and windows (*Not "Just Friends"*, 2003). A couple keeps a window between them and a wall toward others, and an affair moves them, so that the window opens toward the third person and a wall goes up inside the marriage. Recovery reverses the move. The one who strayed opens the window back toward the partner, answering questions, sometimes the same ones many times, until the partner can see in again. The ground asks the betrayer for transparency long after it feels deserved, and the betrayed for a slow return of weight, one step at a time, a few stairs up.
-
-#### The Betrayal in a reading
-
-The ground speaks in I never saw it coming, I should have known, how could she, I'll never trust anyone again, everyone knew except me, and in the asker who brings a betrayal from twenty years ago as if it happened this morning. It also speaks in the asker who has betrayed and cannot forgive themselves, or cannot admit it. The reader asks whose arms were there and for how long, what the person leaned on without knowing, what they needed not to know and why, whether this was a kiss or a denial, whether the person is still standing on the frozen lake and what keeps its wind going, who named the traitor and whether the name is fair, and what the fall might have pushed them into that was their own. Betrayal of a child, abuse inside a family or an institution, and the urge to harm oneself or the betrayer go to the people trained for them. A reading can help a person find where they stand on this ground, and it does well not to rush them off it.
-
-#### The ground in eleven fields
-
-- *Light* - the end of a false paradise, eyes opened, an initiation into a life of one's own, the betrayer who weeps and comes back, trust rebuilt with knowledge, and forgiveness that does not forget
-- *Shadow* - the frozen lake, revenge, cynicism, denial of the other's worth, self-betrayal, the paranoid demand for proof, betrayal blindness kept past its use, and the betrayer who never looks back
-- *Pace* - sudden at the fall, then frozen, then a slow and uneven thaw, often years long
-- *Prospect / refuge* - prospect suddenly sharp and cold, every past scene seen again, and refuge gone, since the refuge was the one who stepped back
-- *Opportunities* - a life of one's own, discernment, mature trust, the end of a bond that was already false, a truth told at last, and, for the betrayer, repentance
-- *Conditions* - a bond of real dependence, a secret, a payment of some kind, and usually a witness or a messenger who brings the news
-- *Asks* - let the fall be a fall, grieve before judging, find out what was true, name what is owed, refuse the dead ends, and return weight slowly where it can be returned
-- *Inhabitants* - the Betrayed, the Betrayer, the Payer of the thirty pieces, the One Who Denied, the Messenger, the Third, the Institution that looked away, the friend who still catches, and the father on the stairs
-- *Signs* - "I never saw it coming", "I'll never trust anyone again", "everyone knew but me", sudden cold, a past rewritten in an afternoon, dreams of falling, of ice, and of a kiss
-- *Exit* - into grief and a slow thaw, into a rebuilt trust with walls and windows changed, into a life of one's own outside the bond, or, in its shadow, into the frozen lake
-- *Mistaken for* - the Defeat (VII.6), which is a loss in a contest, while the Betrayal is a loss inside a bond. The Trial (VII.6) judges a wrong already named, and the Betrayal is the hour the wrong is discovered. Abandonment by death or illness, which can feel like betrayal, has no betrayer, and belongs to the Funeral (Mourning) (VII.6).
-
-#### The six fields
-
-**Core principle:** The Betrayal is the principle of the step back inside trust - the event in which someone a person leaned on with their whole weight is not there, which only an intimate can commit, which freezes both sides at the moment of the fall, and which can end in ice or open a life of one's own.
-
-**Purposes of appearance:** It appears after an affair, a broken confidence, a friend who did not defend, a business partner who left with the accounts, a parent who did not believe, a church or a workplace that looked away, and after the discovery that something long trusted was false. It appears in the person who betrayed and cannot face it, in the person who is called a traitor for leaving, and in the life that cannot trust again years after the fall.
-
-**Dynamics & mechanics:** A bond of dependence builds up a posture of trust that a person does not notice until it fails, a step back breaks the picture of the world in which they were safe, the knowledge is often held out of reach for as long as the bond is needed, and the injury freezes betrayed and betrayer at the moment of the fall until grief or one of the dead ends takes over [C/E]. James Hillman's "Betrayal" (1964, in *Loose Ends*, 1975) gives the father on the stairs, betrayal as an initiation out of primal trust, and the dead ends of revenge, denial, cynicism, self-betrayal, and the paranoid defence [C]. Jennifer Freyd's betrayal trauma theory (*Ethics & Behavior*, 1994, and *Betrayal Trauma*, 1996), Freyd and Pamela Birrell's betrayal blindness (2013), and Carly Parnitzke Smith and Freyd's institutional betrayal (*American Psychologist*, 2014) give its mechanics in memory and in institutions [E]. Matthew 26 and Luke 22 give the kiss, the payment, and Peter's denial, Genesis 37 and 50.20 the betrayal that saves, and Dante's *Inferno* 32 to 34 the frozen lake of Cocytus [M]. Octavio Paz's "Los hijos de la Malinche" (1950) and Adam Mickiewicz's *Konrad Wallenrod* (1828) give the naming of traitors [M/C], and Shirley Glass's walls and windows (2003) the affair and its repair [E/C]. The substrate is PANIC/GRIEF at the lost attachment and RAGE at the betrayer (I.2), and the image schemas are LINK broken, SUPPORT withdrawn, and VERTICALITY in the fall (I.1). ↔ The Defeat (VII.6) loses a contest, and the Betrayal a bond. The Water (II.3) gives its arrest, ice that keeps a moment whole, and the Gallbladder (I.5) the bitterness that waits for a decision. The Wounded Child (V.5) is the part that stays on the floor at the foot of the stairs, and the Detached Protector (V.5) the part that will never let anyone close again. The bipolarity runs between the betrayal that freezes a life and the betrayal that opens it, and the flip comes when grief is allowed in place of grievance, or when the betrayed person turns into the one who steps back.
-
-**Light pole:** Eyes opened, a false paradise ended, a life of one's own begun, discernment, a trust rebuilt with knowledge, a betrayer who weeps and returns, an institution with courage, and a meaning found by the one who fell.
-
-**Shadow pole:** The inflated face is grievance - revenge that keeps the betrayer at the centre, the paranoid demand for proofs, the traitor named by the victors, and the betrayer who claims the fall was for the other's good. The deflated face is the ice - cynicism, denial of the other's worth, self-betrayal, betrayal blindness kept past its use, and a life that never leans its weight on anyone again.
-
-**Task of integration:** Fall, grieve, and lean again with open eyes. Integration asks a person to let the fall be real, to find out what was true without hurrying the knowing, to grieve before judging, to refuse revenge and cynicism, to find in the fall what is their own, and to give their weight again, slowly, to someone who has shown they will catch it.
-
-**Lines of transformation:** Primal trust → betrayal → a life of one's own is Hillman's line of initiation [C]. Dependence → not knowing → knowing is Freyd's line of betrayal blindness [E]. Kiss → arrest → suspicion of every kiss is the line of Judas [M]. Fear → denial → tears → return is the line of Peter [M]. Pit → Egypt → bread in the famine is Joseph's conversion [M]. Betrayal → frozen lake is Dante's degeneration [M]. Institution looks away → second harm, and institution believes → courage, are the two lines of the house [E]. Affair → walls and windows reversed → trust rebuilt is Glass's line of repair [E/C].
-
-**Seeds for later entries**
-
-**The Diagnosis** (seed) - The hour a person is told what they have, after which they carry, in Susan Sontag's image, the second passport everyone is born with, the one for the kingdom of the sick (*Illness as Metaphor*, 1978). Michael Bury called chronic illness a biographical disruption, a break in the story a person had been telling about their own future ("Chronic illness as biographical disruption", 1982), and Arthur Frank, after his own heart attack and cancer, heard three stories in the ill, restitution, which expects to be well again, chaos, which has no plot, and the quest, which makes the illness a road (*The Wounded Storyteller*, 1995). A reading meets it after a scan, a biopsy, or a call from a clinic, and in the first night at home with the news (the Sanatorium (Hospital), VII.5, its place, and the Plague (Contagion), above, its collective form). The seed asks which story a person tells once the word has been said, and who else has to hear it.
-
 ---
 
-*Sources - cited inline in the entries.*
-
----
-
-> Archetypal Atlas · part 116 · [Index](00%20-%20Index%20and%20Map.md) · previous [115 Backgrounds - Social and Built Grounds, Continued](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md) · next [117 Backgrounds - Seasons and Weather](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md)
+> Archetypal Atlas · part 116 · [Index](00%20-%20Index%20and%20Map.md) · previous [115 Backgrounds - Social and Built Grounds, Continued](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md) · next [117 Backgrounds - Events and Conditions, Continued](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md)
 >

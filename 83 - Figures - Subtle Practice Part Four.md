@@ -1,10 +1,10 @@
 # Figures - Subtle Practice, Part Four
 
-> Archetypal Atlas · part 83 · [Index](00%20-%20Index%20and%20Map.md) · previous [82 Figures - Subtle Practice, Part Three](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md) · next [100 Layer VI - Collective and Systemic](100%20-%20Layer%20VI%20-%20Collective%20and%20Systemic.md)
+> Archetypal Atlas · part 83 · [Index](00%20-%20Index%20and%20Map.md) · previous [82 Figures - Subtle Practice, Part Three](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md) · next [84 Figures - Subtle Practice, Part Five](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
-*Layer V, section V.11 continued - the Volant, the part of the spirit that flies, with its four birds, the stork, the woodpecker, the barn owl, and the peacock, the Numerologist, who reads by counting, the Psychopomp, the guide of souls, the Necromancer, who calls the dead back to speak, the Djinn, the fire that lives beside a person, and the Jnani, who knows by setting aside what the self is not, with the seeds of the family.*
+*Layer V, section V.11 continued - the Volant, the part of the spirit that flies, with its four birds, the stork, the woodpecker, the barn owl, and the peacock, the Numerologist, who reads by counting, the Psychopomp, the guide of souls, the Necromancer, who calls the dead back to speak, the Djinn, the fire that lives beside a person, and the Jnani, who knows by setting aside what the self is not. The family continues in part 84 with the Herbalist and the seeds.*
 
 ---
 
@@ -310,7 +310,7 @@ The Djinn speaks in something got into me, it isn't me who says these things, th
 **Lines of transformation:** Smokeless fire → the refusal to bow → Iblis is the line of the fall [M]. Jinn → recitation heard → belief is the line of sura 72, the fire converted by listening [M]. *Qarīn* → help from God → submitted, commanding only good is the line of the companion [M]. Gratitude → centuries in the jar → rage → the lid put back is the fisherman's line [M]. Poet → jinni of Abqar → *ʿabqarī*, genius is the line of the gift [E/M]. Affliction → *līla* → the *mluk* fed and settled → a yearly relation is the Gnawa line [E]. Possession → *ruqya* → the jinn named → departure or conversion is the line of the Qur'anic cure [E/C]. Jinn explanation → doctor and healer together is the line the clinical reviews ask for [E].
 
 ### The Jnani
-*Figure of subtle practice · kin - the Mystic and the Carefree Dreamer (V.9), the Spiritual Seeker, the Seer, the Being of Light, and the Numerologist (V.11), the Rational Mind, the Aware Ego, and the Blisshead (V.5), the Self and the Ego (V.1), the Atman, the Buddhi, the Manas, Ahaṃkāra, and the Citta (I.6), the Witness and the Antahkarana (seeds, I.6), the Crown and the Bindu (I.5), the Hermitage (Monastery) (VII.5), the Albedo (III.2), Restoration (III.3), SUPERIMPOSITION and CENTER-PERIPHERY (I.1), SEEKING (I.2), the Teacher and the Student (V.9)*
+*Figure of subtle practice · kin - the Mystic and the Carefree Dreamer (V.9), the Spiritual Seeker, the Seer, the Being of Light, and the Numerologist (V.11), the Rational Mind, the Aware Ego, and the Blisshead (V.5), the Self and the Ego (V.1), the Atman, the Buddhi, the Manas, Ahaṃkāra, and the Citta (I.6), the Antahkarana (I.6), the Witness (seed, I.6), the Crown and the Bindu (I.5), the Hermitage (Monastery) (VII.5), the Albedo (III.2), Restoration (III.3), SUPERIMPOSITION and CENTER-PERIPHERY (I.1), SEEKING (I.2), the Teacher and the Student (V.9)*
 
 A retired engineer, the day after his farewell party, finds himself standing in the kitchen asking who he is now that nobody needs his signature. A woman sitting by her mother's hospital bed notices that the fear is happening and that something in her is watching it happen. A student reads a slim book of questions and answers from a hill in South India and cannot sleep for a week. A monk in a cold hall is told to ask who is hearing the bell, and he hears it again. The Jnani is the one who walks the path of knowledge, *jñāna*, in which liberation comes from seeing what one is. The path does not add anything to a person. It asks them to look at everything they take themselves to be, the body, the roles, the feelings, the thoughts, the story, and to set each aside as something seen, until what is left is the seeing itself. In a life the figure appears when the question of identity becomes urgent and stays, after a role ends, beside a deathbed, in an illness, or simply in a mind that cannot stop asking, and its sign is the question who am I asked without wanting a quick answer.
 
@@ -364,21 +364,7 @@ The figure speaks in "who am I really", "I'm not my thoughts", "I watch myself f
 
 **Lines of transformation:** Thought → to whom? → to me → who am I? → the source is Ramana's line [P]. Salt → dissolved → tasted everywhere → that you are is Uddālaka's line [M]. Rope → snake → fear → light → rope is Śaṅkara's line of superimposition removed [M/P]. Not this → not this → what remains is the line of *neti neti* [M]. Body → feeling → role → thought → the witness → awareness is the line of the path in a life [P/S]. Knowledge → numbness → help → warmth is the line of the dry path repaired [S].
 
-**Seeds for later entries**
-
-**The Dowser** (seed) - The one who walks a field with a forked rod or holds a pendulum over a map, radiesthesia, strong in Poland with its own associations and examinations, beside the ideomotor effect described in the nineteenth century, the hand moving without the will. The seed asks what moves the rod.
-
-**The Constellator** (seed) - The facilitator of family constellations, in which strangers stand in for a client's relatives and report feelings that seem to belong to someone else, a method widely practiced in Poland and contested for its founder's views of family order. The seed asks whether a stranger can stand in another person's place.
-
-**The Ascended Master** (seed) - The perfected teachers of Theosophy, the Mahatmas Morya and Koot Hoomi whose letters reached Blavatsky's circle in the 1880s and which Richard Hodgson's report for the Society for Psychical Research called fraudulent (1885), carried into the twentieth century by the I AM movement and Elizabeth Clare Prophet. The seed asks what a teacher gains by being out of reach.
-
-**The Faux Psychic** (seed) - The reader who sells the wish for meaning, named in the corpus as a face of the Shadow, using the cold reading that M. Lamar Keene confessed to in *The Psychic Mafia* (1976) and the general statements that Bertram Forer showed in 1949 people take for personal truths. It has a sincere form as well, the reader who believes their own projections and reads their wishes into a client. The Impostor (V.9) holds the counterfeit in general, and this seed the counterfeit of reading. The seed asks what a reader says when they do not know, and whom it serves.
-
-**The Higher Self** (seed) - The self above the self, named across nearly every manual of the corpus and in the language of energy work, Roberto Assagioli's Higher or Transpersonal Self at the top of the egg diagram of psychosynthesis, above the everyday I, the *aumakua* of the Huna system that Max Freedom Long built from Hawaiian words in 1936, and the Holy Guardian Angel of Western magic. The Self (V.1) is the centre and the whole, and the Higher Self is a self addressed above, consulted, and obeyed, with the Monad (IV.1) above it in the corpus. The seed asks what a person hears when they ask upward, and whether it ever asks them to come down.
-
-**The Intuitive Healer** (seed) - The one who diagnoses by intuition, Edgar Cayce lying on a couch and naming illnesses and remedies for people he had never met, and the medical intuitives of recent decades, Caroline Myss with the physician Norman Shealy among them, who read a person's illness from a name and an age. The Healer (V.9) heals and the Reader (V.11) reads, and this figure does both at once, with the risk of a diagnosis no one can check (the Diagnosis, seed, VII.6). The seed asks what a person knows about another's body without being told, and how they test it.
-
 ---
 
-> Archetypal Atlas · part 83 · [Index](00%20-%20Index%20and%20Map.md) · previous [82 Figures - Subtle Practice, Part Three](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md) · next [100 Layer VI - Collective and Systemic](100%20-%20Layer%20VI%20-%20Collective%20and%20Systemic.md)
+> Archetypal Atlas · part 83 · [Index](00%20-%20Index%20and%20Map.md) · previous [82 Figures - Subtle Practice, Part Three](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md) · next [84 Figures - Subtle Practice, Part Five](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md)
 >

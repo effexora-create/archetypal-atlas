@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 43 · [Index](00%20-%20Index%20and%20Map.md) · previous [41 Creation - Cosmogonic Modes, Continued](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md) · next [44 Creation - The Creative Process](44%20-%20Creation%20-%20The%20Creative%20Process.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-11-26.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Layer IV continued, section IV.2 - the creator faces, who makes, with the Maker, the Weaver, the Dreamer, the Dancer, and the Singer written in full. The creative process, how a work arrives in a maker, follows in part 44.*
 
@@ -352,6 +352,8 @@ In the tavern in Cádiz nobody applauded after the second song, and the listener
 **The Bricoleur** (seed) - Claude Lévi-Strauss's figure in *The Savage Mind* (1962), the maker who works with whatever is at hand, a finite store of odds and ends that still carry the traces of their earlier uses, set beside the engineer who orders parts for a plan. The seed asks what can be made only from what is already here.
 
 **The Artificer** (seed) - Daedalus, maker of the labyrinth, of the wooden cow for Pasiphaë, and of the wings, whose inventions always serve someone else's desire and whose son falls, with the golem of the Prague legend and the automaton makers of the eighteenth century as his line. The seed asks who answers for what a clever thing does once it works.
+
+**The Builder** (seed) - The one who raises what lasts, the mason, the architect, and the god who builds, Ptah and Viśvakarman, Hiram of Tyre at Solomon's temple (1 Kings 7) and the Masonic Hiram Abiff, killed for the master's word, and Ibsen's *Master Builder* (1892), who climbs his own tower and falls. Across the Balkans a ballad tells that a wall will not stand until a living woman is built into it, the young wife in *The Building of Skadar* (Vuk Karadžić, 1815), Ana walled into the monastery of Curtea de Argeș by Master Manole, and the wife of Kelemen the mason in Hungary (the First Victim, IV.1). The seed asks what a person has walled into the foundation of what they built.
 
 *Layer IV continues in [part 44](44%20-%20Creation%20-%20The%20Creative%20Process.md) with the creative process (IV.3).*
 

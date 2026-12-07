@@ -1,6 +1,6 @@
 # Backgrounds - Eras and the I Ching
 
-> Archetypal Atlas · part 118 · [Index](00%20-%20Index%20and%20Map.md) · previous [117 Backgrounds - Seasons and Weather](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md) · next [120 Layer VIII - Symbols](120%20-%20Layer%20VIII%20-%20Symbols.md)
+> Archetypal Atlas · part 119 · [Index](00%20-%20Index%20and%20Map.md) · previous [118 Backgrounds - Seasons and Weather](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md) · next [120 Layer VIII - Symbols](120%20-%20Layer%20VIII%20-%20Symbols.md)
 >
 > Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
@@ -14,7 +14,7 @@
 
 Backgrounds that cover whole populations. Every personal phase sits inside one, and a reading that ignores the era will attribute to the person what belongs to the time.
 
-**The mythic ages** [M] - Hesiod's sequence of Golden, Silver, Bronze, Heroic, and Iron ages, and the Hindu yugas from the Satya to the Kali Yuga. Both encode the archetype of *decline from an original fullness*. Worth reading in a person's story, because many people carry a private myth of a lost golden age, whether childhood, an early community, or a first teacher, and measure every present against it.
+**The mythic ages** [M] - Hesiod's sequence of Golden, Silver, Bronze, Heroic, and Iron ages, and the Hindu yugas from the Satya to the Kali Yuga. Both encode the archetype of *decline from an original fullness*. Worth reading in a person's story, because many people carry a private myth of a lost golden age, whether childhood, an early community, or a first teacher, and measure every present against it. The personal form is the Golden Age (a personal peak) (VII.6), written in full among the events and conditions.
 
 **The four turnings** [P, contested] - William Strauss and Neil Howe, *The Fourth Turning* (1997). A proposed cycle of roughly eighty years in four phases - a *High* (strong institutions, conformity), an *Awakening* (spiritual upheaval against those institutions), an *Unraveling* (individualism, weakening institutions), and a *Crisis* (institutions rebuilt through upheaval), whose ground is written in full below as the Crisis. Historians widely dispute its predictive claims. It remains useful as a vocabulary for the collective weather a generation grew up in.
 
@@ -27,7 +27,7 @@ Backgrounds that cover whole populations. Every personal phase sits inside one, 
 **Renaissance** [M] - rebirth of something old in new form. *Light* - recovery of lost sources, cross-pollination, creative flowering. *Shadow* - nostalgia mistaken for renewal. The background of anyone rediscovering an old tradition and remaking it for the present, which describes a great deal of contemporary energy work.
 
 ### The Apocalypse
-*Collective era · kin - the Interregnum, the Crisis, the mythic ages, and Acceleration (VII.9), Thanatos and Eros (V.7), the White Horseman (V.8), the Herald (V.9), the Ruins and the Wasteland (VII.3), the Flood, the Plague, the Revolution, and the Trial (VII.6), Release (III.4), Mortificatio (III.2), the Initiation (III.1), the Spirit of the Times and the Egregore (VI.4), the Sleepers in the Mountain (VI.4), the Fern (VIII.6), Pluto and Uranus (II.1), the Savior (Rescuer) (V.9), the Lost Messiah (V.9)*
+*Collective era · kin - the Interregnum, the Crisis, the mythic ages, and Acceleration (VII.9), Thanatos and Eros (V.7), the White Horseman (V.8), the Herald (V.9), the Ruins and the Wasteland (VII.3), the Flood, the Plague, the Revolution, and the Trial (VII.6), Release (III.4), Mortificatio (III.2), the Initiation (III.1), the Spirit of the Times and the Egregore (VI.4), the Sleepers in the Mountain (VI.4), the Fern (VIII.6), Pluto and Uranus (II.1), the Savior (Rescuer) (V.9), the Lost Messiah (V.9), the Golden Age (a personal peak) (VII.6)*
 
 The Greek word has no fire in it. *Apokalypsis* means the taking away of a cover, the lifting of a lid or a veil, and the last book of the Christian Bible is named for its first word, the unveiling shown to a man called John on the island of Patmos near the end of the first century. Everything since has run two meanings together, the end of a world and the showing of what was hidden. The archetype is the place where they are one event. As a ground it is the time a person or a people lives in when a world is ending and, in the ending, becomes visible for what it was. It has three rooms, the before, the hour, and the after, and a reading has to know which one an asker is standing in.
 
@@ -84,7 +84,7 @@ A reader meets the ground in "my world has ended", "nothing will ever be the sam
 **Lines of transformation:** Before → the hour → after is the ground's own succession. Empire → empire judged is the line of Daniel and of John, the eternal shown to be temporary [M]. Prophecy → disappointment → a new church is the line of the Millerites, some of whom became the Adventists [E]. Apocalypse with a kingdom → bare apocalypse is Anders's degeneration, the end stripped of its unveiling [C]. Catastrophe within → world destroyed → world rebuilt is Freud's line of Schreber [C]. "After this nothing happened" → radical hope is Lear's maturation, a future entered before it can be pictured [C]. Ragnarök → the green earth is the Norse cycle [M], and the Tower → the Star the same passage in the Major Arcana (III.8) [M].
 
 ### The Crisis
-*Collective era · kin - the Apocalypse, the Interregnum, the four turnings, and Acceleration (VII.9), the Eclipse (VII.8), the Trial (Judgment), the Plague (Contagion), the Siege, the Revolution (Uprising), and the Aftermath (VII.6), the Spirit of the Times (VI.4), Policy Resistance (VI.2), Release (III.4), the Initiation (III.1), the Healer and the Herald (V.9), King and Sovereign (V.2), Mars and Pluto (II.1), FEAR and CARE (I.2), the Nigredo (III.2), the Wild Card (VIII.3)*
+*Collective era · kin - the Apocalypse, the Interregnum, the four turnings, and Acceleration (VII.9), the Eclipse (VII.8), the Trial (Judgment), the Plague (Contagion), the Siege, the Revolution (Uprising), and the Aftermath (VII.6), the Spirit of the Times (VI.4), Policy Resistance (VI.2), Release (III.4), the Initiation (III.1), the Healer and the Herald (V.9), King and Sovereign (V.2), Mars and Pluto (II.1), FEAR and CARE (I.2), the Nigredo (III.2), the Wild Card (VIII.3), the Golden Age (a personal peak) (VII.6)*
 
 A Greek physician at the bedside of a fever counted the days. The Hippocratic books taught that an acute fever comes to a turning on certain days, the fourth, the seventh, the eleventh, the fourteenth, and on such a day the sweat breaks and the patient begins to mend, or the patient dies, and the same days serve for both. The turning was called *krisis*, a judging, and the physician's art lay in knowing which day it would fall on and being there when it did. Galen later tied the critical days to the phases of the moon. The Crisis is the ground of that hour, the time that decides, which the modern world mostly speaks of in the plural and at the scale of a whole society, an economy, a planet, and the archetype keeps the physician's knowledge underneath. A crisis is dangerous because it ends, one way or the other, and it can be watched.
 
@@ -219,5 +219,5 @@ The *I Ching* is the oldest complete catalog of background archetypes in existen
 
 ---
 
-> Archetypal Atlas · part 118 · [Index](00%20-%20Index%20and%20Map.md) · previous [117 Backgrounds - Seasons and Weather](117%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md) · next [120 Layer VIII - Symbols](120%20-%20Layer%20VIII%20-%20Symbols.md)
+> Archetypal Atlas · part 119 · [Index](00%20-%20Index%20and%20Map.md) · previous [118 Backgrounds - Seasons and Weather](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md) · next [120 Layer VIII - Symbols](120%20-%20Layer%20VIII%20-%20Symbols.md)
 >

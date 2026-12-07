@@ -283,7 +283,9 @@ def main(folder):
 
     today = datetime.date.today().isoformat()
     nav = ("> Archetypal Atlas · part 07 · [Index](00%20-%20Index%20and%20Map.md) · previous [03 Table of Contents]"
-           "(03%20-%20Table%20of%20Contents.md) · next [10 Layer I - Substrate](10%20-%20Layer%20I%20-%20Substrate.md)")
+           "(03%20-%20Table%20of%20Contents.md) · next [08 Concept Finder, Continued](08%20-%20Concept%20Finder%20Continued.md)")
+    nav8 = ("> Archetypal Atlas · part 08 · [Index](00%20-%20Index%20and%20Map.md) · previous [07 Concept Finder]"
+            "(07%20-%20Concept%20Finder.md) · next [10 Layer I - Substrate](10%20-%20Layer%20I%20-%20Substrate.md)")
     out = ["# Concept Finder", "", nav, ">",
            f"> Generated from `_data/concept finder.tsv` and the entries by `_tools/build_finder.py`. Last generated {today}. "
            "Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md).", "",
@@ -294,7 +296,7 @@ def main(folder):
            "Three doors lead in. A reader who has a word for what is happening - anger, a threshold, the obstacle - looks it up in the "
            f"alphabet, where the plain names of {len(named)} entries and the names of people, places, and tales that recur across "
            f"them stand with {nsit} situations of a life, the situations in italics. A reader who has only the client's sentence looks "
-           f"under What a client says, where {nsaid} entries are keyed by the phrases they speak in, or searches the part for a word of "
+           f"under What a client says, in [part 08](08%20-%20Concept%20Finder%20Continued.md), where {nsaid} entries are keyed by the phrases they speak in, or searches the part for a word of "
            "the sentence. A reader who wants a method or a tool begins with the list below. A situation names the entries in which it "
            "is most central, the strongest first and at most five, found in their purposes of appearance and in the sentence that "
            "says where each shows itself, so it gives a first guess for a reading, to be tested in the session. The entries a "
@@ -303,12 +305,21 @@ def main(folder):
            "## Theory, method, and tools", ""]
     out += [f"- {r['concept']} → {r['where']}" for r in tools]
     out += ["", "## A to Z"] + letters
-    out += ["", "## What a client says", "",
-            "The phrases come from the paragraph of each entry that says what the archetype speaks in, at most four of them, so the "
-            "entry itself holds the rest and the asker in whom the speech shows."] + said
+    out += ["", "*What a client says, the phrases the entries speak in, continues in [part 08](08%20-%20Concept%20Finder%20Continued.md).*"]
     out += ["", "---", "", nav, ">", ""]
     text = "\n".join(out)
     open(os.path.join(folder, "07 - Concept Finder.md"), "w", encoding="utf-8").write(text)
+    out8 = ["# Concept Finder, Continued", "", nav8, ">",
+            f"> Generated from the entries by `_tools/build_finder.py`. Last generated {today}. "
+            "Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md).", "",
+            "*Front matter - the second half of the concept finder, the phrases a client uses, layer by layer, each pointing to the "
+            "entry that speaks in it. The methods, the alphabet, and the situations of a life stand in [part 07](07%20-%20Concept%20Finder.md).*",
+            "", "---", "", "## What a client says", "",
+            "The phrases come from the paragraph of each entry that says what the archetype speaks in, at most four of them, so the "
+            "entry itself holds the rest and the asker in whom the speech shows."] + said + ["", "---", "", nav8, ">", ""]
+    text8 = "\n".join(out8)
+    open(os.path.join(folder, "08 - Concept Finder Continued.md"), "w", encoding="utf-8").write(text8)
+    text = text + text8
     vis = len(INLINE.sub(r"\1", text).encode())
     print(f"part 07 written - {len(tools)} tools, {len(az)} keys ({len(erows)} concepts, {nsit} situations), "
           f"{nsaid} entries by phrase, {len(text.encode()):,} bytes, {vis:,} without link targets")

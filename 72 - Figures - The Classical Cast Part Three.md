@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 72 · [Index](00%20-%20Index%20and%20Map.md) · previous [71 Figures - The Classical Cast, Continued](71%20-%20Figures%20-%20The%20Classical%20Cast%20Continued.md) · next [73 Figures - The Classical Cast, Part Four](73%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Four.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Layer V, section V.9 continued - the Orphan, the Caregiver, the Biologist, the Psychologist, the Fool, and the Saboteur.*
 
@@ -93,7 +93,7 @@ At six the next morning the kettle goes on again. The Caregiver's work is never 
 **Lines of transformation:** Independent resident → dependent resident is Baltes's line, the script that makes the expected dependence [E]. Empathy → distress and compassion → steady care is the fork Klimecki and Singer measured [E]. Mother → nanny abroad → child left with a grandmother is Hochschild's chain [C]. Samaritan → innkeeper paid is the parable's line, care handed on with money [M]. Strained spouse → early death is the line Schulz and Beach measured, and carer with relief → long life its other branch [E]. Carer → abuser under strain is the night's degeneration [E]. Love ↔ duty ↔ wage is the variant hinge of who pays for care [S]. Held infant → child who can be alone is Winnicott's maturation (the Guardian Angel, V.11) [C]. Carer → martyr and carer → controller are the two shadows the seed named [C/P]. Child cared for → carer of the old is the turn of the generations [M].
 
 ### The Biologist
-*Figure · kin - the Scientist, the Explorer, and the Healer (V.9), the Animal Healer (V.11), the Hermit (seed, V.9), the Reader (V.11), the Laboratory (VII.5), the Forest (VII.3), the Ladybird and the Hornet (VIII.1), the Fern (VIII.6), SEEKING and CARE (I.2), the Ibis (VIII.1)*
+*Figure · kin - the Scientist, the Explorer, and the Healer (V.9), the Animal Healer (V.11), the Hermit (seed, V.9), the Reader (V.11), the Laboratory (VII.5), the Forest (VII.3), the Ladybird and the Hornet (VIII.1), the Fern (VIII.6), SEEKING and CARE (I.2), the Ibis (VIII.1), the Herbalist (V.11)*
 
 The figure starts low to the ground. A child lies on her stomach beside an anthill for an hour, chin on her fists, while the adults call her for lunch, and what holds her is less the ants than the fact that they are busy with something that has nothing to do with her. They have errands, roads, quarrels, a whole economy, and she is not in it. The Biologist is the archetype of that discovery and of what a person does with it afterwards, the watcher who waits at the edge of another creature's life until it can be described on that creature's own terms, and who pays for the visit by being changed.
 
@@ -148,7 +148,7 @@ In a reading the Biologist shows in I'm better with animals than people, I just 
 **Lines of transformation:** Collector → watcher is the historical maturation, from the gun and the cabinet to the notebook and the hide [E]. Watcher → intervener is the conversion at the bananas [E]. Number → name is the line by which a subject becomes someone [E]. Newcomer with a post → dweller for thirty years is the line of the house in the forest [M]. Namer → specimen is the line of the cathedral, the one who named the kind made its measure [E]. Watcher → one who does not return is the degeneration [S].
 
 ### The Psychologist
-*Figure · kin - the Biologist, the Healer, the Coach, the Scientist, and the Detective (V.9), the Judge (seed, V.9), the Psychic and the Reader (V.11), the Laboratory and the Sanatorium (VII.5), the Ego and the Persona (V.1), the Archetypal Image (VIII.5), Mercury (II.1), SEEKING (I.2), the Impostor (V.9), the Rational Mind (V.5), the Wizard (V.9), the Teacher and the Student (V.9)*
+*Figure · kin - the Biologist, the Healer, the Coach, the Scientist, and the Detective (V.9), the Judge (seed, V.9), the Psychic and the Reader (V.11), the Laboratory and the Sanatorium (VII.5), the Ego and the Persona (V.1), the Archetypal Image (VIII.5), Mercury (II.1), SEEKING (I.2), the Impostor (V.9), the Rational Mind (V.5), the Wizard (V.9), the Teacher and the Student (V.9), the Antahkarana (I.6)*
 
 At Greenwich in the 1790s a star was timed by eye and ear. The observer put his eye to the telescope, where fine wires crossed the field, listened to the beat of the clock, and judged to a tenth of a second the moment the star touched each wire. In August 1795 the assistant began to set his transits half a second later than the Astronomer Royal, and by January he was eight tenths late. The Astronomer Royal printed the fact, wrote that he saw little hope of the young man returning to a right method, and parted with him. Twenty-five years later Friedrich Bessel, reading the story in Königsberg, timed the same stars beside a colleague and found him later by more than a second, night after night, though each was certain he could not differ by a tenth. Every observer, it turned out, had a lag of his own. Bessel called it the personal equation. The Psychologist is the figure who wants to know a mind and discovers, at the first serious attempt, that the knower's own lag is folded into everything known.
 

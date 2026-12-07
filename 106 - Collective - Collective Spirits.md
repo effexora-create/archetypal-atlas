@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 106 · [Index](00%20-%20Index%20and%20Map.md) · previous [105 Collective - Ecological Roles, Continued](105%20-%20Collective%20-%20Ecological%20Roles%20Continued.md) · next [107 Collective - Digital and Contemporary](107%20-%20Collective%20-%20Digital%20and%20Contemporary.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Layer VI, section VI.4 - presences a collective lives inside, the Spirit of the Times, the Egregore, the Fractal Archetype, the Folk Soul, the Genius Loci, and the Sleepers in the Mountain, with the Wild Hunt, Gaia, and the Spirit of the Depths as seeds.*
 
@@ -13,7 +13,7 @@
 Presences a collective lives inside and that a single person meets as pressure, mood, or voice. Each is an attractor of many minds at once (framework 2.1), experienced as if it were a figure. The family opens with the spirit of an age, goes on to the Egregore, the spirit a group makes of itself, then to the Fractal Archetype, the proportion of the ways a group runs on, and the Folk Soul, the spirit of a people, and closes with the Genius Loci, the spirit of a place.
 
 ### The Spirit of the Times
-*Collective spirit · kin - the collective eras, Acceleration, and the Interregnum (VII.9), cultural complexes (VI.1), Saturn and Neptune (II.1), the Herald (V.9), the White Horseman (V.8), the Algorithm (VI.5), the Egregore (VI.4), the Sleepers in the Mountain (VI.4)*
+*Collective spirit · kin - the collective eras, Acceleration, and the Interregnum (VII.9), cultural complexes (VI.1), Saturn and Neptune (II.1), the Herald (V.9), the White Horseman (V.8), the Algorithm (VI.5), the Egregore (VI.4), the Sleepers in the Mountain (VI.4), MASS-COUNT (I.1)*
 
 It arrives first as a mood that does not belong to anyone. A woman notices that she has been tired in a particular way for two years, a tiredness that sleep does not reach, and then hears the same sentence from her sister, from a colleague, from a stranger in a queue. A young man feels that the future has been cancelled and assumes it is his failure, until he finds a whole generation saying so in the same words. The Spirit of the Times is that discovery. What pressed on one person turns out to press on everyone born near them, and the private weather turns out to be climate. Herder gave the German language a word for it in 1769, *Zeitgeist*, in a quarrel with a scholar who thought an age could be measured with fixed instruments, and the archetype has kept the quarrel alive. It is the felt character of a time, and the open question of who has the right to say what that character is.
 
@@ -50,7 +50,7 @@ In a reading the Spirit of the Times shows when a sorrow or a strain will not re
 **Lines of transformation:** Emergent → dominant → residual is Raymond Williams's line for the cultural forms of a period (*Marxism and Literature*, 1977), and communicative → cultural memory is Jan Assmann's, living recollection hardening into monument after about a saeculum. Słowacki's King-Spirit gives the line its mythic form, a spirit wearing each shape and breaking it.
 
 ### The Egregore
-*Collective spirit · kin - the Spirit of the Times, the Fractal Archetype, and the Folk Soul (VI.4), the Genius Loci (VI.4), cultural complexes (VI.1), Shifting the Burden (VI.2), the Algorithm, the Troll, and the Assistant (VI.5), the Community and the Temple (VII.5), the Exorcist and the Channel (V.11), the Persona and the Shadow (V.1), the Addict (V.9), Eris (II.2), the Apocalypse (VII.9), Jeong (VI.1), the Sleepers in the Mountain (VI.4), ATTRACTION (I.1), Keystone species (VI.3)*
+*Collective spirit · kin - the Spirit of the Times, the Fractal Archetype, and the Folk Soul (VI.4), the Genius Loci (VI.4), cultural complexes (VI.1), Shifting the Burden (VI.2), the Algorithm, the Troll, and the Assistant (VI.5), the Community and the Temple (VII.5), the Exorcist and the Channel (V.11), the Persona and the Shadow (V.1), the Addict (V.9), Eris (II.2), the Apocalypse (VII.9), Jeong (VI.1), the Sleepers in the Mountain (VI.4), ATTRACTION (I.1), Keystone species (VI.3), MASS-COUNT (I.1), COLLECTION (I.1)*
 
 The word means the wakeful ones. In the Book of Enoch two hundred angels, the Watchers, look down at the daughters of men and want them, and their leader is afraid that the others will back out and leave him to pay alone. So they climb Mount Hermon and bind themselves by an oath, each calling a curse on himself if he turns back, and the mountain is named for the binding. The Greek text calls them *egrēgoroi*. The word slept for centuries and came back in odd company. Jan Potocki used it in *The Manuscript Found in Saragossa* for the most illustrious of the fallen angels, Victor Hugo put it into a poem of 1859, and in 1868 the magus Éliphas Lévi fastened it to something new, vast collective beings that "crush us without pity because they are unaware of our existence". Since then an egregore has meant an entity made by a group out of the attention of its members, which goes on to have a life and wants of its own. The archetype was already in the first story. Before there was a being there was an oath, sworn so that no one could leave.
 

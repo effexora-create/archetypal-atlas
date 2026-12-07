@@ -1,8 +1,8 @@
 # Layer III - Processes (the transformation shapes)
 
-> Archetypal Atlas · part 30 · [Index](00%20-%20Index%20and%20Map.md) · previous [24 Principles - The Houses](24%20-%20Principles%20-%20The%20Houses.md) · next [31 Processes - Alchemical Operations](31%20-%20Processes%20-%20Alchemical%20Operations.md)
+> Archetypal Atlas · part 30 · [Index](00%20-%20Index%20and%20Map.md) · previous [25 Principles - The Houses](25%20-%20Principles%20-%20The%20Houses.md) · next [31 Processes - Alchemical Operations](31%20-%20Processes%20-%20Alchemical%20Operations.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *The best-mapped shapes of transformation, the temporal axis of every reading - rites of passage with the Initiation, Communitas, and the Liminoid. The alchemical operations follow in part 31, the ego-Self axis cycle in part 32, the adaptive cycle in part 33, and the constraint arc in part 34.*
 
@@ -24,7 +24,7 @@ Arnold van Gennep, *The Rites of Passage* (1909), and Victor Turner, *The Ritual
 The four names above describe any passage. Two kinds of passage carry an archetype of their own and are written in full below, the Initiation, held by those who went before, and the Liminoid, chosen in leisure and often bought.
 
 ### The Initiation
-*Process · kin - Liminality, Incorporation, and Communitas (III.1), Mortificatio (III.2), the Threshold (VII.4), the Vigil (VII.6), the Threshold Guardian and Master and Apprentice (V.6), the Energy Worker and the Shaman (V.11), Da'ath (I.5), the Liminoid (III.1), the Constitutive Constraint (III.5), the Albedo (III.2), the Teacher and the Student (V.9), Aries (II.4), the Peyote (VIII.6), the Inner Teenager (V.5)*
+*Process · kin - Liminality, Incorporation, and Communitas (III.1), Mortificatio (III.2), the Threshold (VII.4), the Vigil (VII.6), the Threshold Guardian and Master and Apprentice (V.6), the Energy Worker and the Shaman (V.11), Da'ath (I.5), the Liminoid (III.1), the Constitutive Constraint (III.5), the Albedo (III.2), the Teacher and the Student (V.9), Aries (II.4), the Peyote (VIII.6), the Inner Teenager (V.5), Taurus (II.4)*
 
 Initiations teach in degrees, and each degree tells the initiate that the one before was incomplete. This entry is built the same way. Every degree below moves the place where the archetype lives, and the whole of it only comes into view at the seventh.
 
@@ -99,7 +99,7 @@ The hardest distinction in this territory is between initiation and injury. Ever
 **Lines of transformation:** Initiate → initiator is the seventh degree. The Mithraic ladder runs Raven → Bride → Soldier → Lion → Persian → Sun-Runner → Father, the craft degrees of Freemasonry Entered Apprentice → Fellowcraft → Master Mason, and the Siberian initiatory illness sufferer → shaman. Injured → initiated happens only when the ordeal is held and the person received afterward (Reading the Initiation). The downward line is initiated → hazer, the *kot* becoming *rezerwa*, an ordeal that reproduces only itself.
 
 ### Communitas
-*Bond of passage · kin - Separation, Liminality, and Incorporation (III.1), the Initiation and the Liminoid (III.1), the Pilgrimage and Rebirth (III.7), the Community, the Carnival (Festival), and the Arena (Stage) (VII.5), the Feast, the Revolution (Uprising), the Vigil, and the Victory (VII.6), the Crisis (VII.9), the Egregore and the Spirit of the Times (VI.4), the Fool (V.9), the Trickster (V.1), Play (līlā) (IV.1), Coniunctio (III.2), Affiliation (I.3), PLAY and CARE (I.2), LINK and CENTER-PERIPHERY (I.1)*
+*Bond of passage · kin - Separation, Liminality, and Incorporation (III.1), the Initiation and the Liminoid (III.1), the Pilgrimage and Rebirth (III.7), the Community, the Carnival (Festival), and the Arena (Stage) (VII.5), the Feast, the Revolution (Uprising), the Vigil, and the Victory (VII.6), the Crisis (VII.9), the Egregore and the Spirit of the Times (VI.4), the Fool (V.9), the Trickster (V.1), Play (līlā) (IV.1), Coniunctio (III.2), Affiliation (I.3), PLAY and CARE (I.2), LINK and CENTER-PERIPHERY (I.1), MASS-COUNT (I.1), COLLECTION (I.1)*
 
 In the 1950s Victor Turner watched the Ndembu of north-western Zambia install a senior chief. On the night before the installation the chief-elect and his ritual wife were dressed in ragged waist-cloths and made to sit, bowed and silent, in a small shelter of leaves, and anyone in the chiefdom with a grievance could come and abuse him. He was told he was mean, that he had eaten what belonged to others, that he must now share his food and stop his sorcery and his quarrels, and he had to take it without a word. The next day he was installed and owed respect by all who had insulted him. Turner saw in that night something every passage holds. Between a status that has been left and one not yet taken, people are stripped of rank and name, equal and humble, and among those who share the stripping a bond forms that ordinary life does not allow. He called it communitas (*The Ritual Process*, 1969). It is the direct meeting of whole people across every line that usually divides them, and it lasts about as long as the threshold does.
 
@@ -184,9 +184,13 @@ On the Monday after the Temple burns, the crews of Black Rock City begin raking 
 
 **Lines of transformation:** Liminal → liminoid is Turner's line, the obligatory rite turned into a chosen experience [C]. Midsummer wreaths → *Wianki* concert is the Polish line of a rite turned festival [M/E]. Vow → road → shrine → home is the line of the Warsaw pilgrimage, a liminoid that kept its return [E]. Margin → default world is the line of Black Rock City, and of its missing stage [E/P]. Ordeal → product is the degeneration, the threshold sold without elders [C/E]. Experience → integration is the maturation, the third stage made on purpose [P]. Margin → margin → margin is the chase [C].
 
+**Seeds for later entries**
+
+**The Self-Initiation** (seed) - The rite of passage a person performs alone, with no elders to separate them, hold them in the margin, and receive them back, from the solitary self-dedication of modern Wicca (Scott Cunningham, *Wicca*, 1988) and the self-initiations of the magical orders' heirs to the private ordeals people set themselves, a fast, a pilgrimage walked alone, a tattoo, a year of silence toward a family. Arnold van Gennep's three stages need a community at the last (*Les Rites de passage*, 1909), and the self-initiated has to find who will witness the return (the Liminoid, above, and the Reiki Master, seed, V.11). The seed asks who confirms a change a person made alone.
+
 *Layer III continues in [part 31](31%20-%20Processes%20-%20Alchemical%20Operations.md) with the alchemical operations (III.2), in [part 32](32%20-%20Processes%20-%20The%20Ego-Self%20Axis%20Cycle.md) with the ego-Self axis cycle (III.3), in [part 33](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md) with the adaptive cycle (III.4), and in [part 34](34%20-%20Processes%20-%20The%20Constraint%20Arc.md) with the constraint arc (III.5).*
 
 ---
 
-> Archetypal Atlas · part 30 · [Index](00%20-%20Index%20and%20Map.md) · previous [24 Principles - The Houses](24%20-%20Principles%20-%20The%20Houses.md) · next [31 Processes - Alchemical Operations](31%20-%20Processes%20-%20Alchemical%20Operations.md)
+> Archetypal Atlas · part 30 · [Index](00%20-%20Index%20and%20Map.md) · previous [25 Principles - The Houses](25%20-%20Principles%20-%20The%20Houses.md) · next [31 Processes - Alchemical Operations](31%20-%20Processes%20-%20Alchemical%20Operations.md)
 >

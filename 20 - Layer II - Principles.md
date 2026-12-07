@@ -1,8 +1,8 @@
 # Layer II - Principles
 
-> Archetypal Atlas · part 20 · [Index](00%20-%20Index%20and%20Map.md) · previous [156 Substrate - The Inner Instrument](156%20-%20Substrate%20-%20The%20Inner%20Instrument.md) · next [21 Principles - The Elements](21%20-%20Principles%20-%20The%20Elements.md)
+> Archetypal Atlas · part 20 · [Index](00%20-%20Index%20and%20Map.md) · previous [157 Substrate - The Inner Instrument, Continued](157%20-%20Substrate%20-%20The%20Inner%20Instrument%20Continued.md) · next [21 Principles - The Elements](21%20-%20Principles%20-%20The%20Elements.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Multivalent principles with no fixed face, recognizable in any costume - the planets, and the smaller bodies and points astronomy has added since, with Ceres, the first of them found, the Lunar Nodes, and Lilith, the Black Moon, among them.*
 
@@ -16,7 +16,7 @@ The entries follow the bodies outward from the center, so the order itself carri
 ## II.1 The planets [P/C]
 
 ### The Sun
-*Luminary · kin - the Ego, the Hero, the King, Apollo, the 10th House (II.5), the Rubedo (III.2), Aries (II.4), the Peyote (VIII.6), the White Hole (VIII.4)*
+*Luminary · kin - the Ego, the Hero, the King, Apollo, the 10th House (II.5), the Rubedo (III.2), Aries (II.4), the Peyote (VIII.6), the White Hole (VIII.4), the Citrinitas (III.2)*
 
 Somewhere in every family there is a child who discovered early that the room changes temperature when they walk into it. Sometimes it warms. Sometimes it braces. Either way the child learns that they are a source of weather, and the Sun begins its long education in what to do about that.
 
@@ -41,7 +41,7 @@ What makes the archetype interesting is how often it gets confused with its spot
 **Lines of transformation:** Divine Child → King is the line Moore and Gillette trace from the boyhood form to the mature one, and the Sun is the King's principle (V.2). In the Mithraic ladder the sixth grade, the Sun-Runner (*Heliodromus*), passes into the seventh, the Father (the Initiation, III.1). The downward line runs from the radiant center through the performer to the Tyrant, once the light can no longer bear a rival, Apollo flaying Marsyas. Turned toward others as blessing, the Sun's radiance becomes the personal sovereignty of the King of Life (V.8) [S].
 
 ### The Moon
-*Luminary · kin - the Great Mother, the Hearth, the Child, Selene, Artemis, Hecate, the Lunar Nodes (II.2), the Dark Feminine (V.3), the 2nd House (II.5), the Albedo (III.2), the Ibis (VIII.1), Ceres (II.2)*
+*Luminary · kin - the Great Mother, the Hearth, the Child, Selene, Artemis, Hecate, the Lunar Nodes (II.2), the Dark Feminine (V.3), the 2nd House (II.5), the Albedo (III.2), the Ibis (VIII.1), Ceres (II.2), the Citrinitas (III.2), Taurus (II.4)*
 
 The Moon is the archetype everyone first met as a face. Before language, before any self, there was a face bending over the crib, changing with the hours, sometimes full and sometimes turned away, and the whole weather of a small life depended on its phases. Adults spend decades assuming they are past this. Then a partner forgets to text back, and something very old and very lunar wakes up and howls.
 
@@ -87,7 +87,7 @@ The difficulty is that Mercury has no loyalty of its own. It carries a truth or 
 **Lines of transformation:** Hermes → Hermes Trismegistus is a documented historical line, the Greek god merged with Thoth in Hellenistic Egypt and reborn as the thrice-great teacher of the Hermetic writings. In alchemy common quicksilver → philosophical Mercury, the volatile metal becoming the agent of every transformation (Mercurius, read with the Trickster, V.1). Trickster → culture-bringer is Lewis Hyde's line, when crossing a boundary founds a new form (IV.2), and its downward line is trickster → thief with no gift attached.
 
 ### Venus
-*Planet · kin - Aphrodite, Eros, the Lover, the Garden, the Mate-seeking motive, ATTRACTION (I.1), the 2nd House (II.5), the Rebis (V.8), the Cauda Pavonis (III.2)*
+*Planet · kin - Aphrodite, Eros, the Lover, the Garden, the Mate-seeking motive, ATTRACTION (I.1), the 2nd House (II.5), the Rebis (V.8), the Cauda Pavonis (III.2), Taurus (II.4)*
 
 Aphrodite rose out of the sea on a scallop shell, which is the version everyone knows from Botticelli, and the part the painting leaves out is how the foam got there. Kronos castrated his father and threw the severed parts into the ocean, and out of the churned water came the goddess of love. Beauty, in the oldest account, is what happens after violence, made from the remains of a ruler's potency. It is a story worth telling at weddings, with care.
 
@@ -552,5 +552,5 @@ In a session Lilith shows in I won't be told, I'd rather be alone than small, th
 
 ---
 
-> Archetypal Atlas · part 20 · [Index](00%20-%20Index%20and%20Map.md) · previous [156 Substrate - The Inner Instrument](156%20-%20Substrate%20-%20The%20Inner%20Instrument.md) · next [21 Principles - The Elements](21%20-%20Principles%20-%20The%20Elements.md)
+> Archetypal Atlas · part 20 · [Index](00%20-%20Index%20and%20Map.md) · previous [157 Substrate - The Inner Instrument, Continued](157%20-%20Substrate%20-%20The%20Inner%20Instrument%20Continued.md) · next [21 Principles - The Elements](21%20-%20Principles%20-%20The%20Elements.md)
 >

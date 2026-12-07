@@ -1,10 +1,10 @@
 # Backgrounds - Seasons and Weather
 
-> Archetypal Atlas · part 117 · [Index](00%20-%20Index%20and%20Map.md) · previous [116 Backgrounds - Events and Conditions](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md) · next [118 Backgrounds - Eras and the I Ching](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md)
+> Archetypal Atlas · part 118 · [Index](00%20-%20Index%20and%20Map.md) · previous [117 Backgrounds - Events and Conditions, Continued](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md) · next [119 Backgrounds - Eras and the I Ching](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
-*Layer VII, sections VII.7 and VII.8 - the temporal backgrounds with the times of day and the Night, and fast weather with the Aurora, the Eclipse, and the Rainbow. The collective eras and the sixty-four I Ching situations follow in part 118.*
+*Layer VII, sections VII.7 and VII.8 - the temporal backgrounds with the times of day and the Night, and fast weather with the Aurora, the Eclipse, and the Rainbow. The collective eras and the sixty-four I Ching situations follow in part 119.*
 
 ---
 
@@ -168,7 +168,7 @@ Fast, short-lived backgrounds layered over the slower ones. The Aurora, the Ecli
 | Rainbow | covenant after the flood, the bridge between worlds (Bifröst, Iris the messenger), light broken into its colors | the promise that cannot be reached, the gold at its foot that moves as one walks | sudden and brief | stand with the sun behind you and look into the rain |
 
 ### The Aurora
-*Weather · kin - the Rainbow, the Eclipse, Thunder and lightning, and Snow (VII.8), the Storm and the Wildfire (VII.6), the Night (VII.7), the Apocalypse (VII.9), the Herald (V.9), the Ancestor (V.6), the Fox (seed, VIII.1), the Sun and Uranus (Prometheus) (II.1), the Fire (II.3), FEAR and SEEKING (I.2), NEAR-FAR (I.1), the Cauda Pavonis (III.2)*
+*Weather · kin - the Rainbow, the Eclipse, Thunder and lightning, and Snow (VII.8), the Storm and the Wildfire (VII.6), the Night (VII.7), the Apocalypse (VII.9), the Herald (V.9), the Ancestor (V.6), the Fox (seed, VIII.1), the Sun and Uranus (Prometheus) (II.1), the Fire (II.3), FEAR and SEEKING (I.2), NEAR-FAR (I.1), the Cauda Pavonis (III.2), the Citrinitas (III.2)*
 
 On a clear winter night in the north the sky turns green. Curtains of light hang from nowhere, fold and unfold and fold again, brighten along their lower hems, run sideways in slow waves, and fade, and the people standing under them stop talking without deciding to. It is cold, and there is no sound, or almost none. The Aurora is the far storm made light, a disturbance too distant to be felt that arrives as light in the night sky, and each place it reaches reads it by the band its distance lets it see. As a ground it is a phase in which something happening very far away lights up a person's own sky.
 
@@ -304,7 +304,7 @@ The Eclipse speaks in it all went dark for a while, I was eclipsed, I live in he
 **Lines of transformation:** Omen → substitute king → the king spared is the line of the Mesopotamian rite, and gardener → king its strange branch [E/M]. Battle → darkness → peace is the line of 585 before Christ [E/M]. Swallowed → returned through the neck is Rāhu's line, the eclipse that cannot keep what it eats [M]. Darkness → hidden stars → bent light is Eddington's line [E]. Fear → pin on the belly is the line of the customs, the sky's fear carried to the unborn [M/E]. Awe → humility → we is the line of the path of totality [E].
 
 ### The Rainbow
-*Weather · kin - the Aurora, the Eclipse, Rain, Thunder and lightning, and Fog (VII.8), the Storm and the Flood (VII.6), the Wedding (Union) and the Homecoming (VII.6), the Bridge and the Threshold (Door, Gate) (VII.4), the Apocalypse (VII.9), the Uroboros and the Androgyne (V.1), the Rebis (V.8), the Herald (V.9), the Psychopomp (V.11), the Plasma Body (I.5), the Sun, Mercury, and Jupiter (II.1), the Water and the Fire (II.3), NEAR-FAR, LINK, and PATH (I.1), SEEKING and PLAY (I.2), Affiliation (I.3), the Cauda Pavonis (III.2)*
+*Weather · kin - the Aurora, the Eclipse, Rain, Thunder and lightning, and Fog (VII.8), the Storm and the Flood (VII.6), the Wedding (Union) and the Homecoming (VII.6), the Bridge and the Threshold (Door, Gate) (VII.4), the Apocalypse (VII.9), the Uroboros and the Androgyne (V.1), the Rebis (V.8), the Herald (V.9), the Psychopomp (V.11), the Plasma Body (I.5), the Sun, Mercury, and Jupiter (II.1), the Water and the Fire (II.3), NEAR-FAR, LINK, and PATH (I.1), SEEKING and PLAY (I.2), Affiliation (I.3), the Cauda Pavonis (III.2), the Antahkarana (I.6)*
 
 A storm moves off to the east, the sun comes out low behind a woman walking her dog, and on the dark cloud ahead of her a bow of colour stands from one field to the next, red on the outside, violet within, sometimes with a fainter second bow above it in the reverse order and the sky between the two darker than the sky around. Children shout to one another to come and look. Drivers slow down. People take out their phones and send the same picture to someone far away, and in a quarter of an hour it has gone. The Rainbow is light broken into its colours by rain close at hand after the worst has passed. As a ground it is a phase in which a promise appears on the wreckage of a storm, real, shared, and impossible to reach.
 
@@ -364,9 +364,9 @@ In a reading the Rainbow is the ground of a phase in which a sign of hope appear
 
 *Sources - cited inline in the entries.*
 
-*Layer VII continues in [part 118](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md) with the collective eras (VII.9) and the sixty-four I Ching situations (VII.10).*
+*Layer VII continues in [part 119](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md) with the collective eras (VII.9) and the sixty-four I Ching situations (VII.10).*
 
 ---
 
-> Archetypal Atlas · part 117 · [Index](00%20-%20Index%20and%20Map.md) · previous [116 Backgrounds - Events and Conditions](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md) · next [118 Backgrounds - Eras and the I Ching](118%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md)
+> Archetypal Atlas · part 118 · [Index](00%20-%20Index%20and%20Map.md) · previous [117 Backgrounds - Events and Conditions, Continued](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md) · next [119 Backgrounds - Eras and the I Ching](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md)
 >

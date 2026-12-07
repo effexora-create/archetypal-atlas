@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 105 · [Index](00%20-%20Index%20and%20Map.md) · previous [104 Collective - Ecological Roles](104%20-%20Collective%20-%20Ecological%20Roles.md) · next [106 Collective - Collective Spirits](106%20-%20Collective%20-%20Collective%20Spirits.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-11-27.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Layer VI, section VI.3 continued - the first to arrive on bare ground, Pioneer species, the few on whom many depend, Keystone species, the mature end of succession, Climax community and old growth, and the one whose state reports on the whole, Indicator species.*
 
@@ -14,7 +14,7 @@ The section runs on from [part 104](104%20-%20Collective%20-%20Ecological%20Role
 
 
 ### Pioneer species
-*Ecological role · kin - the Producer, the Consumer, the Decomposer, the Scavenger, Keystone species, Mutualist and Symbiont, Invasive species, Climax community and old growth, and Indicator species (VI.3), Exploitation (r) and Reorganization (α) (III.4), Limits to Growth (VI.2), the Desert and the Volcano (VII.3), the Explorer and the Nomad (V.9), the Family Hero (V.6), Earth-diver (IV.1), the Birch (seed, VIII.6), ENABLEMENT and PATH (I.1), SEEKING (I.2), the Mugwort (VIII.6)*
+*Ecological role · kin - the Producer, the Consumer, the Decomposer, the Scavenger, Keystone species, Mutualist and Symbiont, Invasive species, Climax community and old growth, and Indicator species (VI.3), Exploitation (r) and Reorganization (α) (III.4), Limits to Growth (VI.2), the Desert and the Volcano (VII.3), the Explorer and the Nomad (V.9), the Family Hero (V.6), Earth-diver (IV.1), the Birch (seed, VIII.6), ENABLEMENT and PATH (I.1), SEEKING (I.2), the Mugwort (VIII.6), the Amaranth (VIII.6)*
 
 On 14 November 1963 the sea south of Iceland began to boil, and by the time the eruption stopped in June 1967 an island of black tephra and lava stood where there had been water. Iceland named it Surtsey after the fire giant and closed it to everyone except a few scientists, so that for once someone could watch life arrive on ground where nothing had ever lived. In 1965 a sea rocket, *Cakile arctica*, came ashore as a seed in the drift and sprouted on the black sand. Most of the first plants lasted a season or two and were buried by ash or washed off by winter storms, and for twenty years the island stayed a scatter of brave and lonely green. Then in 1986 gulls began to nest on the southern lava, and their droppings, their fish scraps, and the seeds caught in their feathers fed a meadow within a few years. The pioneers were there first, and the meadow came with the birds. That is the archetype's first and most honest fact. Pioneer species is the ecological role of the first to arrive on ground nobody else can live on, and in a life it is the question of what it means to go first, what going first builds, and what it costs to be the one who is never there for what grows afterwards.
 

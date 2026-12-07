@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 125 · [Index](00%20-%20Index%20and%20Map.md) · previous [124 Symbols - Made Things](124%20-%20Symbols%20-%20Made%20Things.md) · next [126 Symbols - Plants](126%20-%20Symbols%20-%20Plants.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
 
 *Layer VIII, sections VIII.4 and VIII.5 - patterns and forms with the Fractal, the Spiral, the Torus, and the White Hole, and the image itself, the form every entry in this layer takes when it arrives. The plants follow in parts 126 and 127 and the surreal in part 128.*
 
@@ -11,7 +11,7 @@
 ## VIII.4 Patterns and forms [E/M/C]
 
 ### The Fractal
-*Pattern · kin - Mercury (II.1), the Third Eye (I.5), the Weaver (IV.2), the Reader (V.11), the Labyrinth (VII.4), the Sage (V.4), SEEKING (I.2), the Algorithm (VI.5), the Spiral (VIII.4), the Fern (VIII.6), Indra's net, the Torus (VIII.4), the Peyote (VIII.6), the White Hole (VIII.4)*
+*Pattern · kin - Mercury (II.1), the Third Eye (I.5), the Weaver (IV.2), the Reader (V.11), the Labyrinth (VII.4), the Sage (V.4), SEEKING (I.2), the Algorithm (VI.5), the Spiral (VIII.4), the Fern (VIII.6), Indra's net, the Torus (VIII.4), the Peyote (VIII.6), the White Hole (VIII.4), MASS-COUNT (I.1)*
 
 How long is the coast of Britain? Lewis Fry Richardson, gathering the lengths of borders, found that neighbouring countries could not agree on the line they shared, and that Spain and Portugal gave their common border as 987 and 1,214 kilometres. Benoit Mandelbrot took up the puzzle in 1967 and gave the answer that made his name. The length depends on the ruler. Walked in hundred-kilometre steps the coast is short, and measured with a metre stick it is far longer, because every bay has bays in it and every headland has smaller headlands, down to the pebbles. In 1975 he named such shapes fractals, from the Latin for broken. The Fractal as an archetype is that discovery made personal, a shape that keeps its character at every scale, so that a part can carry the whole and the size of a thing depends on how closely it is looked at. This entry follows it through five magnifications, and at each one the same three things appear, a picture, the law it shows, and the place where the law runs out.
 
