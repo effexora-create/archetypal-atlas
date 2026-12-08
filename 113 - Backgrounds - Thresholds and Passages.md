@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 113 · [Index](00%20-%20Index%20and%20Map.md) · previous [112 Backgrounds - Landscapes, Continued, and Passages](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md) · next [114 Backgrounds - Social and Built Grounds](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-11-30.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer VII, section VII.4 - the thresholds and passages between grounds, with the Labyrinth and the Sanzu River written in full.*
 
@@ -65,7 +65,7 @@
 - *Mistaken for* - the Bridge
 
 ### The Labyrinth
-*Ground · kin - the Threshold (Door, Gate), the Crossroads, the Narrow Passage (Tunnel), and the Road (VII.4), the Underworld and the Cave (VII.3), the Temple (Sanctuary), the Impossible House, and the Library and the Museum (VII.5), the Initiation (III.1), the Pilgrimage, the Descent, and the Dark Night of the Soul (III.7), Circulatio (seed, III.2), the Enabling Constraint (III.5), the Artificer (seed, IV.2), the Hero and the Shadow (V.1), the Spiral (VIII.4), the Thread (seed, VIII.3), the Cage (VIII.3), the Legs and Soles (I.5), CENTER-PERIPHERY, PATH, and CONTAINER (I.1), SEEKING and FEAR (I.2), LINK (I.1)*
+*Ground · kin - the Threshold (Door, Gate), the Crossroads, the Narrow Passage (Tunnel), and the Road (VII.4), the Underworld and the Cave (VII.3), the Temple (Sanctuary), the Impossible House, and the Library and the Museum (VII.5), the Initiation (III.1), the Pilgrimage, the Descent, and the Dark Night of the Soul (III.7), Circulatio (III.2), the Enabling Constraint (III.5), the Artificer (seed, IV.2), the Hero and the Shadow (V.1), the Spiral (VIII.4), the Thread (seed, VIII.3), the Cage (VIII.3), the Legs and Soles (I.5), CENTER-PERIPHERY, PATH, and CONTAINER (I.1), SEEKING and FEAR (I.2), LINK (I.1), MOVEMENT IN LOOPS (I.1)*
 
 On a clay tablet from Knossos, written around 1400 BCE in the script called Linear B, a scribe recorded a jar of honey for the Mistress of the Labyrinth, *da-pu₂-ri-to-jo po-ti-ni-ja* (KN Gg 702). It is the first time the word is written, and it belongs to a goddess, centuries before any poet set a monster at the center. Around 1200 BCE a scribe at Pylos scratched the figure itself on the back of a tablet, the oldest labyrinth that can be dated. The Labyrinth is the ground of the single winding path to a center, a way that turns away just before arrival and back again, so that progress feels like regression, and in a life it is the question of whether a person is in a labyrinth, a maze, or a net, and what waits at the center.
 

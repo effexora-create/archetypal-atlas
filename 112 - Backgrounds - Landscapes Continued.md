@@ -2,9 +2,9 @@
 
 > Archetypal Atlas · part 112 · [Index](00%20-%20Index%20and%20Map.md) · previous [111 Backgrounds - Landscapes](111%20-%20Backgrounds%20-%20Landscapes.md) · next [113 Backgrounds - Thresholds and Passages](113%20-%20Backgrounds%20-%20Thresholds%20and%20Passages.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
-*Layer VII, section VII.3 continued - the elemental grounds from the Underworld to the Ruins, with the Underworld, the Elysian Fields, the Island, and the Tundra written in full. The thresholds and passages follow in part 113.*
+*Layer VII, section VII.3 continued - the elemental grounds from the Underworld to the Ruins, with the Underworld, the Elysian Fields, the Island, the Tundra, and the Swamp written in full. The thresholds and passages follow in part 113.*
 
 ---
 
@@ -13,7 +13,7 @@
 ## VII.3 Landscapes and elemental grounds, continued [M/C]
 
 ### The Underworld
-*Elemental ground · kin - the Cave, the Ruins, the Well and the Spring, the Volcano, and the Desert (VII.3), the Labyrinth, the Narrow Passage (Tunnel), the Sanzu River, and the Threshold (Door, Gate) (VII.4), the Cemetery and the Prison (VII.5), the Funeral (Mourning), the Long Winter, and the Vigil (VII.6), the Night and Midnight (VII.7), the Descent, the Dark Night of the Soul, and Rebirth (III.7), Nigredo (III.2), Hades, Persephone, and Hecate (V.3), the Shadow (V.1), Thanatos (V.7), the Soul Retriever, the Sin-Eater, and the Shaman (V.11), the Wild Hunt (seed, VI.4), the Mushroom (VIII.2), the World Tree (seed, VIII.6), the Pomegranate (VIII.6), the Bat (VIII.1), Pluto (II.1), Charon (II.2), the Earth (II.3), the Root (I.5), FEAR and PANIC/GRIEF (I.2), the Boiler Room (VII.5), the Elysian Fields (VII.3), the Necromancer (V.11), the 2nd House (II.5), the Psychopomp (V.11), Ceres (II.2), Aries (II.4), SUPERIMPOSITION (I.1)*
+*Elemental ground · kin - the Cave, the Ruins, the Well and the Spring, the Volcano, and the Desert (VII.3), the Labyrinth, the Narrow Passage (Tunnel), the Sanzu River, and the Threshold (Door, Gate) (VII.4), the Cemetery and the Prison (VII.5), the Funeral (Mourning), the Long Winter, and the Vigil (VII.6), the Night and Midnight (VII.7), the Descent, the Dark Night of the Soul, and Rebirth (III.7), Nigredo (III.2), Hades, Persephone, and Hecate (V.3), the Shadow (V.1), Thanatos (V.7), the Soul Retriever, the Sin-Eater, and the Shaman (V.11), the Wild Hunt (seed, VI.4), the Mushroom (VIII.2), the World Tree (seed, VIII.6), the Pomegranate (VIII.6), the Bat (VIII.1), Pluto (II.1), Charon (II.2), the Earth (II.3), the Root (I.5), FEAR and PANIC/GRIEF (I.2), the Boiler Room (VII.5), the Elysian Fields (VII.3), the Necromancer (V.11), the 2nd House (II.5), the Psychopomp (V.11), Ceres (II.2), Aries (II.4), SUPERIMPOSITION (I.1), the Swamp (VII.3)*
 
 In a Sumerian poem written down early in the second millennium before Christ, Inanna, queen of heaven, sets her mind on the great below. Before she goes she tells her minister Ninshubur what to do if she does not come back. At each of the seven gates of her sister Ereshkigal's city the gatekeeper Neti takes something from her, the crown, the beads at her throat, the double strand on her breast, the pectoral, the gold ring, the measuring rod and line, and last her royal robe, and each time she protests he answers that the rites of the underworld are being fulfilled and she must not question them. She arrives naked and bowed. The judges of the dead pass sentence, Ereshkigal fixes on her the eye of death, and her corpse is hung on a hook. After three days and three nights Ninshubur goes from god to god, and only Enki helps. From the dirt under his fingernails he makes two small creatures, who slip into the underworld like flies, find Ereshkigal groaning as if in labour, and groan with her, and when she offers them gifts for their sympathy they ask for the corpse on the hook, sprinkle it with the food and water of life, and Inanna rises. Nobody comes up from below without a substitute, and she gives the demons her husband Dumuzi. The Underworld is the ground beneath every ground, the place of the dead, of what is buried, and of the source, entered by descent through gates that strip, and left, when it is left, by a law that takes something in exchange.
 
@@ -248,17 +248,71 @@ A reader meets the Island when an asker describes a life apart, chosen or impose
 **Lines of transformation:** Mainland → island is the line of the rising sea and the broken-off relict [E]. Sea floor → island → atoll is the oceanic island's life, ended as a ring held up by what grew on it [E]. Catch → land is Māui's line, shaped by what is done before the rite [M]. Refuge → prison is the degeneration when the boat passes to another hand, the line of Solovki [E]. Castaway → islander is the conversion of the ʻAta boys, the fire kept and the quarrel parted [E]. Islands in a far sea → a sea of islands is Hauʻofa's conversion of the reading [C].
 
 ### The Swamp
-- *Light* - the fertility of decomposition, the in-between of land and water, hidden life, rich ground for the next growth
-- *Shadow* - being bogged down, every step sinking, miasma, the stuckness of half-processed feeling
-- *Pace* - viscous
-- *Prospect / refuge* - low prospect, low refuge
-- *Opportunities* - composting old material, slow transformation of what died, contact with the half-formed
-- *Conditions* - struggle makes it worse, no firm ground, things rot
-- *Asks* - stop thrashing, spread one's weight, move slowly toward firmer ground, let the decay do its work
-- *Inhabitants* - the Bog Witch, the will-o'-the-wisp, the heron who waits
-- *Signs* - "I'm stuck", "everything I try sinks", unresolved emotions mixing together
-- *Exit* - firm ground reached slowly, or the drained swamp turning into fertile field
-- *Mistaken for* - the Wasteland. The Swamp is wet with too much unprocessed life, and the Wasteland is dry from a wound.
+*Ground · kin - the River, the Lagoon, the Jungle, the Tundra (Ice), the Underworld, and the Wasteland (VII.3), the Lake (seed, VII.3), the Calm (Doldrums) and the Long Winter (seeds, VII.6), the Nigredo (III.2), the Decomposer (VI.3), the Mushroom (VIII.2), the Fern and the Lotus (VIII.6), the Lagotto Romagnolo (VIII.1), the Frog (seed, VIII.1), the Water and the Earth (II.3), BLOCKAGE and PATH (I.1), FEAR and SEEKING (I.2)*
+
+Daniel reads the fourth letter from the same office standing up, and opens the laptop, and by bedtime he has a plan. The plan is a loan to pay off the loan. By spring there is a second plan. We have been like this since the firm went under, the two of us, and every time he pulls one foot free the other goes in deeper.
+
+#### The mud at low tide
+
+When he was a boy his father walked him out across the mud at low tide, and his foot went in to the knee and would not come back. He pulled, and it went further in. His father knelt beside him, very calm, and told him to stop pulling and to move the foot in small circles, slowly, and to lean back, right back, until he was nearly lying on the mud. It took a long time. The mud let go with a noise like a kiss. You won't go under in this, his father said, it can't take more than half of you. What drowns people out here is the tide coming in while they are still pulling.
+
+Daniel tells it at a dinner party as a funny story, doing his father's voice, and everybody laughs, and I watch him tell it.
+
+#### Lights over the reeds
+
+Late at night he finds things. A man in an online group who doubled his money in a month. A franchise. A cousin with a contact. They come up in the dark like lights over a marsh, always a little way off the path, always moving off when you go toward them. In the villages east of here people used to say that the lights over the bog were the souls of surveyors who had cheated someone over a boundary, and that they led walkers off the path into deep water, and that whoever followed one and lived owed a Mass. I tell Daniel this and he laughs, and the next evening he is on the phone to the cousin.
+
+Our friends stand on the dry bank and call out advice. Just declare bankruptcy. Just sell the house. Just get a job, any job. My sister says just, and I put the phone down on her, and ring her back an hour later to say sorry.
+
+#### Fresh reeds
+
+In the south of Iraq, where the two great rivers spread out into marsh before the sea, families built the ground they lived on. They pushed a fence of tall reeds into the water, filled it with rushes, trampled them down, and bent the fence over the top, and when the floor went soft and the water began to come up through it, nobody moved house. The owner cut an armful of new reeds and laid it down, and the next day another.
+
+One morning I do the first thing in two years that is not a plan. I ring the office that sends the letters and ask what the smallest payment would be. It is a sum we can find. The week after, Daniel cuts the hedge, which he has not touched since the firm closed, and goes on clipping long after it is straight.
+
+Once a week now, after our son has gone to bed, we open every envelope together, all of them, without talking, and take from the pile only what can be done that week.
+
+#### The ditch
+
+Our son says one evening that his dad is funnier than he used to be. Daniel laughs, and then goes out into the garden and stands barefoot on the wet grass, and I do not go after him.
+
+There is a heron on the drainage ditch behind the estate that stands so still in the shallow water that people walk past without seeing it. On our walks Daniel has started stopping on the little bridge to look for it. Some weeks it is there.
+
+#### The Swamp in a reading
+
+The ground speaks in the language of sinking and being stuck. It speaks in I'm stuck, I'm bogged down, the harder I try the deeper I go, I can't get a foothold, it's a quagmire, it's all a mess, I just need one big break, nothing moves, I'm drowning in paperwork, everything is mixed up together. It shows itself in debt and long lawsuits, in divorces and inheritances that drag on for years, in depression and grief that will not move, in bureaucracy, in long care for someone ill, in a firm or a family that has gone soft underfoot, and in the seasons of thaw and mud. In dreams it shows as mud that holds the feet, reeds closing the view, black water, a light moving over a marsh, a boot left behind, and a heron standing still.
+
+The questions ask how a person is moving in it. Where are you pulling hardest, and what happens when you pull? What would leaning back look like this week? Which lights are you following at night? What armful could you lay down tomorrow? Who is calling from the dry bank, and who knows the way in? What is rotting here, and what might it feed?
+
+#### The ground in eleven fields
+
+- *Light* - the fertility of decomposition, the in-between of land and water, hidden life, rich ground for the next growth, and a slowness in which what has died becomes soil
+- *Shadow* - being bogged down, every step sinking, miasma, the stuckness of half-processed feeling, the panic of pulling harder, and the lights that lead off the path
+- *Pace* - viscous, counted in small circles and armfuls of reeds, with the tide as the one fast thing
+- *Prospect / refuge* - low prospect, low refuge, the reeds closing the view and the mud giving no place to hide
+- *Opportunities* - composting old material, slow transformation of what died, contact with the half-formed, small daily acts that keep a floor above the water, and learning to lean back and let others take some of the weight
+- *Conditions* - struggle makes it worse, no firm ground, things rot, advice comes from the dry bank, and false lights come at night
+- *Asks* - stop thrashing, spread one's weight, move slowly toward firmer ground, let the decay do its work, lay down fresh reeds each day, and go in without noise, taking only what is needed
+- *Inhabitants* - the Bog Witch, the will-o'-the-wisp, the heron who waits, the friend on the bank who says just, the one who knows the way in, and the reed-cutter
+- *Signs* - "I'm stuck", "everything I try sinks", unresolved emotions mixing together, "the harder I try the worse it gets", envelopes left unopened, plans made at midnight
+- *Exit* - firm ground reached slowly, the drained swamp turning into fertile field, though a marsh drained by force dies with the people who lived on it, or a way of living on the water found
+- *Mistaken for* - the Wasteland. The Swamp is wet with too much unprocessed life, and the Wasteland is dry from a wound. The Calm (Doldrums) (VII.6) is the ground with no wind to move by, and the Swamp the ground with nothing firm to push against. The Long Winter (VII.6) holds life frozen, and the Swamp holds it soft and rotting.
+
+#### The six fields
+
+**Core principle:** The Swamp is the ground of the stuck and the fertile in one - wet land where solid and liquid mix, every step sinks, and struggle deepens the hold, and where what dies is kept and turned into the richest soil, a ground crossed by slowness, spread weight, small daily acts, and respect, and lost to panic and to lights that lead off the path.
+
+**Purposes of appearance:** It appears in debt, bankruptcy, and long lawsuits, in divorces and inheritances that drag, in depression and grief that do not move, in bureaucracy and paperwork, in long illness and long care, in firms and families gone soft underfoot, in addiction's middle years, in thaw and the seasons of mud, and whenever every attempt to get free makes things worse.
+
+**Dynamics & mechanics:** A. Khaldoun, E. Eiser, G. H. Wegdam, and Daniel Bonn found that quicksand liquefies under a tiny change of stress, that pulling a foot free at a centimetre a second takes about ten thousand newtons, the force to lift a small car, that a body half as dense as the sand sinks no further than the waist, and that slow circling and leaning back let water in and free the leg, so that the danger is the tide and not the sand ("Liquefaction of quicksand under stress", *Nature*, 2005) [E]. Wilfred Thesiger lived among the Ma'dan of the Mesopotamian marshes and described the built island, the *kibasha*, a fence of reeds filled with trodden rushes and kept above the water with fresh armfuls, and lost to a family that leaves it empty for a year (*The Marsh Arabs*, 1964), Gavin Maxwell travelled with him (*A Reed Shaken by the Wind*, 1957), and M. Shepperson described the *mudhif* of reed arches raised by many hands (2026) [C/E]. Hassan Partow's report for UNEP set the marshes at 15,000 to 20,000 square kilometres in the 1970s and under 1,300 by 2000, drained in the early 1990s (2001), water returned to about two fifths by 2004, the Ahwar of Southern Iraq were listed by UNESCO in 2016, drought dried most of them again from 2021, with thousands of buffalo dead in 2023 and the site judged critical by the IUCN in 2025, and the rains of 2026 brought a third of the marsh back under water (Reuters, May 2026) [E]. Annu Jalais described the Sundarbans, where Bonbibi, honoured by Muslim and Hindu forest workers alike, saved the poor boy Dukhe from the tiger-demon Dokkhin Rai in the *Johuranama*, and where empty hands means without guns and without wealth (*Forest of Tigers*, 2010), Amitav Ghosh retold the tale (*The Hungry Tide*, 2004, *Gun Island*, 2019, *Jungle Nama*, 2021), M. R. H. Siddique and M. Hossain recorded the honey collectors' silence, crimson cloth, and young combs left (*People and Nature*, 2026), and DasGupta the tiger widows barred from the boats (2023) [M/C/E]. Y. Xia, R. N. Zare, and colleagues produced the cool blue light of the will-o'-the-wisp in the laboratory as microlightning between bubbles of marsh gas (*PNAS*, 2025), after Luigi Garlaschelli and P. Boschetti had found no good evidence for phosphine, and Polish folklore reads the *błędne ogniki* as the souls of dishonest surveyors and of the unbaptised, who lead walkers into the bog (Dźwigoł, Wróblewski) [M/E]. Robert Whittaker placed swamps and marshes beside tropical rainforest in yearly growth, about 2,000 grams a square metre (1975), with the Ramsar *Global Wetland Outlook* (2018), and UNEP's *Global Peatlands Assessment* found peatlands on three to four per cent of the land holding twice the carbon of all forest biomass (2022) [E]. Tollund Man, found by the Højgaard family cutting peat on 6 May 1950 and dated to about 400 BCE (Nielsen and colleagues, 2018), shows what a bog keeps, the face whole while the bone softens [E]. The 707,088 people of Polesie who gave their language as *tutejszy*, from here, in the census of 1931 (Cichoracki, 2014), Sławomir Łotysz's history of the Pinsk marshes (2022), Ryszard Kapuściński's opening at the bridge of Pinsk (*Imperium*, 1993), and the Biebrza marshes give the Polish marsh, and Psalm 69 ("I sink in deep mire, where there is no standing") and John Bunyan's Slough of Despond, with its sunken steps and its twenty thousand cart-loads of wholesome instructions (1678), the oldest images of the ground in English [M/C]. Sona Dimidjian and colleagues found behavioural activation, acting from a plan rather than a mood, as effective as medication for severe depression in one trial (2006), a finding not every later trial repeated (Lorenzo-Luaces and Dobson, 2019), and Susan Nolen-Hoeksema, Blair Wisco, and Sonja Lyubomirsky found that rumination gets in the way of the acts that would free a person (2008) [E]. The mechanism is a ground in which effort applied as force deepens the hold, while slow, spread, and repeated small acts restore footing, the pulling of rumination and the false lights of the quick escape keep a person in, and what is held there long enough decomposes into fertility [E/S]. The image schemas are BLOCKAGE in the hold and PATH lost and found again (I.1), the affects FEAR in the panic and SEEKING in the false lights (I.2), and the elements the Water and the Earth mixed (II.3) [S]. ↔ The Wasteland (VII.3) is the ground dried by a wound, the Calm (Doldrums) (VII.6) the ground with no wind, and the Long Winter (VII.6) the ground frozen. The Nigredo (III.2) is the rotting in the vessel, the Decomposer (VI.3) the role that turns the dead to soil, and the Lotus (VIII.6) the flower that rises clean out of the mud. The bipolarity runs between the hold that deepens with every pull and the soft ground that feeds what grows next, and the flip comes when a person stops pulling and leans back, or when a swamp is drained by force and its life dies with it.
+
+**Light pole:** Slowness that lets a life recompose, small daily acts that keep a floor above the water, help that spreads the weight, respect for a ground that cannot be conquered, and what has died in a person turning into soil for what comes next.
+
+**Shadow pole:** The inflated face is the thrashing - plan after plan, loans to pay loans, every lit promise followed off the path, and the tide coming in while a person pulls. The deflated face is the sinking given up to - the envelopes unopened, the mud taken for home, and a life left to rot without feeding anything.
+
+**Task of integration:** Stop pulling, and lay down fresh reeds. Integration asks a person to notice where effort is deepening the hold, to lean back and let others take some of the weight, to move in small circles toward firmer ground, to do one small thing each day that keeps a floor above the water, to refuse the lights that lead off the path, and to let what has died in them become the ground of what comes next.
+
+**Lines of transformation:** Foot caught → pull → deeper → stop → small circles → lean back → free is the line of quicksand [E]. Floor flooding → fresh reeds laid → floor above the water is the line of the *kibasha* [C]. Marsh → drained → desert → reflooded in part → drought → rain is the line of the Ahwar [E]. Boy left to the tiger → Bonbibi → home on her crocodile is the line of Dukhe [M]. Light over the bog → off the path → deep water is the line of the *błędne ogniki* [M]. Mud and rot → peat → the richest soil is the line of what the swamp keeps [E].
 
 ### The Plain (and Steppe)
 - *Light* - open horizon, freedom of movement, the long journey, sky over everything

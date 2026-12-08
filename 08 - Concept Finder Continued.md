@@ -41,6 +41,8 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *just one more · it's incomplete · I need the whole set · I can't get rid of any of them* → [COLLECTION](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#collection) (I.1)
 - *it speaks in it just happened · it broke by itself · it wasn't me · they made me do it* → [AGENCY](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#agency) (I.1)
 - *it speaks in I feel dirty · it's filthy · I need a shower after that · I can't stand the mess* → [CLEAN-DIRTY](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#clean-dirty) (I.1)
+- *it speaks in round and round · here we go again · I keep ending up in the same place · it never ends* → [MOVEMENT IN LOOPS](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#movement-in-loops) (I.1)
+- *it speaks in I had a bad feeling about it before I even read it · it's all going downhill · things are looking up · that's a plus* → [PLUS-MINUS](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#plus-minus) (I.1)
 - *it speaks in I'm here · I just want to feel alive · I feel nothing · I don't feel real* → [Core SELF](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#core-self) (I.2)
 - *I need something new · there must be more than this · I'll be happy when · I can't settle* → [SEEKING](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#seeking) (I.2)
 - *it's not fair · how dare they · I'm so angry I could · I'm not angry* → [RAGE](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#rage) (I.2)
@@ -51,6 +53,9 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I don't feel anything anymore · I can't stop thinking about him · we're like flatmates · I feel alive again* → [LUST](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#lust) (I.2)
 - *it speaks in I didn't see it coming · it came out of nowhere · I nearly jumped out of my skin · you scared me* → [SURPRISE-STARTLE](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#surprise-startle) (I.2)
 - *it speaks in I can't stand myself · I'm so stupid · I hate myself · I'm disgusting* → [SELF-HOSTILITY](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#self-hostility) (I.2)
+- *it speaks in I'm shy · I'm the quiet one · I never know what to say · I'd rather text* → [SHYNESS](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#shyness) (I.2)
+- *it speaks in I wanted the ground to swallow me · I could have died · everyone saw · I can't show my face there again* → [SHAME-HUMILIATION](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#shame-humiliation) (I.2)
+- *it speaks in good for her · I suppose · why her and not me · she only got it because* → [ENVY](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#envy) (I.2)
 - *I need to feel safe · I don't trust them · I always sit facing the door · I check the locks twice* → [Self-protection](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#self-protection) (I.3)
 - *it makes my skin crawl · I feel dirty · I need a shower after seeing him · I can't touch that* → [Disease avoidance](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#disease-avoidance) (I.3)
 - *I'm leaking energy · I can't collect myself · I can't see the point · that was the last drop* → [the Bindu](153%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Four.md#the-bindu) (I.5)
@@ -88,11 +93,13 @@ The phrases come from the paragraph of each entry that says what the archetype s
 ### Layer III - Processes
 
 - *we were like a family · I've never felt that close to anyone since · nothing will ever be like that summer · since the shelter I can't stand ordinary life* → [Communitas](30%20-%20Layer%20III%20-%20Processes.md#communitas) (III.1)
+- *nobody was going to do it so I did it myself · I wanted something to show for it · I didn't tell anyone · does it count if nobody saw* → [the Self-Initiation](30%20-%20Layer%20III%20-%20Processes.md#the-self-initiation) (III.1)
 - *everything I built has fallen apart · I don't recognise myself · I can't see the point · I'm stuck in the dark* → [the Nigredo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-nigredo) (III.2)
 - *suddenly I feel everything · colour is coming back · I want to try everything · everything seems possible* → [the Cauda Pavonis](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-cauda-pavonis) (III.2)
 - *I can finally see it clearly · I needed silence · it's quiet now · I'm clean* → [the Albedo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-albedo) (III.2)
 - *now I finally get it · I see it in daylight · it's time to do something with what I've learned · I'm tired of understanding* → [the Citrinitas](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-citrinitas) (III.2)
 - *I finally feel it in my body · I'm back in my life · I stopped explaining it and started living it · I want to give something back* → [the Rubedo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-rubedo) (III.2)
+- *I keep going back to it · I can't stop thinking about it · here I go again · I've told you this before* → [Circulatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#circulatio) (III.2)
 - *everything is possible · I'm saying yes to everything · I'm starting from scratch · it's a gold rush* → [Exploitation (r)](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md#exploitation-r) (III.4)
 - *I've built all this · I can't let it go · everything depends on me · it's always been done this way* → [Conservation (K)](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md#conservation-k) (III.4)
 - *everything fell apart · I lost everything · I don't know who I am anymore · it ended overnight* → [Release (Ω)](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md#release-ω) (III.4)
@@ -101,6 +108,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I can't let go now after everything I've put in · if I just work harder · it's always been this way · I'm holding everything together* → [the Traps](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md#the-traps) (III.4)
 - *since I took this on, everything opened · give me a deadline and I'll write · I need a container · the less I had, the more I made* → [the Enabling Constraint](34%20-%20Processes%20-%20The%20Constraint%20Arc.md#the-enabling-constraint) (III.5)
 - *this is who I am · I've always done it this way · I can't imagine my life without it · it's in my blood* → [the Constitutive Constraint](34%20-%20Processes%20-%20The%20Constraint%20Arc.md#the-constitutive-constraint) (III.5)
+- *we don't do that · that's how we've always managed · you know what happened last time · rules are rules* → [the Governing Constraint](34%20-%20Processes%20-%20The%20Constraint%20Arc.md#the-governing-constraint) (III.5)
 - *I hit bottom · I can't see a way out · I'm climbing out · it got worse before it got better* → [Man in a hole](35%20-%20Processes%20-%20Narrative%20Arcs%20and%20Journey%20Templates.md#man-in-a-hole) (III.6)
 - *I saw what I was doing · I can't believe I was that person · it hit me · I need to make it right* → [the Metanoia](35%20-%20Processes%20-%20Narrative%20Arcs%20and%20Journey%20Templates.md#the-metanoia) (III.7)
 - *everyone's looking at me · I don't know who I am around them · I'm different with every group · I can't be myself there* → [the Thespian at the Oasis](36%20-%20Processes%20-%20Journey%20Templates%20Continued.md#the-thespian-at-the-oasis) (III.7)
@@ -122,6 +130,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *the answer came to me as I was falling asleep · I keep having the same dream · I live in my head · I don't dream any more* → [the Dreamer](43%20-%20Creation%20-%20Creator%20Faces.md#the-dreamer) (IV.2)
 - *I need to move before I can think · I only feel like myself on the dance floor · I can't stop · everything is a rush* → [the Dancer](43%20-%20Creation%20-%20Creator%20Faces.md#the-dancer) (IV.2)
 - *everything I make is correct and nobody feels anything · I only come alive on stage when I'm falling apart · I'm afraid that if I let it out I won't be able to stop · my best work came out of the worst year of my life* → [Duende](43%20-%20Creation%20-%20Creator%20Faces.md#duende) (IV.2)
+- *it speaks in it might come in handy · don't throw that out · what have we got · it'll do for now* → [the Bricoleur](43%20-%20Creation%20-%20Creator%20Faces.md#the-bricoleur) (IV.2)
 - *I've tried everything · I'm stuck · I need to sleep on it · it came to me in the shower* → [Wallas's four stages](44%20-%20Creation%20-%20The%20Creative%20Process.md#wallass-four-stages) (IV.3)
 
 ### Layer V - Figures
@@ -168,6 +177,8 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I know I'm meant for something big · I'm not ready yet · I have to heal myself first · I'm too broken to help anyone* → [the Lost Messiah](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-lost-messiah) (V.9)
 - *I'll rest when it's done · I don't know how to do nothing · nobody else does it properly · I feel guilty when I'm not working* → [the Workaholic](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-workaholic) (V.9)
 - *I need someone to show me · I learned everything from her · I'm always the one explaining · nobody ever taught me* → [the Teacher and the Student](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-teacher-and-the-student) (V.9)
+- *don't mind me · I'll eat later · someone has to do it · after everything I've done* → [the Martyr](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-martyr) (V.9)
+- *they're my girls · it's a business, you can't get attached · I know every one of them · the numbers don't lie* → [the Zootechnician](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-zootechnician) (V.9)
 - *I saw a light that knew me · I was loved without conditions · I was shown my whole life · they told me to go back* → [the Being of Light](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md#the-being-of-light) (V.11)
 - *something was in the room · I couldn't move · it sat on me · there was a shadow in the corner* → [the Being of Darkness](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md#the-being-of-darkness) (V.11)
 - *I wrote it all down · I need to keep track · it isn't fair · what goes around comes around* → [Thoth and Ma'at](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md#thoth-and-maat) (V.11)
@@ -177,6 +188,8 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *something got into me · it isn't me who says these things · the words came from somewhere else · the house doesn't feel empty* → [the Djinn](83%20-%20Figures%20-%20Subtle%20Practice%20Part%20Four.md#the-djinn) (V.11)
 - *who am I really · I'm not my thoughts · I watch myself from a distance · none of it is really me* → [the Jnani](83%20-%20Figures%20-%20Subtle%20Practice%20Part%20Four.md#the-jnani) (V.11)
 - *I want something natural · my grandmother used to make it · I don't trust pills · I grow my own* → [the Herbalist](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md#the-herbalist) (V.11)
+- *it's not me · I'm only the channel · it goes where it's needed · I felt heat over your shoulder* → [the Reiki Healer](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md#the-reiki-healer) (V.11)
+- *my lineage goes back to · I was attuned by · I can pass it on now · I paid for my master level* → [the Reiki Master](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md#the-reiki-master) (V.11)
 
 ### Layer VI - Collective and Systemic
 
@@ -202,16 +215,20 @@ The phrases come from the paragraph of each entry that says what the archetype s
 
 - *I need somewhere quiet for a while · I'm in between · I'm not ready for the open sea · it's safe here* → [the Lagoon](111%20-%20Backgrounds%20-%20Landscapes.md#the-lagoon) (VII.3)
 - *nothing is happening · everything I relied on has dried up · I'm running on empty · I feel stripped bare* → [the Desert](111%20-%20Backgrounds%20-%20Landscapes.md#the-desert) (VII.3)
+- *it speaks in I'm stuck · I'm bogged down · the harder I try the deeper I go · I can't get a foothold* → [the Swamp](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-swamp) (VII.3)
 - *I keep coming back to the same issues · I'm going round in circles · just when I'm close it slips away · I'm lost* → [the Labyrinth](113%20-%20Backgrounds%20-%20Thresholds%20and%20Passages.md#the-labyrinth) (VII.4)
+- *it's only for a night · it's temporary · I'm between places · I'm just a temp* → [the Inn (Waystation)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-inn-waystation) (VII.5)
 - *we did it · I finally won · they can't touch me now · I proved them all wrong* → [the Victory](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-victory) (VII.6)
 - *those were the days · we were happy and didn't know it · I peaked at thirty-five · it'll never be like that again* → [the Golden Age (a personal peak)](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-golden-age-a-personal-peak) (VII.6)
 - *I never saw it coming · I should have known · how could she · I'll never trust anyone again* → [the Betrayal](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-betrayal) (VII.6)
 - *it speaks in they found something · I have · they said it's · I can't remember what he told me* → [the Diagnosis](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-diagnosis) (VII.6)
 - *I can't sleep · it all comes back at three in the morning · everything looks worse at night · I do my best thinking after midnight* → [the Night](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-night) (VII.7)
 - *it all went dark for a while · I was eclipsed · I live in her shadow · I saw things I had never seen* → [the Eclipse](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-eclipse) (VII.8)
+- *everything is happening at once · it can't go on like this · something has to give · I'm in crisis* → [the Crisis](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#the-crisis) (VII.9)
 
 ### Layer VIII - Symbols
 
+- *fly up and ask for me · bring me bread · it landed on me so it must be luck · I'm waiting for an answer* → [the Ladybird](120%20-%20Layer%20VIII%20-%20Symbols.md#the-ladybird) (VIII.1)
 - *I carry everything · they put it all on me · I'm just the workhorse · I won't be pushed* → [the Donkey](121%20-%20Symbols%20-%20Animals%20Continued.md#the-donkey) (VIII.1)
 - *I know it will burn me and I go back anyway · I'm drawn to it · I only come alive at night · nobody notices me* → [the Moth](122%20-%20Symbols%20-%20Animals%20Part%20Four.md#the-moth) (VIII.1)
 - *I knew before anyone told me · I only understood it when it was over · I hear what people don't say · I'm awake every night at three* → [the Owl](122%20-%20Symbols%20-%20Animals%20Part%20Four.md#the-owl) (VIII.1)
@@ -225,12 +242,15 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I'm marching to my own drum · I've lost my rhythm · my heart is pounding · someone else is setting the pace* → [the Drum](124%20-%20Symbols%20-%20Made%20Things.md#the-drum) (VIII.3)
 - *I put on a face · I wear a mask at work · nobody sees the real me · I couldn't keep it up any longer* → [the Mask](124%20-%20Symbols%20-%20Made%20Things.md#the-mask) (VIII.3)
 - *I'm the wild card · nobody knows what I'll do · I can fit in anywhere · they always use me to fill the gap* → [the Wild Card](124%20-%20Symbols%20-%20Made%20Things.md#the-wild-card) (VIII.3)
+- *swear it · I'll never forget this · god help you if you break it · I'll hold you to that* → [the Nail Figure](124%20-%20Symbols%20-%20Made%20Things.md#the-nail-figure) (VIII.3)
 - *what goes around comes around · it all comes back to me · I keep circling the same thing · I give and give and nothing comes back* → [the Torus](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-torus) (VIII.4)
 - *I'm fine · don't worry about me · I don't need anything · I'd rather give than get* → [the White Hole](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-white-hole) (VIII.4)
 - *I just need to take the edge off · it helps me sleep · it's the only thing that helps the pain · I'm just chilling* → [the Cannabis](127%20-%20Symbols%20-%20Plants%20Continued.md#the-cannabis) (VIII.6)
 - *I need to see it clearly · I have to go there myself · I want to be shown · it's a long road* → [the Peyote](127%20-%20Symbols%20-%20Plants%20Continued.md#the-peyote) (VIII.6)
 - *some things never fade · I'll love her forever · it's still with me after all these years · I want to be remembered* → [the Amaranth](127%20-%20Symbols%20-%20Plants%20Continued.md#the-amaranth) (VIII.6)
 - *it speaks in I'm a bit vanilla · it's nothing special · it's just the usual · it smells like home* → [the Vanilla](127%20-%20Symbols%20-%20Plants%20Continued.md#the-vanilla) (VIII.6)
+- *it speaks in put something cool on it · I can wait · I'm used to it · I'll survive on nothing* → [the Aloe Vera](127%20-%20Symbols%20-%20Plants%20Continued.md#the-aloe-vera) (VIII.6)
+- *I watch myself from the outside · it's like I'm behind glass · I live in my head · who is actually deciding this* → [the Homunculus](128%20-%20Symbols%20-%20The%20Surreal.md#the-homunculus) (VIII.7)
 
 ---
 

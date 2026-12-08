@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 152 · [Index](00%20-%20Index%20and%20Map.md) · previous [151 Substrate - The Subtle Body, Continued](151%20-%20Substrate%20-%20The%20Subtle%20Body%20Continued.md) · next [153 Substrate - The Subtle Body, Part Four](153%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Four.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer I, section I.5 continued - the Throat, the Knees, the Earth Star, and the Etheric Template, which finish the reading of the body from above the head to below the feet, then the thirteen-centre map with the Cheeks and the Chin on the face, the High Heart in the upper chest, and the Navel.*
 
@@ -219,7 +219,7 @@ The centers of this family follow a map that Cezary works with. Its twelve stati
 Off the axis the map names the Cheeks, the Shoulders, the Knees, the Palate, the Soul Star, the Bindu at the back of the skull beside the Alta Major, and the Liver and the Breasts (parts 153 and 154), which are entries of this family, the Thymus, which is read inside the High Heart, the Earth Core below the Earth Star and the Collarbone, which wait as seeds or have none yet, the Hara, written in full in part 155, and the Shanks, which are read inside the Legs and Soles (part 154) [P]. Three cautions hold for every row. The book layer is a living author's work and is paraphrased here, never quoted. The colours, the tones, and the ring are tradition of this century and are marked [P]. Where the map and an older record disagree, an entry gives both and says which is which.
 
 ### The Cheeks
-*Subtle center · kin - the Diamond Eye, the Nosetip, the Chin, and the High Heart (I.5), the Persona, the Shadow, and the Other (V.1), the Mask (VIII.3), the Faceless (VIII.7), the Lover (V.7), the Mother (V.3), the Victim and the Rebel (V.9), the Warrior (V.2), the Funeral (Mourning) (VII.6), Venus and Mars (II.1), Status and Affiliation (I.3), CARE and RAGE (I.2), SURFACE (I.1)*
+*Subtle center · kin - the Diamond Eye, the Nosetip, the Chin, and the High Heart (I.5), the Persona, the Shadow, and the Other (V.1), the Mask (VIII.3), the Faceless (VIII.7), the Lover (V.7), the Mother (V.3), the Victim and the Rebel (V.9), the Warrior (V.2), the Funeral (Mourning) (VII.6), Venus and Mars (II.1), Status and Affiliation (I.3), CARE and RAGE (I.2), SURFACE (I.1), SHYNESS (I.2), SHAME-HUMILIATION (I.2)*
 
 *One cheek.* Touch a newborn on the cheek and its head turns toward the finger and its mouth opens. The first thing a cheek does is find whoever touched it.
 

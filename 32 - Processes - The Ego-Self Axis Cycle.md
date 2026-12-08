@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 32 · [Index](00%20-%20Index%20and%20Map.md) · previous [31 Processes - Alchemical Operations](31%20-%20Processes%20-%20Alchemical%20Operations.md) · next [33 Processes - The Adaptive Cycle](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer III continued, section III.3 - the ego-Self axis cycle, written as the cycle as a whole and its three stations, Inflation, Alienation, and Restoration.*
 
@@ -74,7 +74,7 @@ His father comes out to him. The parable ends with the father standing outside t
 *Imagined:* the four-month-old and the girl in the doorway are composites of typical scenes, and the grown life at three speeds is constructed. The filmed pairs, the king's letter, the three traditions, and the parable are reported.
 
 ### Inflation
-*Process station · kin - the Ego-Self Axis Cycle, Alienation, and Restoration (III.3), the Self (V.1), the Puer and Puella aeternus (V.1), the Mana Personality (V.1), the Magician (V.2), the Influencer (VI.5), the Lightworker (V.11), the Herald (V.9), the Savior (Rescuer) (V.9), the Lost Messiah (V.9)*
+*Process station · kin - the Ego-Self Axis Cycle, Alienation, and Restoration (III.3), the Self (V.1), the Puer and Puella aeternus (V.1), the Mana Personality (V.1), the Magician (V.2), the Influencer (VI.5), the Lightworker (V.11), the Herald (V.9), the Savior (Rescuer) (V.9), the Lost Messiah (V.9), PLUS-MINUS (I.1), the Governing Constraint (III.5)*
 
 The old manuals of the heart rank its two weathers, contraction and expansion, and put the danger in the pleasant one. Stand on the carpet, one teacher said, and beware of expansiveness. In Arabic the carpet and the expansiveness grow from one root, the verb to spread, and the warning is that a heart spread wide forgets its manners on the carpet of the one who spread it. A soap bubble teaches the same thing to anyone who watches one long enough. As it swells its wall thins, and the thinning makes the colours, so the bubble is never more beautiful than just before it goes.
 

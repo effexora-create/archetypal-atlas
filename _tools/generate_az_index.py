@@ -24,7 +24,7 @@ from urllib.parse import quote
 # Run from anywhere with python3. Members named inside family paragraphs are listed in SUB below.
 # Links to entries use GitHub-style heading anchors, which VS Code, Typora, GitHub, and most Markdown viewers follow.
 A = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PARTS = ["10","11","12","13","14","16","17","19","150","151","152","153","154","155","156","157","20","21","22","23","24","25","30","31","32","33","34","35","36","37","38","40","41","43","44","50","51","52","60","61","62","63","64","65","66","67","68","69","70","71","72","73","74","80","81","82","83","84","100","101","102","104","105","106","107","111","112","113","114","115","116","117","118","119","120","121","122","123","124","125","126","127","128"]   # reading order, as the navigation runs
+PARTS = ["10","11","12","13","14","16","17","18","19","150","151","152","153","154","155","156","157","20","21","22","23","24","25","30","31","32","33","34","35","36","37","38","40","41","43","44","50","51","52","60","61","62","63","64","65","66","67","68","69","70","71","72","73","74","75","80","81","82","83","84","100","101","102","104","105","106","107","111","112","113","114","115","116","117","118","119","120","121","122","123","124","125","126","127","128"]   # reading order, as the navigation runs
 AZ_PARTS = PARTS   # the I Ching situations (VII.10) stay out of the A-Z, indexed by number in part 118
 SEEDKIND = {"I.5":"subtle-body seed","II.4":"constellation seed","II.5":"house seed"}
 HEADKIND = {"V.3":"feminine figure"}

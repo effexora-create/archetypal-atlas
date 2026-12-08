@@ -2,50 +2,46 @@
 
 > Archetypal Atlas · part 34 · [Index](00%20-%20Index%20and%20Map.md) · previous [33 Processes - The Adaptive Cycle](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md) · next [35 Processes - Narrative Arcs and Journey Templates](35%20-%20Processes%20-%20Narrative%20Arcs%20and%20Journey%20Templates.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
-*Layer III continued, section III.5 - the constraint arc, with the Enabling Constraint, the limit that makes a capacity, and the Constitutive Constraint, the limit that has become identity, written in full, and the Governing Constraint and Renegotiation held in its opening paragraph.*
+*Layer III continued, section III.5 - the constraint arc, with the Enabling Constraint, the limit that makes a capacity, the Constitutive Constraint, the limit that has become identity, and the Governing Constraint, the limit that rules, written in full, and Renegotiation held in its opening paragraph.*
 
 ---
 
 ## III.5 The constraint arc [S]
 
-From framework section 2.3, after Alicia Juarrero. **Enabling → constitutive → governing**, followed by a fourth stage that practice requires and Juarrero's account implies, **renegotiation** - the conscious loosening of a governing constraint so a new enabling phase can begin. Every archetype active in a life can be placed on this arc. Tagged [S] because its application to archetypes is constructed here. The first two stages are written in full below, the Enabling Constraint, the limit that makes a capacity, and the Constitutive Constraint, the limit that has become identity, and the Governing Constraint and Renegotiation are held in this paragraph until they are built.
+From framework section 2.3, after Alicia Juarrero. **Enabling → constitutive → governing**, followed by a fourth stage that practice requires and Juarrero's account implies, **renegotiation** - the conscious loosening of a governing constraint so a new enabling phase can begin. Every archetype active in a life can be placed on this arc. Tagged [S] because its application to archetypes is constructed here. The first three stages are written in full below, the Enabling Constraint, the limit that makes a capacity, the Constitutive Constraint, the limit that has become identity, and the Governing Constraint, the limit that rules, and Renegotiation is held in this paragraph until it is built.
 
 ### The Enabling Constraint
-*Constraint arc stage · kin - the Constitutive Constraint, the Governing Constraint, and Renegotiation (III.5), the Initiation (III.1), Coagulatio (III.2), Exploitation (r) and the adaptive cycle (III.4), the Labyrinth and the Threshold (Door, Gate) (VII.4), the School (Apprenticeship), the Workshop (Forge), and the Hermitage (Monastery) (VII.5), the River (VII.3), Contraction (tzimtzum) and Deus faber (IV.1), the Maker and the Weaver (IV.2), Flow (IV.3), the Healthy Adult (V.5), the Coach (V.9), Tragedy of the Commons and Policy Resistance (VI.2), Saturn (II.1), the Hourglass and the Cage (VIII.3), the Spiral (VIII.4), ENABLEMENT, RESTRAINT REMOVAL, COUNTERFORCE, CONTAINER, and PATH (I.1), SEEKING and PLAY (I.2), Wallas's four stages (IV.3)*
+*Constraint arc stage · kin - the Constitutive Constraint, the Governing Constraint, and Renegotiation (III.5), the Initiation (III.1), Coagulatio (III.2), Exploitation (r) and the adaptive cycle (III.4), the Labyrinth and the Threshold (Door, Gate) (VII.4), the School (Apprenticeship), the Workshop (Forge), and the Hermitage (Monastery) (VII.5), the River (VII.3), Contraction (tzimtzum) and Deus faber (IV.1), the Maker and the Weaver (IV.2), Flow (IV.3), the Healthy Adult (V.5), the Coach (V.9), Tragedy of the Commons and Policy Resistance (VI.2), Saturn (II.1), the Hourglass and the Cage (VIII.3), the Spiral (VIII.4), ENABLEMENT, RESTRAINT REMOVAL, COUNTERFORCE, CONTAINER, and PATH (I.1), SEEKING and PLAY (I.2), Wallas's four stages (IV.3), the Bricoleur (IV.2)*
 
-In 1960 Witold Lutosławski heard a few minutes of John Cage's Concert for Piano and Orchestra on Polish radio, and by his own account it changed his life. He took a measured share of Cage's chance and fenced it in. He wrote the pitches of every part exactly and let each player take the rhythm freely inside a frame that opened and closed on the conductor's sign, and the first work in the new manner, *Jeux vénitiens* (1961), sounded like nothing he could have notated bar by bar. He called it aleatoric counterpoint, chance held inside a fixed fence. Its shimmering crowd of voices that never quite line up exists only because the pitches were fixed and the beats were free. The Enabling Constraint is the first stage of the constraint arc (III.5), the limit that makes a capacity, and Lutosławski's fence is its picture. Something is taken away, and what is left can do what the whole could not.
+The nurse writes it on the back of an appointment card because there is nothing else to hand. Up at seven. Dressed by eight, whatever the weather. A walk at ten, even round the block. Lunch at one, sitting down. Bed at eleven. The woman who takes the card has spent five weeks unable to choose between getting up and staying in bed, and every hour of those weeks was free. She sticks it on the fridge with a magnet shaped like a lemon. On the first morning she gets up at seven because the card says so, and the relief is so large that she sits on the edge of the bed and cries.
 
-#### What the banks do
+#### Three chords
 
-Alicia Juarrero gave the stage its name. In *Dynamics in Action* (1999) and *Context Changes Everything* (2023) she argued that constraints cause, and that the first kind to act in any coherent thing is the enabling constraint, a condition that correlates parts that were independent so that a whole with new powers appears, a catalyst, a membrane, the rules of a game. The framework of the atlas (part 01, section 2.3) gives her image of the riverbanks, water that spreads into a marsh without them and cuts rock between them. Terrence Deacon made the same point from physics in *Incomplete Nature* (2011). Work is energy released under constraint, a cylinder around expanding steam, and what makes the engine is what the cylinder forbids. An absence, the directions the steam may not go, is the cause of the push.
+A boy of twelve wants to play everything at once, and his teacher allows him three chords for a month. He sulks through the first week, and his teacher, who likes to say things twice, tells him twice that a river without banks is only a swamp. By the second he can play them in his sleep. In the third, because there is nothing else to do with three chords, he starts putting words over them, first about a girl in his class and then about his grandfather's allotment. The words need the chords to go somewhere, and the chords need the words. He has written four songs by the end of the month. They are not good songs, and they are his.
 
-In a life the first fact of the stage follows. A capacity arrives by narrowing. The person who could do anything does nothing in particular, and the one who chose a single instrument, a single practice, or a single bond finds a current where there was a marsh.
+#### The rope
 
-#### The scaffold
+In his second month without a drink a man gives his car keys to his brother every Friday at six and asks for them back on Saturday at noon. He asked for it himself, sober, on a Tuesday. He knows what he is like at nine on a Friday. There is an old story of a sailor who wanted to hear the song that drowned every crew that heard it, and who had himself tied to the mast and told his men to tie him tighter if he begged, and then he heard it, the whole of it, and lived. On Fridays at nine the man hears it too, the bright easy voice saying one won't hurt. He rings his brother and asks for the keys, and his brother says no, as agreed, and they talk about football for an hour instead. On Saturday he gets the keys back and drives his daughter to swimming.
 
-David Wood, Jerome Bruner, and Gail Ross watched tutors help children of three to five build a pyramid of interlocking blocks (1976) and named six things a good tutor does. One of them is the reduction in degrees of freedom, simplifying the task until the child can manage the part in front of them, and the image they chose for the whole help was a scaffold, which is taken down when the building stands. Lev Vygotsky had seen the same thing in play. A child playing at being a mother or a horseman obeys rules stricter than any in daily life, and in play, he said, a child stands a head taller than himself (1933). Roger Caillois (1958) set *ludus*, play bound by rules, beside *paidia*, the free romp, and saw that rules turn a romp into a game a person can get better at.
+#### A postcard
 
-The arts of Japan keep a name for the first season of training, *shu*, to protect the form, which is followed by *ha*, breaking it, and *ri*, leaving it. The novice of the tea room or the dojo copies the master's *kata* without asking why, and the form lays down in the body what the novice will one day be free to depart from. Saint Benedict wrote his Rule (about 530) as a school for beginners and hoped in its prologue to set down nothing harsh and nothing burdensome. The word *regula* first meant a straight rod for drawing lines. The Rule was a ruler for a life.
+For nine years a man has been trying to write to the son who stopped speaking to him. The letters run to eleven pages, explain everything, answer every charge in advance, and are never sent. His sister, who is tired of hearing about them, buys him a postcard of the harbour and says, this, only this. There is room on the back for about forty words, which leaves no room for the explaining. He sits with it for an evening, writes four lines, and posts it on the way to work before he can change his mind.
 
-#### The form that writes
+#### The shop under the table
 
-Writers use the stage on purpose. Oulipo, founded in Paris in 1960, set itself constraints to find what they could produce, and Georges Perec wrote a novel of some three hundred pages without the letter e, *La Disparition* (1969), about a disappearance no one can name. Readers later saw in the missing letter the missing *eux*, them, Perec's parents, his father killed in the war and his mother deported to Auschwitz, so the constraint let him write a loss he could not write directly. Dr Seuss wrote *Green Eggs and Ham* (1960) on a bet that he could not make a book from fifty words. Catrinel Haught-Tromp asked students to write two-line greetings for occasions, some with a given noun and some free, and judges rated the constrained rhymes as more creative, an advantage that lasted when the constraint was lifted (2017). Patricia Stokes followed painters, designers, and choreographers and found that breakthroughs come from pairs of constraints, one that rules out the familiar and one that points toward the new (2005). Igor Stravinsky told his Harvard audience that his freedom lay in moving within the narrow frame he had set himself, and that the more constraints he took on, the more he freed his spirit (*Poetics of Music*, 1942).
+Two sisters are playing shop under the kitchen table. The younger, who is four, may not take a loaf of play dough until she has paid for it in buttons, and the change must be counted out. At the real shop she takes biscuits off the shelf and opens them in the trolley. Under the table she waits, holding out her buttons, and corrects her sister's arithmetic. A psychologist who spent his life watching children play said that in play a child stands a head taller than herself.
 
-#### The rope and the mast
+#### The card on the fridge
 
-The oldest picture of the stage is Odysseus. Circe tells him that the Sirens' song draws every sailor to the bones on their meadow, and he orders his crew to stop their ears with wax and to bind him to the mast, and to bind him tighter if he begs to be let go (*Odyssey* 12). Bound, he hears what no free man has heard and lived. Jon Elster made the scene the emblem of precommitment, the self that limits its future self to gain something it could not otherwise reach (*Ulysses and the Sirens*, 1979), and constitutions, vows, savings plans, and the friend asked to take away the car keys belong to it. The rope enables the hearing.
+In March the card is still under the lemon magnet, and the woman has not read it since January. She gets up at seven or half past, depending. Some days she walks at ten and some days at four, and some days not at all, and once, in February, she stayed in bed until noon on purpose and enjoyed it. One morning she needs the magnet for a postcard from her niece. She takes the card down, turns it over, sees her next appointment written on the back from a month that is already over, and puts it in the drawer with the takeaway menus.
 
-Groups know it as well. Elinor Ostrom showed that people sharing a fishery, a forest, or an irrigation system escape the tragedy of the commons (VI.2) when they make their own rules of use and watch over them (*Governing the Commons*, 1990), and the rules are the reason the commons lasts. In Poland in 1980 and 1981 Solidarity grew to some ten million members inside a communist state by refusing to touch the party's leading role or the alliance with Moscow, and Jadwiga Staniszkis called it a self-limiting revolution (1984). The limit the movement set on itself was the room in which it could exist.
+#### The seventh day
 
-#### The frame of the hour
+A family keeps one day a week with no work and no screens, from the candles on Friday evening to the dark on Saturday. The children complain until they are about nine and then defend it against their friends. It is a day with walls, and inside the walls the father, who works sixty hours, lies on the floor with a book and is surprised every week by how long an afternoon is.
 
-A therapy has the stage built into it. The fixed hour, the fixed fee, the fixed room, and the agreement to speak rather than act make what José Bleger called the frame (1967), and inside it a person can say what would be dangerous anywhere else. People in chaos often feel the stage as relief, the first week of a timetable after a breakdown, the first rule of a recovery, the deadline that ends a month of drift. The popular counter-story, that more choice always frees, has a weaker record than its fame. Sheena Iyengar and Mark Lepper found that shoppers offered six jams bought more often than those offered twenty-four (2000), and a later meta-analysis of the choice-overload studies found the average effect close to zero (Benjamin Scheibehenne and colleagues, 2010). Some limits help and some do not, and the stage is the finding of the ones that do.
-
-#### When the banks rise
-
-The stage carries its own end. A constraint that works is kept, becomes part of who a person is, the constitutive stage, and kept past its season starts to rule from above, the governing stage, which the framework names possession (part 01, section 2.3). The sabbath is the clearest example. Abraham Joshua Heschel called it a palace in time, a day walled off so that a person can stop making and simply be (*The Sabbath*, 1951), and its walls are its gift. When the walls were defended against hungry men picking grain on the sabbath, the answer in Mark was that the sabbath was made for man (2.27), the line of renegotiation (III.5), the limit returned to what it was for. The signs that an enabling constraint is turning are that it no longer produces anything new, that it is defended more than used, and that the person can no longer say what it was meant to make possible.
+Twenty years later one of the grandsons is told he may not kick a ball in the garden because it is the seventh day, and he cries, and his grandfather says the rule is the rule. His aunt takes the ball and goes out with him. The sabbath is given to you, she says, the rabbis said so, and you are not given to the sabbath. Nobody in the house is sure she is right, and the afternoon goes on anyway, with a ball against the fence.
 
 #### The Enabling Constraint in a reading
 
@@ -57,7 +53,7 @@ The stage speaks in "since I took this on, everything opened", "give me a deadli
 
 **Purposes of appearance:** It appears at the beginning of a practice, an apprenticeship, a recovery, a vow, or a therapy, in deadlines, briefs, forms, and timetables, in the relief of structure after chaos, in creative block from too much freedom, in the rules a group makes to keep a common good, in a movement that limits itself to survive, and whenever a person asks what limit would let them move.
 
-**Dynamics & mechanics:** Alicia Juarrero's *Dynamics in Action* (1999) and *Context Changes Everything* (2023) give the enabling constraint and its progression to constitutive and governing constraints, and Terrence Deacon's *Incomplete Nature* (2011) the constraint as an absence that makes work possible [C]. Wood, Bruner, and Ross (1976) give the scaffold and the reduction in degrees of freedom, Vygotsky's lecture on play (1933) and Caillois's *Les jeux et les hommes* (1958) the rule in play, and *shu-ha-ri* and the Rule of Benedict (about 530) the form of a beginning [E/M]. Lutosławski's *Jeux vénitiens* (1961), Oulipo (1960) and Perec's *La Disparition* (1969), Seuss (1960), Stokes (2005), Haught-Tromp (2017), and Stravinsky (1942) give the arts [E/C]. *Odyssey* 12 and Elster (1979) give precommitment, Ostrom (1990) and Staniszkis (1984) the group, Bleger (1967) the frame, Iyengar and Lepper (2000) and Scheibehenne and colleagues (2010) the record on choice, and Heschel (1951) and Mark 2.27 the sabbath [M/E/C]. The application of the arc to archetypes is constructed here [S]. Image schemas ENABLEMENT, RESTRAINT REMOVAL, CONTAINER, and PATH (I.1), affects SEEKING and PLAY (I.2).
+**Dynamics & mechanics:** Alicia Juarrero's *Dynamics in Action* (1999) and *Context Changes Everything* (2023) give the enabling constraint and its progression to constitutive and governing constraints, and Terrence Deacon's *Incomplete Nature* (2011) the constraint as an absence that makes work possible [C]. Wood, Bruner, and Ross (1976) give the scaffold and the reduction in degrees of freedom, Vygotsky's lecture on play (1933) and Caillois's *Les jeux et les hommes* (1958) the rule in play, and *shu-ha-ri* and the Rule of Benedict (about 530) the form of a beginning [E/M]. Lutosławski's *Jeux vénitiens* (1961), after he heard John Cage's Concert for Piano and Orchestra on Polish radio (1960), Oulipo (1960) and Perec's *La Disparition* (1969), Seuss (1960), Stokes (2005), Haught-Tromp (2017), and Stravinsky (1942) give the arts [E/C]. *Odyssey* 12 and Elster (1979) give precommitment, Ostrom (1990) and Staniszkis (1984) the group, Bleger (1967) the frame, Iyengar and Lepper (2000) and Scheibehenne and colleagues (2010) the record on choice, and Heschel (1951), Mark 2.27, and Rabbi Shimon ben Menasya's saying in the *Mekhilta*, that the sabbath is given to you and you are not given to it, give the sabbath [M/E/C]. The application of the arc to archetypes is constructed here [S]. Image schemas ENABLEMENT, RESTRAINT REMOVAL, CONTAINER, and PATH (I.1), affects SEEKING and PLAY (I.2).
 
 **Light pole:** The form that frees, the vow that steadies, the deadline that brings the work, the rules that let a group play and a commons last, the scaffold that comes down when the building stands, and a life chosen narrowly and lived deeply.
 
@@ -133,6 +129,105 @@ The stage speaks in "this is who I am", "I've always done it this way", "I can't
 **Task of integration:** Know what you have become, and hold it lightly enough to carry it. Integration asks a person to name the constraints that have made them, to honour what each still makes possible, to notice what each has made them unable to hear, to grieve fully when one is lost, and to catch the moment when an identity begins to decide what may be seen.
 
 **Lines of transformation:** Enabling → constitutive → governing is Juarrero's progression [C], and governing → renegotiation → a new enabling constraint the fourth stage of III.5 [S]. Act → habit → second nature is the line from Aristotle to Ravaisson [C]. Hearing every contrast → hearing one's own → deaf to the rest is the line of the infant ear [E]. Tool held → tool felt through is Merleau-Ponty's cane [C]. Sacrament → indelible mark → priest for ever is the line of Trent [M]. Accident → frozen → foundation is Crick's line [E]. Constitution → partition → a day kept in secret → national holiday is the Polish line of 3 May [E]. Skill → trained incapacity → a way of not seeing is the line of Veblen and Burke [C]. Injury → identity → the injury needed is Wendy Brown's [C].
+
+### The Governing Constraint
+*Constraint arc stage · kin - the Enabling Constraint, the Constitutive Constraint, and Renegotiation (III.5), Conservation (K) and the Traps (III.4), Inflation (III.3), the Senex and the Persona (V.1), the Inner Critic, the Demanding Parent, and the Healthy Adult (V.5), the Miser (seed, V.9), Policy Resistance and Fixes that Fail (VI.2), the Egregore (VI.4), the Hearth (Home) (seed, VII.5), Saturn (II.1), the Cage (VIII.3), COMPULSION, BLOCKAGE, and BALANCE (I.1), FEAR (I.2), Self-protection (I.3)*
+
+"Lena wants us at the sea with them in May," he says from the doorway. "A week. She's found a place with a balcony."
+
+"We can't."
+
+"You haven't asked what it costs."
+
+"I don't need to."
+
+He stands there a little longer with the phone held against his chest, as if it might say something else if he waited. Then he goes back into the hall and tells their daughter, in the loud voice he has had for a year or two now, that her mother says they'll see. Rosa hears it from the bedroom. She has begun to smooth the bedspread, which was smooth.
+
+#### The winter of the stickers
+
+The rule is older than Lena's marriage. It comes from the winter Abel's workshop went under, when a man in a good coat walked through their flat with a roll of orange stickers and put one on the television, one on the sewing machine, and one on the dresser that had been Rosa's grandmother's. He did not put one on the cot. She has been grateful to him for the cot ever since, and has forgiven him nothing else.
+
+That night she bought a stack of brown envelopes at the post office and wrote on them in pencil. Rent, coal, food, the child.
+
+"Nothing on paper we can't pay in cash," she said. "Nothing comes into this house on a promise."
+
+"All right," he said, because he had nothing to set against it.
+
+It took them six years to owe no one. On the evening the last letter came he opened a bottle he had been keeping and said, "We did it." She said, "The envelopes did it," and put the letter in one.
+
+The envelopes are still in the second drawer of the sideboard. On the first of every month she sits on the bed with the drawer across her knees and counts the notes into them twice.
+
+#### By a day
+
+"Look," he says, and holds out his phone with the bank open on it. "Look at that. We could go to the sea for a month."
+
+She takes the phone and reads it from the bottom up, past the figure at the foot, which is the largest it has ever been, to the standing orders and the pension, and down again.
+
+"The pension was late," she says.
+
+"By a day."
+
+"By a day this time."
+
+#### The governor
+
+When Abel was an apprentice he worked at the waterworks, which kept an old steam pump running on Sundays for visitors. On top of it two brass balls swung round a spindle on hinged arms. When the engine ran too fast they flew outward and the arms closed the steam valve, and when it slowed they sank and opened it again, so that the speed held whatever the load did. He loved it more than anything else in the engine house.
+
+He tells her about it one night in the dark, because he has been thinking about it.
+
+"You're the governor," he says. "When things run fast, you shut the steam. You saved us more times than I can count."
+
+"Well, then."
+
+"It doesn't know what the engine's for, Rosa."
+
+She turns over and lies with her back to him, and after a while she says, "Neither do you any more." He does not hear it.
+
+#### Nobody comes in
+
+Nobody comes into the house to mend anything. When the gutter over the back door overflows he spends a Saturday on the ladder with a bucket, at an age when his knees crack on the stairs, and when Lena says she knows a man who would do it in an hour, he says he has the parts already.
+
+His hearing has been going for longer than he will admit. He turns the radio up and Rosa turns it down from the next room, and neither of them says anything about it. At the clinic the woman who tests him says he has probably needed aids for six or seven years, and he tells her he has been busy. She gives him a price on a printed sheet, and he leaves it on the sideboard for Rosa to find.
+
+"There's no envelope for ears," Rosa says.
+
+#### The boy who speaks quietly
+
+Lena's boy is a quiet child who speaks quietly, and he has been telling his grandfather about a fish. The fish was enormous, and his father had to hold the back of his jacket so that he would not go in after it. Abel nods and smiles in the wrong places and says, "Good, good." By the end of the afternoon the boy has stopped telling him things.
+
+"He thinks you're not interested, Dad," Lena says in the hall, with her coat on.
+
+"Of course I'm interested."
+
+"Then let me pay for the hearing aids."
+
+"We don't take," says Abel, and Rosa, in the next room, does not come out.
+
+#### The raft
+
+The Buddha told of a man who reaches a wide river with no bridge, binds grass and branches into a raft, and crosses on it to the safe bank. On the far side he is so grateful to the raft that he lifts it onto his head and carries it on into the dry country. The Buddha asked his monks whether that was what a raft was for, and they said no.
+
+On a night in March, with Abel asleep and the radio left on low, Rosa takes the drawer onto her knees. She does not count. She takes a new envelope from the bottom of the stack, writes on it in pencil, and puts it in the drawer with nothing in it. In the morning he finds it while he is looking for the scissors. It says ears. He stands in the front room holding it for so long that the kettle boils and clicks off behind him, and he does not hear it.
+
+#### The Governing Constraint in a reading
+
+The stage speaks in "we don't do that", "that's how we've always managed", "you know what happened last time", "rules are rules", "there's no room for that", "it saved us, so it can't be wrong", and from the person beside it, "it's like living with a crisis that ended years ago". It shows itself in households run by a rule from an old emergency, in survivors of poverty, illness, or war after the danger has passed, in recovery rules kept rigid, in policies whose reason no one remembers, in experts who see every case through the method that once worked, in health neglected for the sake of thrift or pride, and in couples where one person's safety rule decides the other's life. The reader asks which rule answers before the question is heard, what it once saved, whether that danger is still here, what it now keeps the person from seeing or hearing, who else lives under it without having chosen it, and what one exception made on purpose would cost.
+
+#### The card
+
+**Core principle:** The Governing Constraint is the principle of the limit that rules - a boundary that once made a capacity and then became identity, kept past the danger it answered, so that it regulates from above, answers before the question is heard, filters what can be seen, and decides which evidence may count, the third stage of the constraint arc, which the framework calls possession, and the ordinary end of a limit that worked and was never renegotiated.
+
+**Purposes of appearance:** It appears in households run by a rule from an old emergency, in the thrift, vigilance, or self-reliance of people who came through poverty, illness, debt, or war after the danger has passed, in recovery rules kept rigid, in institutions run by policies whose reason is forgotten, in experts who see every case through the method that once worked, in health neglected for the sake of a rule, in couples and families where one person's safety rule governs the others, and whenever a person says they can't before they have looked.
+
+**Dynamics & mechanics:** Alicia Juarrero's *Dynamics in Action* (1999) and *Context Changes Everything* (2023) give the progression in which enabling constraints build a coherence that constitutive constraints keep and that hardens into governing constraints regulating how the coherent thing behaves, and part 01 (section 2.3) reads the governing stage as what Jungians call possession, the end-state of a constraint that worked and was never renegotiated [C]. James Watt's centrifugal governor (1788), whose balls fly out as an engine speeds and close the steam valve, and James Clerk Maxwell's "On Governors" (*Proceedings of the Royal Society of London* 16, 1868), which Norbert Wiener called the first significant paper on feedback when he named *Cybernetics* (1948) from the Greek word for a steersman, the word governor also comes from, give the regulator that holds a speed without knowing what the engine is for [E]. Merim Bilalić, Peter McLeod, and Fernand Gobet (*Cognition* 108, 2008) found that expert chess players who had found one solution said they were looking for a better one while their eyes kept returning to the features of the solution they already had, the mechanism of the Einstellung effect that Abraham Luchins first showed with his water jars (1942), and Heather Sheridan and Eyal Reingold (*PLOS ONE*, 2013) traced its limits [E]. Annie Simpson, Lois Matthews, Christy Cassarly, and Judy Dubno (*Ear and Hearing* 40, 2019) measured an average of 8.9 years from the point at which a hearing aid would help to its adoption [E]. The raft simile of the *Alagaddūpama Sutta* (*Majjhima Nikāya* 22), taught for crossing over and not for holding onto, gives the image of the means carried on after the crossing [M]. The application of the arc to archetypes is constructed here, and the mechanism is a feedback loop that keeps a system within the bounds of an old danger, rewarded each time the danger fails to come, so that its success is the evidence for keeping it and the cost falls on what it no longer lets in [S]. Image schemas COMPULSION, BLOCKAGE, and BALANCE (I.1), affect FEAR (I.2), motive Self-protection (I.3), principle Saturn (II.1). ↔ The Enabling Constraint (III.5) is the limit that made a capacity, the Constitutive Constraint (III.5) the limit that became the self, and Renegotiation (III.5), held in the opening paragraph of part 34, the conscious loosening that lets a new enabling phase begin. Conservation (K) and the rigidity trap (III.4) are the same stage at the scale of a system, and the Senex (V.1) its figure. The bipolarity runs between the regulator that keeps a life steady through bad years and the rule that keeps it from living once the years are good, and the flip comes when the old danger returns and the rule is proved right, or when its cost grows too large to pay.
+
+**Light pole:** A steady hand on the valve, the rule that carried a household or a recovery through the bad years, regulation that frees attention for living, a discipline that has earned trust, and a rule kept knowingly, with its reason remembered and its edges known.
+
+**Shadow pole:** The inflated face is the rule as ruler - the answer given before the question, the evidence filtered to what confirms the old danger, the rule laid on people who never chose it, and the loyalty that makes questioning it feel like a betrayal of the years it saved. The deflated face is the one governed - who stops asking, lives smaller than the money, the body, or the love allows, and nods and smiles at what they can no longer hear.
+
+**Task of integration:** Remember what the rule was for. Integration asks a person to name the rules that decide before they look, to recall the danger each was made against, to check whether that danger is still there, to let other people's evidence count, and to make one exception on purpose and watch what happens, so that renegotiation can begin before the rule has the whole house.
+
+**Lines of transformation:** Enabling → constitutive → governing is Juarrero's progression [C], and governing → renegotiation → a new enabling constraint the fourth stage of III.5 [S]. Speed rising → balls flying out → valve closing → speed held is the governor's line, and a governor that overcorrects and sets the engine hunting is its failure [E]. Familiar solution → eyes held on it → better solution unseen is the Einstellung line [E]. Raft → crossing → raft carried on the head is the line of the simile, and raft → left on the bank its release [M]. Crisis → rule → safety → crisis over → rule kept is the line of the stage in a household [S].
 
 *Layer III continues in [part 35](35%20-%20Processes%20-%20Narrative%20Arcs%20and%20Journey%20Templates.md) with the narrative arc shapes (III.6) and the journey templates (III.7), which run on in parts 36 and 37, and in [part 38](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md) with the Major Arcana as a developmental sequence (III.8) and the clocks of a life (III.9).*
 

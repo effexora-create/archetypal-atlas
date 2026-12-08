@@ -1,6 +1,6 @@
 # Figures - Subtle Practice
 
-> Archetypal Atlas · part 80 · [Index](00%20-%20Index%20and%20Map.md) · previous [74 Figures - The Classical Cast, Part Five](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md) · next [81 Figures - Subtle Practice, Continued](81%20-%20Figures%20-%20Subtle%20Practice%20Continued.md)
+> Archetypal Atlas · part 80 · [Index](00%20-%20Index%20and%20Map.md) · previous [75 Figures - The Classical Cast, Part Six](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md) · next [81 Figures - Subtle Practice, Continued](81%20-%20Figures%20-%20Subtle%20Practice%20Continued.md)
 >
 > Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
@@ -14,7 +14,7 @@
 Practitioners whose work deals in a good no instrument registers - energy, attunement, reading, mediumship. The Energy Worker works it with hands and presence, the Channel with the voice, the Reader with the eyes and a code of signs, the Attuner by passing it on, and the Lightworker as a mission. The Empath takes it in through the body, the Soul Retriever goes out to fetch what a person lost, and the Starseed carries it as a memory of elsewhere. The Shaman, the oldest of them, goes out on a journey made for others, and the Exorcist drives out what has come in. The family runs on in part 81 with the Sin-Eater, who swallows what others cannot carry, and the seeds for the figures still to be built. Each has to solve the problems invisibility creates, of transmission, verification, and exchange, and each figure's shadow is its own solution overshooting. V.9 holds the classical cast of readings and V.10 is reserved for the Major Arcana, so this family takes the next free number after them.
 
 ### The Energy Worker
-*Figure · kin - the Chakra Healer (V.11), the Healer (V.4), the Magician (V.2), Chiron (II.2), the Medial woman (V.3), the Initiation (III.1), Guru and Devotee (V.6), Hermes, the Animal Healer and the Sexual Healer (V.11), the Hara (I.5), the Antahkarana (I.6), the Herbalist (V.11)*
+*Figure · kin - the Chakra Healer (V.11), the Healer (V.4), the Magician (V.2), Chiron (II.2), the Medial woman (V.3), the Initiation (III.1), Guru and Devotee (V.6), Hermes, the Animal Healer and the Sexual Healer (V.11), the Hara (I.5), the Antahkarana (I.6), the Herbalist (V.11), the Reiki Healer (V.11), the Reiki Master (V.11)*
 
 In the summer of 1784 a royal commission sat in Paris to examine the animal magnetism that Franz Anton Mesmer's followers were practicing on crowds of patients. Its members included Benjamin Franklin, Antoine Lavoisier, the astronomer Jean-Sylvain Bailly, and the physician Joseph-Ignace Guillotin. They blindfolded patients and found that the sensations followed wherever the patients believed the magnetism was being directed, regardless of where it was in fact directed. They concluded that the magnetic fluid did not exist. Then they named what was producing the convulsions, the warmth, and the cures. Touch, imagination, and imitation. Separately they wrote a secret report for the king alone, warning that the long closeness between male magnetizers and their mostly female patients, in states of crisis, endangered morals.
 
@@ -73,7 +73,7 @@ When the Energy Worker appears in a reading, the period concerns the person's ow
 **Lines of transformation:** Patient → practitioner is the commonest line into the figure, and wounded healer → healer its mature form (Chiron, II.2). Novice → healer through the boiling of n|om is the Ju/'hoansi line (Katz). The downward lines are renewable blessing → priced level, *reiju* becoming a counted attunement, and practitioner → guru, the specialness that becomes the treatment.
 
 ### The Channel
-*Figure · kin - the Energy Worker, the Shaman, and the Angel (V.11), the Mystic (V.9), the Medial woman (V.3), Mercury and Neptune (II.1), the Dreamer (IV.2) and the Surrealist (VIII.7), the Temple (VII.5), the Root (I.5), the Spirit Guide (V.11), the Chakra Healer (V.11), Thoth and Ma'at (V.11), the Necromancer (V.11), AGENCY (I.1)*
+*Figure · kin - the Energy Worker, the Shaman, and the Angel (V.11), the Mystic (V.9), the Medial woman (V.3), Mercury and Neptune (II.1), the Dreamer (IV.2) and the Surrealist (VIII.7), the Temple (VII.5), the Root (I.5), the Spirit Guide (V.11), the Chakra Healer (V.11), Thoth and Ma'at (V.11), the Necromancer (V.11), AGENCY (I.1), the Reiki Healer (V.11), the Reiki Master (V.11)*
 
 At Delphi the god did not write. He spoke through a woman. She was chosen from the local families, in later centuries an older woman dressed as a girl, and on the days of consultation she bathed in the spring, went down into the inner room of the temple, sat on a bronze tripod over a cleft in the rock, and answered in a voice that was hers and was said to be Apollo's. The Channel is that arrangement, a person who lends their voice so that something else can speak, and the question that has followed it for three thousand years is the one the pilgrims asked each other on the road home. Whose voice was that? This entry follows one consultation, from the question to the walk back down the mountain.
 
@@ -163,7 +163,7 @@ The Reader's shadow has two faces. One is the oracle, who knows, tells people wh
 **Lines of transformation:** Querent → reader is the commonest line into the figure, a person who consulted readers until they began to read [S]. Fortune-teller → interpreter is the line of a maturing practice, from predicting events to reading a situation and the choices in it [S]. Apprentice → *babalawo* passes through years of memorized verses, the line of a reader who carries a corpus [M]. Reader → oracle is the downward line of inflation, and reader → sign-haunted the downward line of a lost frame [S].
 
 ### The Attuner
-*Figure · kin - the Energy Worker, the Channel, and the Chakra Healer (V.11), the Initiation (III.1), Guru and Devotee and Master and Apprentice (V.6), Mercury (II.1), the Weaver (IV.2), Sound and vibration (IV.1), the Antahkarana (I.6)*
+*Figure · kin - the Energy Worker, the Channel, and the Chakra Healer (V.11), the Initiation (III.1), Guru and Devotee and Master and Apprentice (V.6), Mercury (II.1), the Weaver (IV.2), Sound and vibration (IV.1), the Antahkarana (I.6), the Reiki Healer (V.11), the Reiki Master (V.11)*
 
 The first attuner most people meet is a mother. A baby bangs a spoon on the table in delight, and she answers with her voice, ka-BAM, ka-BAM, in the same rhythm and at the same pitch of excitement. She matches the feeling in another form, voice for hand, and the baby, who registers the difference between being copied and being met, goes on banging and laughing. Psychologists who study infants call this attunement, and they think a child learns from thousands of such moments that an inner state can be shared, that someone else can be in tune with what happens inside you.
 
@@ -411,5 +411,5 @@ In a reading the Exorcist shows in the asker who says it is as if something take
 
 ---
 
-> Archetypal Atlas · part 80 · [Index](00%20-%20Index%20and%20Map.md) · previous [74 Figures - The Classical Cast, Part Five](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md) · next [81 Figures - Subtle Practice, Continued](81%20-%20Figures%20-%20Subtle%20Practice%20Continued.md)
+> Archetypal Atlas · part 80 · [Index](00%20-%20Index%20and%20Map.md) · previous [75 Figures - The Classical Cast, Part Six](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md) · next [81 Figures - Subtle Practice, Continued](81%20-%20Figures%20-%20Subtle%20Practice%20Continued.md)
 >

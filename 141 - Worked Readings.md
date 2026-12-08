@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 141 · [Index](00%20-%20Index%20and%20Map.md) · previous [140 Equivalence Index](140%20-%20Equivalence%20Index.md) · next [142 Corpus Cross-Reference](142%20-%20Corpus%20Cross-Reference.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Opened 2026-11-07, last updated 2026-11-27.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Opened 2026-11-07, last updated 2026-12-08.
 
 *Anonymized cases run through the eight-step sequence of part 02, from the substrate to the synthesis, each closing on what would make the reading wrong. Cases 1 and 2 stand here, and Cases 3 to 5 in [part 144](144%20-%20Worked%20Readings%20Continued.md). The catalog was assembled from literature, and this part runs the other way, a life read through it.*
 
@@ -259,7 +259,7 @@ Figure-ground fit has a picture of its own in the record (VII.11). A turtle stan
 
 ### Step 5 - Creative mode
 
-She assembles. The January reading has her building puzzles in her mind and putting pieces together toward an end result, which is the Bricoleur's way of making (seed, IV.2), and her energy runs in two modes, a quiet hum for systematic work and a surge that wants immediate action. In Wallas's terms the hum is preparation and verification and the surge is illumination (IV.3). *Inference.* The record places her block at the point of being seen, the moment a made thing leaves her, which is the last of Wallas's stages and the one the fear of release guards. The egg wrapped in currents with a machine inside is the cosmic egg of IV.1 in a modern costume, stored potential with a mechanism in it.
+She assembles. The January reading has her building puzzles in her mind and putting pieces together toward an end result, which is the Bricoleur's way of making (IV.2), and her energy runs in two modes, a quiet hum for systematic work and a surge that wants immediate action. In Wallas's terms the hum is preparation and verification and the surge is illumination (IV.3). *Inference.* The record places her block at the point of being seen, the moment a made thing leaves her, which is the last of Wallas's stages and the one the fear of release guards. The egg wrapped in currents with a machine inside is the cosmic egg of IV.1 in a modern costume, stored potential with a mechanism in it.
 
 ### Step 6 - Figures
 

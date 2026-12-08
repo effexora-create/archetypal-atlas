@@ -6,7 +6,7 @@
 
 *Every archetype in the atlas in one list, part by part and section by section, with each section in its own place and the parts of a section one after another. A name in bold opens its full entry. Under the full entries, the short entries of a section come first, and then the members of its families and the rows of its fixed tables, grouped by the framework or table they come from, each linked to the section where it is described. Seeds are listed in italics, as places held for entries still to be built, and a ground of Layer VII kept to its eleven fields is a seed with a link to its fields. A name written in full somewhere in the atlas is listed only there, in bold, so that each written archetype appears once, and a table row that names a different thing sharing a word keeps its place, PLAY among the affective systems beside Play (līlā), and the Five Phases, shown as phases, beside the elements.*
 
-434 entries under a heading of their own, 328 short entries, family members, and table rows, and 247 seeds.
+452 entries under a heading of their own, 327 short entries, family members, and table rows, and 230 seeds.
 
 Front and back matter - [00 Index and Map](00%20-%20Index%20and%20Map.md) · [01 Working Framework](01%20-%20Working%20Framework.md) · [02 Reading Tools and Method](02%20-%20Reading%20Tools%20and%20Method.md) · [07 Concept Finder](07%20-%20Concept%20Finder.md) · [110 Backgrounds - Theory and Method](110%20-%20Layer%20VII%20-%20Backgrounds%20-%20Theory%20and%20Method.md) · [140 Equivalence Index](140%20-%20Equivalence%20Index.md) · [141 Worked Readings](141%20-%20Worked%20Readings.md) · [142 Corpus Cross-Reference](142%20-%20Corpus%20Cross-Reference.md) · [143 Corpus Cross-Reference, Continued](143%20-%20Corpus%20Cross-Reference%20Continued.md) · [144 Worked Readings, Continued](144%20-%20Worked%20Readings%20Continued.md) · [149 Maintenance and Build Queue](149%20-%20Maintenance%20and%20Build%20Queue.md)
 
@@ -72,8 +72,10 @@ Front and back matter - [00 Index and Map](00%20-%20Index%20and%20Map.md) · [01
 - **[COLLECTION](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#collection)**
 - **[AGENCY](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#agency)**
 - **[CLEAN-DIRTY](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#clean-dirty)**
+- **[MOVEMENT IN LOOPS](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#movement-in-loops)**
+- **[PLUS-MINUS](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#plus-minus)**
 
-Seeds - *SCALE* · *MATCHING* · *CONTACT* · *SOURCE PATH* · *PATH GOAL* · *SOURCE PATH VIA GOAL* · *CLOSED PATH MOVEMENT* · *MOVEMENT IN LOOPS* · *REVOLVING MOVEMENT* · *PATH TO ENDPOINT* · *LINEAR PATH FROM MOVING OBJECT* · *PATH TO OBJECT MASS* · *MULTIPLEX TO MASS* · *REFLEXIVE* · *ROTATION* · *EXPANSION* · *CAUSE* · *SUBSTANCE* · *REMOVAL* · *COMPLEXITY* · *PLUS-MINUS*
+Seeds - *SCALE* · *MATCHING* · *CONTACT* · *SOURCE PATH* · *PATH GOAL* · *SOURCE PATH VIA GOAL* · *CLOSED PATH MOVEMENT* · *REVOLVING MOVEMENT* · *PATH TO ENDPOINT* · *LINEAR PATH FROM MOVING OBJECT* · *PATH TO OBJECT MASS* · *MULTIPLEX TO MASS* · *REFLEXIVE* · *ROTATION* · *EXPANSION* · *CAUSE* · *SUBSTANCE* · *REMOVAL* · *COMPLEXITY*
 
 ---
 
@@ -98,8 +100,17 @@ Seeds - *SCALE* · *MATCHING* · *CONTACT* · *SOURCE PATH* · *PATH GOAL* · *S
 - **[LUST](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#lust)**
 - **[SURPRISE-STARTLE](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#surprise-startle)**
 - **[SELF-HOSTILITY](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#self-hostility)**
+- **[SHYNESS](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#shyness)**
+- **[SHAME-HUMILIATION](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#shame-humiliation)**
+- **[ENVY](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#envy)**
 
-Seeds - *HUNGER* · *THIRST* · *AIR HUNGER* · *SALT HUNGER* · *FATIGUE and SLEEPINESS* · *THERMAL DISTRESS* · *VISCERAL FULLNESS* · *NAUSEA and MALAISE* · *PAIN* · *ITCH* · *DISGUST* · *DISSMELL* · *SWEET PLEASURE and BITTER RECOIL* · *PLEASANT TOUCH* · *WARMTH and COOLNESS* · *PAIN FROM OUTSIDE* · *JOY (ENJOYMENT)* · *INTEREST-EXCITEMENT* · *SADNESS (DISTRESS-ANGUISH)* · *SHYNESS* · *SHAME-HUMILIATION* · *GUILT* · *ENVY* · *JEALOUSY* · *VALENCE* · *AROUSAL* · *DOMINANCE (POTENCY)* · *TENSION-RELAXATION*
+---
+
+## [18 Substrate - The Affective Systems, Part Three](18%20-%20Substrate%20-%20The%20Affective%20Systems%20Part%20Three.md)
+
+### [I.2 Primary affective systems, part three [E]](18%20-%20Substrate%20-%20The%20Affective%20Systems%20Part%20Three.md#i2-primary-affective-systems-part-three-e)
+
+Seeds - *HUNGER* · *THIRST* · *AIR HUNGER* · *SALT HUNGER* · *FATIGUE and SLEEPINESS* · *THERMAL DISTRESS* · *VISCERAL FULLNESS* · *NAUSEA and MALAISE* · *PAIN* · *ITCH* · *DISGUST* · *DISSMELL* · *SWEET PLEASURE and BITTER RECOIL* · *PLEASANT TOUCH* · *WARMTH and COOLNESS* · *PAIN FROM OUTSIDE* · *JOY (ENJOYMENT)* · *INTEREST-EXCITEMENT* · *SADNESS (DISTRESS-ANGUISH)* · *GUILT* · *JEALOUSY* · *VALENCE* · *AROUSAL* · *DOMINANCE (POTENCY)* · *TENSION-RELAXATION*
 
 ---
 
@@ -325,10 +336,9 @@ Seeds - *The 1st House* · *The 3rd House* · *The 4th House* · *The 5th House*
 - **[The Initiation](30%20-%20Layer%20III%20-%20Processes.md#the-initiation)**
 - **[Communitas](30%20-%20Layer%20III%20-%20Processes.md#communitas)**
 - **[The Liminoid](30%20-%20Layer%20III%20-%20Processes.md#the-liminoid)**
+- **[The Self-Initiation](30%20-%20Layer%20III%20-%20Processes.md#the-self-initiation)**
 
 Short entries - [Separation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Liminality](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Incorporation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc)
-
-Seeds - *The Self-Initiation*
 
 ---
 
@@ -341,10 +351,11 @@ Seeds - *The Self-Initiation*
 - **[The Albedo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-albedo)**
 - **[The Citrinitas](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-citrinitas)**
 - **[The Rubedo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-rubedo)**
+- **[Circulatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#circulatio)**
 
 Short entries - [Calcinatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Solutio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Coagulatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Sublimatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Mortificatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Separatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Coniunctio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [The color stages](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c)
 
-Seeds - *Fermentatio, Multiplicatio, and Projectio* · *Circulatio*
+Seeds - *Fermentatio, Multiplicatio, and Projectio*
 
 ---
 
@@ -378,8 +389,9 @@ Seeds - *Fermentatio, Multiplicatio, and Projectio* · *Circulatio*
 
 - **[The Enabling Constraint](34%20-%20Processes%20-%20The%20Constraint%20Arc.md#the-enabling-constraint)**
 - **[The Constitutive Constraint](34%20-%20Processes%20-%20The%20Constraint%20Arc.md#the-constitutive-constraint)**
+- **[The Governing Constraint](34%20-%20Processes%20-%20The%20Constraint%20Arc.md#the-governing-constraint)**
 
-Stages of the arc - [Governing constraint](34%20-%20Processes%20-%20The%20Constraint%20Arc.md#iii5-the-constraint-arc-s) · [Renegotiation](34%20-%20Processes%20-%20The%20Constraint%20Arc.md#iii5-the-constraint-arc-s)
+Stages of the arc - [Renegotiation](34%20-%20Processes%20-%20The%20Constraint%20Arc.md#iii5-the-constraint-arc-s)
 
 ---
 
@@ -488,10 +500,11 @@ Seeds - *The Zero-Point Field*
 - **[The Dancer](43%20-%20Creation%20-%20Creator%20Faces.md#the-dancer)**
 - **[The Singer](43%20-%20Creation%20-%20Creator%20Faces.md#the-singer)**
 - **[Duende](43%20-%20Creation%20-%20Creator%20Faces.md#duende)**
+- **[The Bricoleur](43%20-%20Creation%20-%20Creator%20Faces.md#the-bricoleur)**
 
 Short entries - [Smith](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Logos and Word](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Breath](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Diver](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Sacrificed One](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Fire-thief](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Trickster as culture-bringer](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Muse](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Midwife](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Gardener](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Destroyer-Renewer](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Divine Twins](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m)
 
-Seeds - *The Bricoleur* · *The Artificer* · *The Builder*
+Seeds - *The Artificer* · *The Builder*
 
 ---
 
@@ -800,8 +813,17 @@ Short entries - [The Damsel](73%20-%20Figures%20-%20The%20Classical%20Cast%20Par
 - **[The Lost Messiah](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-lost-messiah)**
 - **[The Workaholic](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-workaholic)**
 - **[The Teacher and the Student](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-teacher-and-the-student)**
+- **[The Martyr](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-martyr)**
 
-Seeds - *The Martyr* · *The Hermit* · *The Servant* · *The Judge* · *The Priest and Priestess* · *The Visionary* · *The Vampire* · *The Thief* · *The Devil* · *The Knight* · *The Technician* · *The Ninja* · *The Quantum Physicist* · *The Ecologist* · *The Zootechnician* · *The Dog Breeder* · *The Miser* · *The Seducer* · *The Avenger*
+---
+
+## [75 Figures - The Classical Cast, Part Six](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md)
+
+### [V.9 The classical cast of readings, part six [C/P/M]](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#v9-the-classical-cast-of-readings-part-six-cpm)
+
+- **[The Zootechnician](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-zootechnician)**
+
+Seeds - *The Hermit* · *The Servant* · *The Judge* · *The Priest and Priestess* · *The Visionary* · *The Vampire* · *The Thief* · *The Devil* · *The Knight* · *The Technician* · *The Ninja* · *The Quantum Physicist* · *The Ecologist* · *The Dog Breeder* · *The Miser* · *The Seducer* · *The Avenger*
 
 ---
 
@@ -869,8 +891,10 @@ Seeds - *The Martyr* · *The Hermit* · *The Servant* · *The Judge* · *The Pri
 ### [V.11 Figures of subtle practice, part five [M/P/E]](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md#v11-figures-of-subtle-practice-part-five-mpe)
 
 - **[The Herbalist](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md#the-herbalist)**
+- **[The Reiki Healer](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md#the-reiki-healer)**
+- **[The Reiki Master](84%20-%20Figures%20-%20Subtle%20Practice%20Part%20Five.md#the-reiki-master)**
 
-Seeds - *The Dowser* · *The Constellator* · *The Ascended Master* · *The Faux Psychic* · *The Higher Self* · *The Intuitive Healer* · *The Astrologer* · *The Acupuncturist* · *The Reiki Healer* · *The Reiki Master* · *The Hypnotherapist* · *The Aromatherapist*
+Seeds - *The Dowser* · *The Constellator* · *The Ascended Master* · *The Faux Psychic* · *The Higher Self* · *The Intuitive Healer* · *The Astrologer* · *The Acupuncturist* · *The Hypnotherapist* · *The Aromatherapist*
 
 ---
 
@@ -989,9 +1013,10 @@ Seeds - *[The Shore](111%20-%20Backgrounds%20-%20Landscapes.md#the-shore)* · *[
 - **[The Underworld](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-underworld)**
 - **[The Elysian Fields](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-elysian-fields)**
 - **[The Island](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-island)**
+- **[The Swamp](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-swamp)**
 - **[The Tundra (Ice)](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-tundra-ice)**
 
-Seeds - *[The Swamp](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-swamp)* · *[The Plain (and Steppe)](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-plain-and-steppe)* · *[The Well and the Spring](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-well-and-the-spring)* · *[The Frontier](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-frontier)* · *[The Ruins](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-ruins)* · *The Lake*
+Seeds - *[The Plain (and Steppe)](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-plain-and-steppe)* · *[The Well and the Spring](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-well-and-the-spring)* · *[The Frontier](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-frontier)* · *[The Ruins](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-ruins)* · *The Lake*
 
 ---
 
@@ -1014,8 +1039,9 @@ Seeds - *[The Threshold (Door, Gate)](113%20-%20Backgrounds%20-%20Thresholds%20a
 - **[The Impossible House](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-impossible-house)**
 - **[The City](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-city)**
 - **[The Laboratory](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-laboratory)**
+- **[The Inn (Waystation)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-inn-waystation)**
 
-Seeds - *[The Hearth (Home)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-hearth-home)* · *[The Marketplace](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-marketplace)* · *[The Court](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-court)* · *[The Temple (Sanctuary)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-temple-sanctuary)* · *[The Hermitage (Monastery)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-hermitage-monastery)* · *[The School (Apprenticeship)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-school-apprenticeship)* · *[The Workshop (Forge)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-workshop-forge)* · *[The Arena (Stage)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-arena-stage)* · *[The Battlefield](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-battlefield)* · *[The Castle (Ancestral House)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-castle-ancestral-house)* · *[The Ship (Closed Crew)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-ship-closed-crew)* · *[The Inn (Waystation)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-inn-waystation)* · *[The Exile (Foreign Land)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-exile-foreign-land)* · *[The Prison](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-prison)* · *[The Sanatorium (Hospital)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-sanatorium-hospital)* · *[The Waiting Room (Limbo)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-waiting-room-limbo)* · *[The Carnival (Festival)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-carnival-festival)*
+Seeds - *[The Hearth (Home)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-hearth-home)* · *[The Marketplace](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-marketplace)* · *[The Court](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-court)* · *[The Temple (Sanctuary)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-temple-sanctuary)* · *[The Hermitage (Monastery)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-hermitage-monastery)* · *[The School (Apprenticeship)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-school-apprenticeship)* · *[The Workshop (Forge)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-workshop-forge)* · *[The Arena (Stage)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-arena-stage)* · *[The Battlefield](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-battlefield)* · *[The Castle (Ancestral House)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-castle-ancestral-house)* · *[The Ship (Closed Crew)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-ship-closed-crew)* · *[The Exile (Foreign Land)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-exile-foreign-land)* · *[The Prison](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-prison)* · *[The Sanatorium (Hospital)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-sanatorium-hospital)* · *[The Waiting Room (Limbo)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-waiting-room-limbo)* · *[The Carnival (Festival)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-carnival-festival)*
 
 ---
 
@@ -1164,8 +1190,9 @@ Seeds - *The Serpent* · *The Wolf* · *The Eagle* · *The Raven* · *The Spider
 - **[The Drum](124%20-%20Symbols%20-%20Made%20Things.md#the-drum)**
 - **[The Mask](124%20-%20Symbols%20-%20Made%20Things.md#the-mask)**
 - **[The Wild Card](124%20-%20Symbols%20-%20Made%20Things.md#the-wild-card)**
+- **[The Nail Figure](124%20-%20Symbols%20-%20Made%20Things.md#the-nail-figure)**
 
-Seeds - *The Arrow* · *The Sword* · *The Cup* · *The Mirror* · *The Key* · *The Thread* · *The Crown* · *The Mark* · *The Vessel* · *The Nail Figure* · *The Bell* · *The Gromnica* · *The Kirtimukha* · *The Ring* · *The Spinner* · *The Veil* · *The Feather*
+Seeds - *The Arrow* · *The Sword* · *The Cup* · *The Mirror* · *The Key* · *The Thread* · *The Crown* · *The Mark* · *The Vessel* · *The Bell* · *The Gromnica* · *The Kirtimukha* · *The Ring* · *The Spinner* · *The Veil* · *The Feather*
 
 ---
 
@@ -1208,8 +1235,9 @@ Seeds - *The Knot* · *The Cross* · *The Black Hole*
 - **[The Peyote](127%20-%20Symbols%20-%20Plants%20Continued.md#the-peyote)**
 - **[The Amaranth](127%20-%20Symbols%20-%20Plants%20Continued.md#the-amaranth)**
 - **[The Vanilla](127%20-%20Symbols%20-%20Plants%20Continued.md#the-vanilla)**
+- **[The Aloe Vera](127%20-%20Symbols%20-%20Plants%20Continued.md#the-aloe-vera)**
 
-Seeds - *The World Tree* · *The Oak* · *The Birch* · *The Linden* · *The Rose* · *The Palm Tree* · *The Turmeric* · *The Aloe Vera* · *The Mint* · *The Comfrey*
+Seeds - *The World Tree* · *The Oak* · *The Birch* · *The Linden* · *The Rose* · *The Palm Tree* · *The Turmeric* · *The Mint* · *The Comfrey*
 
 ---
 
@@ -1224,8 +1252,9 @@ Seeds - *The World Tree* · *The Oak* · *The Birch* · *The Linden* · *The Ros
 - **[The Phantom](128%20-%20Symbols%20-%20The%20Surreal.md#the-phantom)**
 - **[The Latent Apparition](128%20-%20Symbols%20-%20The%20Surreal.md#the-latent-apparition)**
 - **[The Hybrid](128%20-%20Symbols%20-%20The%20Surreal.md#the-hybrid)**
+- **[The Homunculus](128%20-%20Symbols%20-%20The%20Surreal.md#the-homunculus)**
 
-Seeds - *The Living Object* · *The Headless and the Speaking Head* · *The Zone* · *The Homunculus*
+Seeds - *The Living Object* · *The Headless and the Speaking Head* · *The Zone*
 
 ---
 

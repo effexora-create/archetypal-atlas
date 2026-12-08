@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 101 · [Index](00%20-%20Index%20and%20Map.md) · previous [100 Layer VI - Collective and Systemic](100%20-%20Layer%20VI%20-%20Collective%20and%20Systemic.md) · next [102 Collective - Systems Archetypes, Continued](102%20-%20Collective%20-%20Systems%20Archetypes%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer VI, section VI.2 - the systems archetypes, feedback structures that make well-meaning people produce results nobody wanted, with Policy Resistance, the Attractiveness Principle, Fixes that Fail, Rule Beating and Seeking the Wrong Goal, and Shifting the Burden written in full, continued in part 102*
 
@@ -23,7 +23,7 @@ Peter Senge, *The Fifth Discipline* (1990), and Donella Meadows, *Thinking in Sy
 **Growth and Underinvestment** - growth approaches a limit that investment could raise, standards slip, investment is withheld, and growth stalls. *In a life* - the practice that outgrows its own infrastructure.
 
 ### Policy Resistance
-*Systems archetype · kin - Fixes that Fail, Escalation, Rule Beating and Seeking the Wrong Goal, and Accidental Adversaries (VI.2), the Attractiveness Principle and Success to the Successful (VI.2), the Addict and the Rebel (V.9), the Folk Soul and the Egregore (VI.4), the Turtle (seed, VIII.1), COUNTERFORCE (I.1)*
+*Systems archetype · kin - Fixes that Fail, Escalation, Rule Beating and Seeking the Wrong Goal, and Accidental Adversaries (VI.2), the Attractiveness Principle and Success to the Successful (VI.2), the Addict and the Rebel (V.9), the Folk Soul and the Egregore (VI.4), the Turtle (seed, VIII.1), COUNTERFORCE (I.1), the Governing Constraint (III.5)*
 
 In October 1966 a government that wanted more children forbade abortion to every woman under forty-five with fewer than four children, and let contraceptives disappear from the shops. Within a year the number of children born had nearly doubled.
 
@@ -160,7 +160,7 @@ The archetype speaks in the sentences of a success that filled up. I'm drowning 
 
 
 ### Fixes that Fail
-*Systems archetype · kin - Shifting the Burden, Escalation, Limits to Growth, Accidental Adversaries, Success to the Successful, Policy Resistance, and Rule Beating and Seeking the Wrong Goal (VI.2), the Addict and the Healer (V.9), the Savior (Rescuer) (V.9), the Demanding Parent and the Pseudo-Warrior (V.5), the Trickster (V.1), the River (VII.3), the Flood (seed, VII.6), Cancer and Ophiuchus (II.4), ITERATION and COMPULSION (I.1), SEEKING and FEAR (I.2), Self-protection and Disease avoidance (I.3), Keystone species (VI.3)*
+*Systems archetype · kin - Shifting the Burden, Escalation, Limits to Growth, Accidental Adversaries, Success to the Successful, Policy Resistance, and Rule Beating and Seeking the Wrong Goal (VI.2), the Addict and the Healer (V.9), the Savior (Rescuer) (V.9), the Demanding Parent and the Pseudo-Warrior (V.5), the Trickster (V.1), the River (VII.3), the Flood (seed, VII.6), Cancer and Ophiuchus (II.4), ITERATION and COMPULSION (I.1), SEEKING and FEAR (I.2), Self-protection and Disease avoidance (I.3), Keystone species (VI.3), MOVEMENT IN LOOPS (I.1), the Governing Constraint (III.5)*
 
 The trouble comes first, and it is real. A head aches, a nose is blocked, a heart races on the bus, the grain is being eaten, the forest is on fire, the river is rising, the money will not stretch to the end of the month. Something has to be done, and something is done. A pill, a spray, a step off the bus, a campaign against the birds, a rule that every fire must be out by ten the next morning, a levee, a loan. Fixes that Fail is the systems archetype of the remedy that feeds the problem, a fix that relieves a symptom at once and, after a delay, makes it worse, so that each return of the trouble calls for more of the same, and in a life it is the question of which solution has become the problem, and why the hand keeps reaching for it.
 

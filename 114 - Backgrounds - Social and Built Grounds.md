@@ -2,13 +2,13 @@
 
 > Archetypal Atlas · part 114 · [Index](00%20-%20Index%20and%20Map.md) · previous [113 Backgrounds - Thresholds and Passages](113%20-%20Backgrounds%20-%20Thresholds%20and%20Passages.md) · next [115 Backgrounds - Social and Built Grounds, Continued](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer VII, section VII.5 - communities, institutions, houses, and the places people build or gather in, continued in part 115.*
 
 ---
 
-*Read each entry on the eleven fields defined in part 110 (VII.2), where the pace types and the prospect-refuge grid also live. The Community, the Impossible House, the City, and the Laboratory are written in the full form here, and the Bathhouse, the Library and the Museum, the Cemetery, and the Boiler Room in [part 115](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md), and the grounds kept to their fields are seeds for full entries.*
+*Read each entry on the eleven fields defined in part 110 (VII.2), where the pace types and the prospect-refuge grid also live. The Community, the Impossible House, the City, the Laboratory, and the Inn (Waystation) are written in the full form here, and the Bathhouse, the Library and the Museum, the Cemetery, and the Boiler Room in [part 115](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md), and the grounds kept to their fields are seeds for full entries.*
 
 ## VII.5 Social and built grounds [C/M]
 
@@ -158,7 +158,7 @@ The rooms that could be measured come to a hundred and fifteen square metres on 
 *Imagined:* the square house and its measurements, the tour, and the door in the hall at the end. The dream, the father's lecture, the tale, the widow's house, the memory palace, the novel, the photograph, and the pit are reported.
 
 ### The City
-*Social ground · kin - the Community, the Marketplace, the Court, the Temple, the Hearth, the Exile, and the Prison (VII.5), the Threshold, the Crossroads, and the Labyrinth (VII.4), the Ruins and the Island (VII.3), the Plague, the Siege, and the Flood (VII.6), the Apocalypse (VII.9), the Egregore and the Spirit of the Times (VI.4), the Cemetery (VII.5), MASS-COUNT (I.1)*
+*Social ground · kin - the Community, the Marketplace, the Court, the Temple, the Hearth, the Exile, and the Prison (VII.5), the Threshold, the Crossroads, and the Labyrinth (VII.4), the Ruins and the Island (VII.3), the Plague, the Siege, and the Flood (VII.6), the Apocalypse (VII.9), the Egregore and the Spirit of the Times (VI.4), the Cemetery (VII.5), MASS-COUNT (I.1), the Inn (Waystation) (VII.5)*
 
 When Romulus founded Rome, Plutarch says, he yoked a bull and a cow to a plough with a bronze share and cut a deep furrow around the line of the walls, and wherever a gate was to stand the men lifted the plough and carried it over the gap. That is why the Romans held the whole wall sacred except the gates. If the gates were holy too, Plutarch explains, the city could not without sacrilege bring in what it needs and carry out what is unclean (*Romulus* 11). The holiness of the city has gaps cut in it on purpose. Remus jumped over the furrow in mockery, the story goes on, and was killed for it, the first person to cross the line where no gate was. The City is the principle of the permeable enclosure, a wall that makes density possible and gates that keep it alive, a place where many lives are held close enough to multiply one another, and where everything turns on what may pass in and out, and on what terms.
 
@@ -299,7 +299,7 @@ A reader meets the City when an asker lives among many, in sentences such as "th
 - *Mistaken for* - the Prison, once the work has stopped being chosen
 
 ### The Laboratory
-*Built ground · kin - the Workshop (Forge), the School, and the Library and the Museum (VII.5), the Island (VII.3), the alchemical operations (III.2), Mercury (II.1), the Magician (V.2), the Scientist (V.9), the Boiler Room (VII.5), the Wizard (V.9), the Herbalist (V.11)*
+*Built ground · kin - the Workshop (Forge), the School, and the Library and the Museum (VII.5), the Island (VII.3), the alchemical operations (III.2), Mercury (II.1), the Magician (V.2), the Scientist (V.9), the Boiler Room (VII.5), the Wizard (V.9), the Herbalist (V.11), the Zootechnician (V.9)*
 
 Some stretches of a life are for finding out. A person takes a year to see whether they can live alone, tries a practice for ninety days and writes down what happens, sets up a business small enough to fail, moves in with someone on the understanding that it is a trial, stops drinking for a month to see who they are without it. Something is set apart from the rest of life on purpose, a few conditions are fixed, the rest is held steady, and the person watches what happens and keeps a record. That is the Laboratory as a ground, a sealed place where conditions are set deliberately so that something can show what it does, entered with a question, run in repetitions, and the one ground on which a failure counts as a result.
 
@@ -418,17 +418,77 @@ A reader meets the Laboratory in it's just an experiment, I'm testing it, I'll s
 - *Mistaken for* - the Community. The Ship has a mission and an end date.
 
 ### The Inn (Waystation)
-- *Light* - hospitality, temporary belonging, stories exchanged between travelers
-- *Shadow* - an inn that becomes home by default, transience as a life, the dangerous host
-- *Pace* - chance
-- *Prospect / refuge* - low prospect, temporary refuge
-- *Opportunities* - rest between stages, fellow travelers, news of the road ahead
-- *Conditions* - impermanence, paying one's way
-- *Asks* - rest, exchange, departure on time
-- *Inhabitants* - the Innkeeper, the travelers, the mysterious stranger at the corner table
-- *Signs* - a job, place, or relationship everyone knows is temporary
-- *Exit* - back to the Road
-- *Mistaken for* - the Hearth
+*Social ground · kin - the Hearth (Home), the Community, the City, the Marketplace, the Exile (Foreign Land), the Sanatorium (Hospital), the Waiting Room (Limbo), and the Bathhouse (VII.5), the Road and the Crossroads (VII.4), the Pilgrimage (III.7), Reorganization (α) (III.4), the Nomad and the Storyteller (V.9), the Other (V.1), the Parasite (VI.3), the Genius Loci (VI.4), Affiliation (I.3), CONTAINER and NEAR-FAR (I.1)*
+
+The last one comes in late with rain on his shoulders and the face most of them have by then, the face of someone who has been in a car or a train since morning and has used up his talking. Just the one night, he says. I give him the key to nine, tell him breakfast is from seven, and watch him go up the stairs with his bag held a little away from his body, as if he did not want to put it down anywhere yet.
+
+I taught geography for thirty-one years. When I retired, my wife said I would go mad in the flat, so I took the night desk at a small hotel opposite the station, and I have been here six years now.
+
+#### The first night
+
+The rooms are the same. A kettle, two sachets of coffee, a print of the river, a Bible in the drawer of the bedside table, and a bed made so tight you have to fight your way into it. People sleep badly in them the first night. Half of the head stays on watch in a strange room and wakes at every door that closes in the corridor, and on the second night it lets go. In the small hours I hear them walking on the floor above the desk, and by the second night they are quiet.
+
+#### What they tell me
+
+Sometimes, if they can't sleep, they come down and talk. A salesman tells me he has stopped loving his wife and does not know how to say it to her, and he tells me because I am nobody, and because by eleven tomorrow he will be gone and we will never meet again. I nod and make tea. In the morning he says good morning to me at the breakfast buffet as if we had never spoken.
+
+#### The gate
+
+I used to tell the children about the caravanserais, because the ones who were bored by rivers liked them. Along the old trade roads of Persia there was one about every day's march, so that a caravan could reach shelter before dark. Each was a square of rooms round a courtyard with one gate, and at dusk the gate was chained shut from the inside and the porter slept beside it. Whoever was in was safe till morning, whatever his business. There is an inscription on one of them that the children liked to copy into their books. The world is a caravanserai, and we are the caravan.
+
+At midnight I lock the front door, and the gate is in my hand every time.
+
+#### Room fourteen
+
+Marek in fourteen came for one night two years ago, the week his wife asked him to leave. He has his own mug in the breakfast room now. He tells me most weeks that he is about to find a flat, and his job is temporary, and the hotel is temporary, and he has been temporary for so long that it has become a kind of address. He pays by the month. My nephew drives a taxi out on the ring road and says there are families in the motels there who have lived in one room for most of a year, paying most of what they earn for it.
+
+One night I told him what the Bedouin say about guests. A guest has the right to food and shelter and protection, even from his enemies, for three days and a third, the time the host's food stays inside him. After that he is no longer a guest. He laughed, and asked what he was then. I told him what Neema used to say, a nurse from Dar es Salaam who did the morning shift here for a year while she waited for her papers and who knew a good deal about being a guest. A guest for two days, and on the third, give him a hoe.
+
+He does the breakfasts now, at weekends. Last week I saw him tell a new guest, who was looking for the butter, that it's in the fridge on the left, love, help yourself.
+
+#### Across the road
+
+Across the road is the children's hospital, and three or four rooms are usually taken by parents. A mother has been in seven for three weeks. She comes in at all hours, eats crackers in the room, and cries in the stairwell where she thinks the camera can't see her. One night the father from twelve, whose boy is on the same ward, made two bowls of porridge in the little kitchen at the back and put one in front of her without a word. They had never spoken. They have the same corridor, the same coffee machine, and the same ward.
+
+#### Eleven o'clock
+
+In the morning they bring their keys down and settle up, and some of them look round the lobby as if checking that they have left nothing, which they never have. Nine pays for his one night and says it was fine, thank you, and takes his bag out to the taxi. I walk him to the door, because the old hotels did that. Once he is past the step he is just a man on a pavement again, going somewhere I will never know.
+
+I stand at the door until the taxi turns the corner.
+
+#### The Inn in a reading
+
+The ground speaks in the language of passing through. It's only for a night, it's temporary, I'm between places, I'm just a temp, I'm living out of a suitcase, I haven't unpacked, I told a total stranger everything, I couldn't sleep the first night, they were so kind and I'll never see them again, I've been here too long, I'll sort it out after. It shows itself in work trips and hotel rooms, in hostels and night trains, in a friend's sofa after a break-up, in the family houses beside hospitals, in pilgrim refuges with one night only, in temporary jobs and rented rooms held for years, in motel families and people living in internet cafés, in short stays abroad, in the brief intimacy of fellow travellers, and in the hospitality given and refused at a door. In dreams it comes as a hotel corridor of numbered doors, a key that fits no room, a reception desk at night, a gate closing at dusk, a stranger at the corner table, and a checkout that cannot be found. The reader asks where the asker is resting between stages and what the next stage is, what they are allowed to take and what they owe, whom they have told things to because they will never see them again, whether the temporary has become an address, when they are due to leave, and whether it is time to take the hoe and belong, or to pay and go back to the road.
+
+#### The ground in eleven fields
+
+- *Light* - hospitality from strangers, a night's safety behind a closed gate, temporary belonging, the confidence told to someone you will never see again, news of the road ahead, and rest between stages
+- *Shadow* - the inn that becomes a home by default, transience as a way of life, paying most of what one earns for a room that is never one's own, the dangerous host, and the guest who takes over the house
+- *Pace* - chance under a clock, the meeting no one planned bounded by the gate at dusk, lights out, checkout time, and the third day
+- *Prospect / refuge* - prospect turned inward onto a courtyard or a corridor behind blank walls, and refuge real but rented, with the body keeping half a watch on the first night
+- *Opportunities* - rest between stages, fellow travellers, the kindness of people one owes nothing to, a confession made without consequence, a view of one's own life from a room with no history, and news of the road
+- *Conditions* - impermanence, payment in money or in another coin, a story, a name slip, work, or a prayer, the host's house rules, and peace kept with the other guests
+- *Asks* - to accept what is offered, not to act as the host, to announce oneself at the door, to rest, to keep the peace, and to leave on time or take the hoe
+- *Inhabitants* - the innkeeper, the night porter and the keeper of the refuge, the travellers, the god in disguise, the mysterious stranger at the corner table, the guest who overstays, and the families who live in the rooms
+- *Signs* - a job, a place, or a relationship everyone knows is temporary, a suitcase never fully unpacked, the first sleepless night, and a stranger who has been told more than a friend
+- *Exit* - back to the Road at checkout, or, by the hoe on the third day, into membership and so into the Hearth
+- *Mistaken for* - the Hearth (Home) (VII.5), the house one belongs to, while the Inn is the house one passes through. The Waiting Room (Limbo) (VII.5) is a stop with no departure time, and the non-places of transit, the airport lounge and the motorway services, are passage with no meeting, where the Inn is passage with a host.
+
+#### The six fields
+
+**Core principle:** The Inn is the principle of the shelter on the way - a house where a stranger becomes a guest for a set time, fed, protected, and owed nothing, among others passing through, so that rest, confidence, and kindness are possible without belonging, until the guest pays and leaves or is given work and stays.
+
+**Purposes of appearance:** It appears on work trips and pilgrimages, in hotel rooms, hostels, night trains, and friends' sofas, in the family houses beside hospitals, after a separation or an eviction, in temporary jobs, flats, and relationships, in long stays in motels and internet cafés, in study or work abroad, in confidences made to strangers, and whenever someone must decide whether they are a guest or have begun to live somewhere.
+
+**Dynamics & mechanics:** Julian Pitt-Rivers's "The Law of Hospitality" (1977, reprinted in *HAU*, 2012) gives the stranger made guest, the hostility suspended among guests, the guest who offends by acting as host or refusing what is offered, the walk to the gate where guesthood ends, and the guest who leaves in the dark, and Jacques Derrida's *Of Hospitality* (2000) the unconditional law against the conditional laws [C]. The ICOMOS evaluation and the UNESCO inscription of "The Persian Caravanserai" (2023, fifty-four sites) give the plan of one gate round a courtyard and the spacing of a day's march, some thirty to forty kilometres on the plains and less in the mountains, Kiani and Kleiss (*Encyclopaedia Iranica*, 1990) the legend of the 999 caravanserais of Shah ʿAbbās as oral tradition, and Jean Chardin, read by Franklin and Boak (2021), the inscription at Kashan that the world is a caravanserai and we are the caravan [E/M]. G. W. Murray's *Sons of Ishmael* (1935) and John Lewis Burckhardt's *Notes on the Bedouins and Wahábys* (1830) give the guest's right of three days and a third, or three days and four hours, the time the host's food stays in the body, with refuge for an enemy, the Pashtun *melmastia* and article 602 of the Albanian *Kanun* the same law in other mountains, and the Swahili proverbs gathered at the University of Illinois the guest given a hoe on the third day [M/P]. Luke 2.7, whose *kataluma* Kenneth Bailey reads as a full guest room (*Jesus Through Middle Eastern Eyes*, 2008), and the inn and innkeeper of Luke 10.34-35, paid two denarii, Fergus Kelly's *A Guide to Early Irish Law* (1988) on the *briugu* with his never-dry cauldron on a public road, the Shikoku pilgrims' free lodging for one night and the name slip left for the host, the public albergues of Galicia with one night only and lights out at half past ten, the Polish *karczma* with Mickiewicz's Jankiel (*Pan Tadeusz*, book IV) and the saying that there is no lord in the tavern, and Glenn Dynner's *Yankel's Tavern* (2014) on the Jewish leaseholders of the Polish countryside give the inn across traditions, and the Gideons' first hotel Bibles (1908) the book in the drawer [M/E]. Zick Rubin (1975) found travellers in departure lounges telling strangers more than locals did, after Georg Simmel's stranger who receives confession (1908), Nicholas Epley and Juliana Schroeder (2014) commuters happier for talking to a stranger, Masako Tamaki and colleagues (*Current Biology*, 2016) one hemisphere keeping watch in sleep on the first night in a new place, Andrew Rundle and colleagues (2018) more depression and drinking among those away twenty-one nights a month or more, Christina Garsten (1999) temporary workers living betwixt and between, Guittar (2022) and the researchers of Georgia State University (2026) families living for months in motels, and the Tokyo survey published in 2018 about four thousand people with no home sleeping in internet cafés [E]. Marc Augé's non-places (1992) give the passage with no meeting [C]. As a ground it is temporary refuge of low prospect, a pace of chance under a clock, and a role, the guest, defined by a time limit [S]. The motive is Affiliation lent for a while (I.3), the image schemas are CONTAINER in the gate shut at dusk and NEAR-FAR in the intimacy of strangers (I.1), and the substrate is CARE given across a boundary and the half-waking watch of FEAR in a strange room (I.2) [S]. ↔ The Hearth (Home) (VII.5) is where one belongs, the Road (VII.4) is the way between inns, and the Exile (Foreign Land) (VII.5) is the inn that never lets one leave or return. The bipolarity runs between shelter on the way and transience as a life, and the flip comes when the temporary becomes an address, or when the guest takes the hoe.
+
+**Light pole:** A stranger fed and kept safe till morning, rest between stages, a confidence that costs nothing, kindness from people one will never see again, a gate shut at dusk, and a host who walks the guest to the door.
+
+**Shadow pole:** The inflated face is the inn as a life - the suitcase never unpacked, the job, the room, and the love kept temporary for years, families paying most of what they earn for a room that is never theirs, and the guest who makes himself master of the house. The deflated face is the inn refused or betrayed - no room, the door shut on the traveller, the host who robs, and the night spent awake on guard in a place that offers no peace.
+
+**Task of integration:** Know whether you are a guest. Integration asks a person to rest where they are resting, to accept what is offered without acting as host, to keep the peace with the others passing through, to notice when the temporary has become an address, and then either to settle up and go back to the road or to take the hoe and belong.
+
+**Lines of transformation:** Stranger → guest → stranger again at the gate is Pitt-Rivers's line [C]. Hostis → hospes is the line of the word [C]. Guest → three days and a third → no longer a guest is the line of the desert [M]. Guest → the third day → a hoe → a member of the household is the Swahili line, the exit from the Inn into the Hearth [P]. Traveller → caravanserai at dusk → the gate chained → the road at dawn is the line of the caravan [M]. One night → one more → temporary as an address is its degeneration [S].
 
 ### The Exile (Foreign Land)
 - *Light* - perspective from outside, freedom from origin, the creativity of the displaced (I Ching hexagram 56, the Wanderer)

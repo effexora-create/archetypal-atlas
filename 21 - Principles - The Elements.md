@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 21 · [Index](00%20-%20Index%20and%20Map.md) · previous [20 Layer II - Principles](20%20-%20Layer%20II%20-%20Principles.md) · next [22 Principles - The Zodiac](22%20-%20Principles%20-%20The%20Zodiac.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer II, section II.3 - the elements, Fire, Wind, Water, Earth, and Ether, the substances from which whole families of images are made.*
 
@@ -167,7 +167,7 @@ A reader hears the Water in "I can't cry", "I'm drowning", "I feel nothing", "I 
 **Lines of transformation:** Ice → water → vapour → rain is the element's own round, with sublimation, ice → vapour, as its shortcut [E]. In the Five Phases, metal → water → wood in the generating cycle, while earth checks water and water checks fire in the controlling cycle (VII.7). Aristotle let water, cold and wet, become air, hot and wet, by the change of a single quality, and the Taittiriya Upanishad unfolds fire → water → earth. Dead water → living water is the line of the Slavic tale, the body knit before it is woken [M], and Lethe ↔ Memory the choice at the springs [M]. The soft → the overcoming of the hard is the line of the *Daodejing* [M]. Frozen grief → tears is the thaw [S], feeling → flooding the degeneration of feeling without banks [E], and frozen feeling → sweetness the bypass that skips the flow [S].
 
 ### The Earth
-*Element · kin - Kun ☷ and Gen ☶ (I.4), Earth among the Five Phases (VII.7), the Root (I.5), the Great Mother (V.1), Saturn (II.1), Coagulatio (III.2), the Mountain and the Ruins (VII.3), the Hearth (VII.5), the Funeral (VII.6), the Decomposer (VI.3), the Mushroom (VIII.2), the Fern and the Acacia (VIII.6), Thanatos (V.7), the Space Clearer and the Starseed (V.11), the Water (II.3), the 2nd House (II.5), the Nigredo (III.2), the Hara (I.5), Ceres (II.2), the Citrinitas (III.2), Taurus (II.4)*
+*Element · kin - Kun ☷ and Gen ☶ (I.4), Earth among the Five Phases (VII.7), the Root (I.5), the Great Mother (V.1), Saturn (II.1), Coagulatio (III.2), the Mountain and the Ruins (VII.3), the Hearth (VII.5), the Funeral (VII.6), the Decomposer (VI.3), the Mushroom (VIII.2), the Fern and the Acacia (VIII.6), Thanatos (V.7), the Space Clearer and the Starseed (V.11), the Water (II.3), the 2nd House (II.5), the Nigredo (III.2), the Hara (I.5), Ceres (II.2), the Citrinitas (III.2), Taurus (II.4), the Zootechnician (V.9)*
 
 When Fryderyk Chopin left Warsaw in the autumn of 1830, his friends gave him a silver cup filled with Polish earth. He never came back. Nineteen years later, at his burial in Paris, the earth from the cup was scattered over the coffin. Earth is the element a person can carry in a cup, and the one that carries the person. It is what stays put, what bears weight, what takes the dead and gives the bread, and of the four elements it is the one imagination treats as a place to stand. Bachelard needed two books for it, one for the earth that resists the hand and one for the earth that shelters, and the seed of this entry asked what holds a person and what a person holds. The answer comes in layers, and the entry goes down through them the way a spade does.
 

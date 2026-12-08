@@ -160,7 +160,7 @@ The rest of us usually need the opposite lesson. A large faith is a beautiful th
 **Lines of transformation:** Ouranos → Kronos → Zeus is the succession of Hesiod's *Theogony*, each father overthrown by a son, and Zeus ends the line by swallowing Metis, taking wisdom inside instead of being replaced. Jupiter → the King (V.2) is its social face. The downward line runs from expansion through inflation to grandiosity.
 
 ### Saturn
-*Planet · kin - Kronos, the Senex, the Father, the Hermit, Limits to Growth, the Planetary Returns (III.9), the 10th House (II.5), the Workaholic (V.9), the Constitutive Constraint (III.5), the Nigredo (III.2), the Hara (I.5)*
+*Planet · kin - Kronos, the Senex, the Father, the Hermit, Limits to Growth, the Planetary Returns (III.9), the 10th House (II.5), the Workaholic (V.9), the Constitutive Constraint (III.5), the Nigredo (III.2), the Hara (I.5), the Governing Constraint (III.5)*
 
 Every psyche has a room where the rules are kept, and Saturn holds the key. In childhood it was the voice that said not yet, finish your plate, you will thank me later. In adulthood it is the deadline, the diagnosis, the birthday that ends in a zero, the letter from the tax office, and the slow unglamorous satisfaction of having done something properly for ten years.
 
@@ -405,7 +405,7 @@ The moon that carries his name, discovered in 1978, is so large beside Pluto tha
 **Lines of transformation:** Unburied shade → wanderer on the near bank, and buried dead → ferried across, are the two lines the myth sets side by side. Robert Hertz's study of double burial (1907) describes the general human version, the dangerous newly dead → ancestor, a passage completed only by rites.
 
 ### Eris
-*Dwarf planet · kin - the Trickster, the Revolutionary, the Storm, the Shadow, the Troll (VI.5), Lilith (II.2), COUNTERFORCE (I.1), the Wild Card (VIII.3), Ceres (II.2)*
+*Dwarf planet · kin - the Trickster, the Revolutionary, the Storm, the Shadow, the Troll (VI.5), Lilith (II.2), COUNTERFORCE (I.1), the Wild Card (VIII.3), Ceres (II.2), ENVY (I.2)*
 
 Imagine a wedding. All the gods are invited, the wine is excellent, the speeches are long, and one goddess has been left off the list on purpose because she always causes trouble. Eris arrives anyway, says nothing, rolls a golden apple onto the table inscribed "for the fairest", and leaves. Three goddesses reach for it. A shepherd named Paris is asked to judge. Ten years of war and the fall of Troy follow, all because someone decided one guest would be too difficult.
 
