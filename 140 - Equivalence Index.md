@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 140 · [Index](00%20-%20Index%20and%20Map.md) · previous [128 Symbols - The Surreal](128%20-%20Symbols%20-%20The%20Surreal.md) · next [141 Worked Readings](141%20-%20Worked%20Readings.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *The same dynamic across families - thirty-three dynamics, each followed through the layers it lives in, from the substrate to the symbols and the grounds, gathered from the ↔ marks of the entries and expanded.*
 
@@ -53,7 +53,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 3. Play that loosens
 *To break a rigid form for joy, and find what the break lets in.*
 
-- Substrate - PLAY (I.2), the circuit that makes rough-and-tumble a need of a young body and stops at the first scent of danger
+- Substrate - PLAY (I.2), the circuit that makes rough-and-tumble a need of a young body and stops at the first scent of danger, SURPRISE-STARTLE (I.2), the startle that can be trusted and turns into a game, the jack-in-the-box and the joke
 - Processes - the Liminoid (III.1), the threshold entered as play and bought for a weekend
 - Creation - Play (līlā) (IV.1), the world made for the delight of making, Trickster as culture-bringer and the Dancer (IV.2), and the Surrealist (VIII.7), Flow (IV.3), the work that does the worker when challenge meets skill
 - Figures - Trickster (V.1), Jester (Fool) (V.4), the Fool (V.9), excused from every suit, the Carefree Dreamer (V.9), Happy Child (V.5), the Child (V.1), and the Inner Child (V.1), the play and wonder of the early years still alive in a grown person
@@ -67,7 +67,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 4. The ending that frees
 *To bring something to its end so that what it held can move again.*
 
-- Substrate - CYCLE (I.1), RESTRAINT REMOVAL (I.1), the barrier that gives way and the surge that follows it
+- Substrate - CYCLE (I.1), RESTRAINT REMOVAL (I.1), the barrier that gives way and the surge that follows it, CYCLIC CLIMAX (I.1), the build that tips over from inside and the hollow after it
 - Principles - Pluto (II.1)
 - Processes - Mortificatio and Nigredo (III.2), Release (Ω) (III.4), the fall that sets free what a bound system held, the card of Death in the tarot sequence (III.8), Revolt and Remember (III.4), the last straw that topples a brittle larger system
 - Creation - Destroyer-Renewer (IV.2), Creation renewed and reversed (IV.1), the Shiva (IV.1), the burning that clears ground
@@ -75,7 +75,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 - Collective - the Decomposer and the Scavenger (VI.3), Release in the adaptive cycle
 - Grounds - the Funeral, the Wildfire, and the Aftermath (VII.6), the Ruins and the Volcano (VII.3), Winter and the Waning moon (VII.7), the Apocalypse (VII.9), the ending that also shows
 - Symbols - the Mushroom (VIII.2), the Phoenix (seed, VIII.1), the Whale (VIII.1), whose fall feeds the floor for decades, the Lizard (VIII.1), the tail left behind so that the animal can live
-- Marks gathered - RESTRAINT REMOVAL ↔ BLOCKAGE, Release, Renegotiation, the Carnival, and the Prison, the hold lifted and the force that runs into the opening (I.1), Thanatos ↔ Mortificatio, Release, the Decomposer, and the Funeral (V.7), Creator ↔ Destroyer (V.9), the Destroyer ↔ the Creator and the Destroyer-Renewer (V.9), the Life/Death/Life Nature ↔ the Dark Feminine, the Mother, Rebirth, and the Descent (V.3)
+- Marks gathered - RESTRAINT REMOVAL ↔ BLOCKAGE, Release, Renegotiation, the Carnival, and the Prison, the hold lifted and the force that runs into the opening (I.1), Thanatos ↔ Mortificatio, Release, the Decomposer, and the Funeral (V.7), Creator ↔ Destroyer (V.9), the Destroyer ↔ the Creator and the Destroyer-Renewer (V.9), the Life/Death/Life Nature ↔ the Dark Feminine, the Mother, Rebirth, and the Descent (V.3), CYCLIC CLIMAX ↔ RESTRAINT REMOVAL, Release (Ω), the Crisis, the Volcano, and Kishōtenketsu, the build that tips over from inside and the story that turns without a climax (I.1)
 
 *Reading* - this is the class the entries mark most often, because the same work recurs at every scale, from cells to forests to marriages. Denied at one layer, it tends to break out at another as destruction.
 
@@ -114,7 +114,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 - Principles - Mercury (II.1), Chariklo and Charon (II.2), Capricornus (II.4), the gate of the gods at the Sun's lowest turning
 - Processes - Liminality and Separation (III.1), the Liminoid (III.1), the threshold chosen, Kairos (III.9), the opening that passes
 - Figures - Threshold Guardian and Herald (V.6), the Herald (V.9), Hermes and Hecate (V.3), the Other (V.1), met at the door
-- Grounds - the Threshold, the Bridge, the Ford, and the Crossroads (VII.4), the Shore (VII.3), Dawn and Dusk (VII.7), the Vigil (VII.6), the night kept awake at a door, for a body, or for a self, the Lagoon (VII.3), the in-between kept, with a mouth to the open sea
+- Grounds - the Threshold, the Bridge, the Ford, and the Crossroads (VII.4), the Shore (VII.3), Dawn and Dusk (VII.7), the Vigil (VII.6), the night kept awake at a door, for a body, or for a self, the Lagoon (VII.3), the in-between kept, with a mouth to the open sea, the Diagnosis (VII.6), the word that divides a life into before and after
 - Symbols - the Key (seed, VIII.3), the Hornet (VIII.1), the Zone (seed, VIII.7), a territory entered only with a guide, the Mugwort (VIII.6), the bitter guard hung at the door
 - Marks gathered - the Hornet ↔ the Threshold Guardian (VIII.1), the Herald ↔ the Mentor and the Threshold Guardian (V.9), the Saṃskāra ↔ the Initiation, Separation, Liminality, and Incorporation (I.6), the Clavicle Centre ↔ the Throat, the doorway into the chest below the narrow gate (I.5)
 
@@ -149,7 +149,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 10. The voice from elsewhere
 *To carry words that come from beyond the speaker.*
 
-- Substrate - the Throat (I.5), where a calling is answered, the Soul Star (I.5), guidance felt as coming from above
+- Substrate - the Throat (I.5), where a calling is answered, the Soul Star (I.5), guidance felt as coming from above, AGENCY (I.1), the act felt as coming from elsewhere, the pendulum, the possessing god, and the hand that moves by itself
 - Principles - Mercury and Neptune (II.1)
 - Creation - Logos and Word and the Muse (IV.2), the Singer (IV.2), and Duende (IV.2), the dark power that rises from below where the Muse comes from outside
 - Figures - the Channel and the Angel (V.11), the Whisperer (V.11), a word on loan, and the Spirit Guide (V.11), the Herald (V.9), Medial woman (V.3), the Anima and the Animus (V.1), the voices from within, Sophia (V.3), the voice of Wisdom calling from the heights, with Folly's at the door, the Being of Light (V.11), the presence that asks what a person has done with their life, the Necromancer (V.11), the dead made to speak through a pit, a medium, or a program, the Djinn (V.11), the fire that lives beside a person
@@ -163,21 +163,21 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 11. Union with the whole
 *To dissolve the boundary of the self into something larger.*
 
-- Substrate - PART-WHOLE (I.1), the Heart (I.5), the Crown (I.5), the door at the top, the Soul Star (I.5), the vantage from which a life is seen whole, Ahaṃkāra (I.6), the I-maker whose loosening every union needs, the Atman (I.6), the self that the Upaniṣads find to be the whole, and the Witness (seed, I.6), the Lata'if (I.5), the heart's rooms entered inward to their source, MASS-COUNT (I.1), the crowd in which the one dissolves and from which a face steps out, the Antahkarana (I.6), the bridge built toward the self above the self
+- Substrate - PART-WHOLE (I.1), the Heart (I.5), the Crown (I.5), the door at the top, the Soul Star (I.5), the vantage from which a life is seen whole, Ahaṃkāra (I.6), the I-maker whose loosening every union needs, the Atman (I.6), the self that the Upaniṣads find to be the whole, and the Witness (seed, I.6), the Lata'if (I.5), the heart's rooms entered inward to their source, MASS-COUNT (I.1), the crowd in which the one dissolves and from which a face steps out, the Antahkarana (I.6), the bridge built toward the self above the self, the core SELF (I.2), the feeling of being alive that remains when the story of a life drops away
 - Principles - Neptune (II.1), the Ether (II.3)
 - Processes - the Pilgrimage (III.7)
 - Creation - the Monad (IV.1), the one that stands before the many and remains in each of them, and Emanation (IV.1), the overflow that turns back toward it
 - Figures - the Mystic (V.9), the Self (V.1), the Uroboros (V.1), the whole from before any boundary was drawn, the Hermit (seed, V.9), the Lover (V.7), and the Addict (V.9) as its finite substitute, the Volant (V.11), the overview and the thirty birds who are the Simurgh, the Jnani (V.11), the self found as the whole
 - Grounds - the Hermitage and the Temple (VII.5), the Sea (VII.3)
 - Symbols - the Lotus (VIII.6), the Moth (VIII.1), the moth that flies into the candle and becomes its fire
-- Marks gathered - the Mystic ↔ the Lover and the Energy Worker (V.9), lowered precision → union and lowered precision → addiction (II.1), the Soul Star ↔ the Crown, the Self, and the Starseed (I.5), the Uroboros ↔ the Great Mother, the Self, the Void, and Kuṇḍalinī (V.1), the Monad ↔ Emanation (IV.1)
+- Marks gathered - the Mystic ↔ the Lover and the Energy Worker (V.9), lowered precision → union and lowered precision → addiction (II.1), the Soul Star ↔ the Crown, the Self, and the Starseed (I.5), the Uroboros ↔ the Great Mother, the Self, the Void, and Kuṇḍalinī (V.1), the Monad ↔ Emanation (IV.1), the Atman ↔ the core SELF, the self that sees and the creature that feels before it (I.2)
 
 *Reading* - Neptune's line names the class's fork. The same loosening of the self runs toward union or toward addiction, and what decides it is the container the loosening happens in. The Soul Star adds a second fork, the vantage that comes back down and the vantage kept as a place to live.
 
 ### 12. Hunger that grows by feeding
 *To want more because of what was had, until the wanting rules.*
 
-- Substrate - SEEKING (I.2), the wanting that the approach feeds and the arrival does not, COMPULSION (I.1), the push felt as coming from outside the will, wanting grown while liking falls, FULL-EMPTY (I.1), the Sacral (I.5) in flood, the Manas (I.6), the mind the senses run off with, the Spleen (I.5), where Leadbeater's depleted draw on others' vitality without knowing, ATTRACTION (I.1), the pull that grows the more it is followed, as in limerence and the fatal attraction, COLLECTION (I.1), the set that always lacks its last piece, the Kama-Manas (I.6), the mind that argues for a craving
+- Substrate - SEEKING (I.2), the wanting that the approach feeds and the arrival does not, COMPULSION (I.1), the push felt as coming from outside the will, wanting grown while liking falls, FULL-EMPTY (I.1), the Sacral (I.5) in flood, the Manas (I.6), the mind the senses run off with, the Spleen (I.5), where Leadbeater's depleted draw on others' vitality without knowing, ATTRACTION (I.1), the pull that grows the more it is followed, as in limerence and the fatal attraction, COLLECTION (I.1), the set that always lacks its last piece, the Kama-Manas (I.6), the mind that argues for a craving, CYCLIC CLIMAX (I.1), in the chase, the peak that must grow steeper to be felt
 - Principles - Neptune and Jupiter (II.1), Orion (II.4), the hunter who pursues what flees and boasts that he will empty the earth of beasts
 - Figures - the Addict (V.9), Addict (V.5), the Addicted Lover (V.7), love become a craving, the Gambler (V.9), the Vampire and the Miser (seeds, V.9), and the head of the Lunar Nodes (II.2), a mouth with no stomach, the Workaholic (V.9), the work that feeds the fear it was meant to quiet
 - Collective - Success to the Successful, Escalation, Limits to Growth, and Shifting the Burden (VI.2), Fixes that Fail (VI.2), the remedy taken in larger doses the more it feeds the trouble, Invasive species (VI.3), the Influencer and the Algorithm (VI.5), and the Consumer (VI.3), whose windigo grows with each body it eats
@@ -190,7 +190,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 13. The excluded returns
 *To push something out of the house, and meet it again at the door.*
 
-- Substrate - Disease avoidance and Affiliation (I.3), the Sacral (I.5), the center left off the chart, and Da'ath (I.5), the light left out of the count, CENTER-PERIPHERY (I.1), the edge that sees what the middle cannot
+- Substrate - Disease avoidance and Affiliation (I.3), the Sacral (I.5), the center left off the chart, and Da'ath (I.5), the light left out of the count, CENTER-PERIPHERY (I.1), the edge that sees what the middle cannot, CLEAN-DIRTY (I.1), people called dirty and pushed out, and the family's dirt kept indoors
 - Principles - Eris (II.2), Lilith (II.2), the refusal sent out of the house that comes back at night, Ophiuchus (II.4), the thirteenth that the twelve left out, returning as a curse or as a correction
 - Creation - the Shattering of the Vessels and Repair (IV.1), the presence in exile among the husks
 - Figures - the Shadow and the Witch (V.1), the Victim (V.9), Exiles (V.5), Persecutor (V.6), the Dark Feminine (V.3), Medusa (V.3), the violated woman made into the monster, the Devil (seed, V.9), the Other (V.1), the stranger made to carry what a self disowns, and the Orphan (V.9), the Psychoanalyst (V.9), who lends a place where what was pushed out comes back and can be heard, the Animal (V.1), the creature disowned under names of insult, which then acts from outside a person's view, Sophia (V.3), the wisdom that found no dwelling and went back to the angels, the Ancestor (V.6), the excluded dead returning in the fates of the living, the Dark Goddess (V.3), buried under the courtyard and dug up again
@@ -205,14 +205,14 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 14. Expulsion and purification
 *To separate what does not belong and send it out.*
 
-- Substrate - Disease avoidance (I.3), CONTAINER (I.1), the Palate (I.5), and the Earth Star (I.5), where what is purged is received, the Spleen (I.5), the cloth that wipes the liver's mirror and the pulp that culls worn cells, the Liver (I.5), the silent filter of what the body takes in, CENTER-PERIPHERY (I.1), exclusion and the scapegoat pushed to the rim
+- Substrate - Disease avoidance (I.3), CONTAINER (I.1), the Palate (I.5), and the Earth Star (I.5), where what is purged is received, the Spleen (I.5), the cloth that wipes the liver's mirror and the pulp that culls worn cells, the Liver (I.5), the silent filter of what the body takes in, CENTER-PERIPHERY (I.1), exclusion and the scapegoat pushed to the rim, CLEAN-DIRTY (I.1), the stain that one drop spreads and the washing that must be done again every day
 - Principles - the Fire and the Water (II.3)
 - Processes - Separatio, Calcinatio, and Albedo (III.2)
 - Creation - the First Victim (IV.1), the goat sent to Azazel and the knife thrown into the sea
 - Figures - the Exorcist and the Lightworker (V.11), the Space Clearer (V.11), the Judge (seed, V.9), Punitive Parent (V.5), the Whisperer (V.11), who sends a fright to the mountains and pours the water out under a tree, and the Sin-Eater (V.11), who takes in what the others send out, beside the Solar Plexus (I.5), which digests what cannot be sent out, the Whore (V.3), the desire a community casts out onto a woman and marks on her head
 - Grounds - the Plague and the Reckoning (VII.6), the Bathhouse (VII.5), where what was stuck is sweated out
 - Symbols - the Sword and the Mark (seeds, VIII.3), the brand that marks the expelled
-- Marks gathered - the Exorcist ↔ the Shaman, the Channel, the Space Clearer, and the Lightworker (V.11), the Whisperer ↔ the Exorcist, the Seer, the Chakra Healer, the Priest and Priestess, and the Healer (V.11), the Bathhouse ↔ the Hearth, the Temple, the Sanatorium, the Carnival, and the Threshold (VII.5), the Spleen ↔ the Liver (I.5), the Liver ↔ the Spleen, Han, and the Seer (I.5), Disease avoidance ↔ Self-protection, the guard against enemies too small to see beside the guard against those a person can see (I.3)
+- Marks gathered - the Exorcist ↔ the Shaman, the Channel, the Space Clearer, and the Lightworker (V.11), the Whisperer ↔ the Exorcist, the Seer, the Chakra Healer, the Priest and Priestess, and the Healer (V.11), the Bathhouse ↔ the Hearth, the Temple, the Sanatorium, the Carnival, and the Threshold (VII.5), the Spleen ↔ the Liver (I.5), the Liver ↔ the Spleen, Han, and the Seer (I.5), Disease avoidance ↔ Self-protection, the guard against enemies too small to see beside the guard against those a person can see (I.3), Disease avoidance ↔ CLEAN-DIRTY, the motive and the felt shape it uses (I.1)
 
 *Reading* - the class sits next to the one before it, and the line between them is discernment. The Palate is its oldest member, the newborn's face refusing the bitter, and Rozin's line from rejected food to rejected persons shows how expulsion spreads. What is expelled as foreign may be one's own, and returns.
 
@@ -306,7 +306,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 - Substrate - SURFACE (I.1), Status (I.3), the Cheeks (I.5), where the face colours before it decides, Ahaṃkāra (I.6), the I-maker that claims the face as its own, the Saṃskāra (I.6), the manners a *sanskari* upbringing makes, SUPERIMPOSITION (I.1), the old face laid over the new one
 - Principles - the 10th House (II.5), the name a person has in the world
 - Processes - the Virgin's Promise (III.7), the dress that fits the dependent world
-- Figures - the Persona and the Ego (V.1), Managers (V.5), Conformist (V.5), Compliant Surrenderer (V.5), Medusa (V.3), the face that petrifies and, severed, protects, the Inner Flatterer (V.5), the mirror that keeps a face in place by praising it, the Overcompensator (V.5), strength worn as armour over a wound, the Impostor (V.9), the face worn over a borrowed name, the ego states of Transactional Analysis and the primary selves of Voice Dialogue (V.5), the selves shown to others and taken for oneself, the Inner Teenager (V.5), the imaginary audience that never went home, the Double (V.1), the copy better known than the person
+- Figures - the Persona and the Ego (V.1), Managers (V.5), Conformist (V.5), Compliant Surrenderer (V.5), Medusa (V.3), the face that petrifies and, severed, protects, the Inner Flatterer (V.5), the mirror that keeps a face in place by praising it, the Overcompensator (V.5), strength worn as armour over a wound, the Impostor (V.9), the face worn over a borrowed name, the ego states of Transactional Analysis and the primary selves of Voice Dialogue (V.5), the selves shown to others and taken for oneself, the Inner Teenager (V.5), the imaginary audience that never went home, the Double (V.1), the copy better known than the person, the Paragon (Other People's Child) (V.5), the perfect face of another family's child, held up for a child to measure itself by
 - Grounds - the Arena, the Court, and the Marketplace (VII.5)
 - Symbols - the Mask (VIII.3), the second face that can grow into the first, the Mirror and the Mark (seeds, VIII.3), the forehead where a person is read, the Doll (VIII.3), the Pheasant (VIII.1), the colour that costs, the Faceless (VIII.7), the face withheld
 - Digital - the Influencer, the Avatar, the Assistant, and the Parasocial Friend (VI.5), the face known by heart that does not know the one who knows it
@@ -343,12 +343,12 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 24. Rescue and its trap
 *To save another, and to be caught in the roles the saving creates.*
 
-- Substrate - ENABLEMENT (I.1), in its second sense, the help that does for another what they could do and keeps them unable
+- Substrate - ENABLEMENT (I.1), in its second sense, the help that does for another what they could do and keeps them unable, AGENCY (I.1), the doer the triangle divides, the Victim to whom things happen and the Rescuer who does everything
 - Principles - Neptune (II.1), Ophiuchus (II.4), the healer who will not let the dead go, Pisces (II.4), the saved and the saving tied by one cord, Gemini (II.4), the saviours of sailors who share one fate, Aries (II.4), the ram that dies in the child's place
 - Figures - Victim, Persecutor, and Rescuer (V.6), the Victim (V.9), the Savior (Rescuer) (V.9) and the Martyr (seed, V.9), the Empath and the Lightworker (V.11), with Creator, Challenger, and Coach (V.6) and the Coach (V.9) as the way out, and the Guardian Angel (V.11) as the companion who does not rescue, the Caregiver (V.9), whose care can become control, the champion of the Addict (V.9), who pays twice, and the Animal Healer (V.11), whose taking in can become keeping, the Lost Messiah (V.9), the rescuer of the world who cannot begin, and the Precocious Child (V.1), the child who keeps the adults, Green Tara (V.3), help that comes at once without being driven by fear
 - Collective - Shifting the Burden and Fixes that Fail (VI.2), the Healthy Adult (V.5) as the helper inside who makes itself unnecessary
 - Symbols - the Donkey (VIII.1), the one the burden is put on, the White Hole (VIII.4), the helper who cannot be helped
-- Marks gathered - ENABLEMENT ↔ COMPULSION, the Enabling Constraint, the Nurturing Generative Adult, the Compliant Surrenderer, and the Caregiver, power felt, shared, given up, and kept from others by help (I.1), Victim ↔ Persecutor ↔ Rescuer (V.9), the Victim and the Savior of Neptune (II.1)
+- Marks gathered - ENABLEMENT ↔ COMPULSION, the Enabling Constraint, the Nurturing Generative Adult, the Compliant Surrenderer, and the Caregiver, power felt, shared, given up, and kept from others by help (I.1), Victim ↔ Persecutor ↔ Rescuer (V.9), the Victim and the Savior of Neptune (II.1), ENABLEMENT ↔ AGENCY, the felt I can and the felt I did (I.1)
 
 *Reading* - the drama triangle and Shifting the Burden are one dynamic at two scales, the help that keeps the other from standing. The way out at both scales is to leave the problem in its owner's hands. Pisces gives the class its image, two fish bound to flee together, and asks when the cord should be cut.
 
@@ -362,7 +362,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 - Processes - Innocent in the Nest (III.7), Reorganization (α) and Exploitation (r) (III.4), the open ground where what came loose is recombined and the first arrival shapes what grows, the open field after a clearing, where whoever moves fast grows fast, the Virgin's Promise (III.7), the gift grown in a secret world, Revolt and Remember (III.4), the lineage lending its memory to a rebuilding
 - Collective - Pioneer species (VI.3), and Invasive species (VI.3) as the growth that crowds out, the Sleepers in the Mountain (VI.4), the reserve kept for a need, from the sleeping king to the seed vault
 - Grounds - the Garden (VII.3), the Thaw (VII.6), the Birth (VII.6), the event that makes a child and a parent at once, Spring, Dawn, and the New moon (VII.7), the Impossible House (VII.5), the room not yet entered, the Rainbow (VII.8), the promise of a new start set on the wreck of a flood
-- Symbols - the Seed (VIII.6), the beginning stored with its own provisions, the Bear (VIII.1), the cubs born in the dark of a winter den, the Fern (VIII.6), the hidden generation, the Mushroom (VIII.2), the fruit of a hidden body, the Lotus (VIII.6), the flower already in its seed and the seed already in its flower, the Amaranth (VIII.6), the grain that sustains through drought
+- Symbols - the Seed (VIII.6), the beginning stored with its own provisions, the Bear (VIII.1), the cubs born in the dark of a winter den, the Fern (VIII.6), the hidden generation, the Mushroom (VIII.2), the fruit of a hidden body, the Lotus (VIII.6), the flower already in its seed and the seed already in its flower, the Amaranth (VIII.6), the grain that sustains through drought, the Vanilla (VIII.6), the scent locked in the green pod
 - Marks gathered - Exploitation (r) ↔ Conservation (K), Reorganization, Pioneer species, Invasive species, and Puer and Puella aeternus, the open field and its two meanings (III.4), the Innocent ↔ the Maiden and the Child (V.9), the Child ↔ the Puer, the Innocent, the Maiden, and the Orphan (V.1), the Saṃskāra ↔ the Seed (I.6), the Lotus ↔ the Seed, the Fern, the Cactus, the Mushroom, and the Decomposer (VIII.6)
 
 *Reading* - the seed needs a ground. Read the person's new beginning against the season and the place it is planted in.
@@ -370,14 +370,14 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 26. Order gone rigid
 *To keep a form long after the life has left it.*
 
-- Substrate - BLOCKAGE (I.1), the same wall met in new forms, the Saṃskāra (I.6), the rite kept after the virtues have gone, PROCESS (I.1), the change frozen into a noun
+- Substrate - BLOCKAGE (I.1), the same wall met in new forms, the Saṃskāra (I.6), the rite kept after the virtues have gone, PROCESS (I.1), the change frozen into a noun, SELF-HOSTILITY (I.2), the anger the accuser runs on
 - Principles - Saturn (II.1), Capricornus (II.4), the climb without end that loses its source
 - Processes - Conservation (K) and the Traps (III.4), the filled and bound system whose efficiency becomes brittleness, with the rigidity trap that spends its store to postpone a release, Governing constraint (III.5), Coagulatio (III.2), Revolt and Remember (III.4), the remembering that repeats the old wound, the Constitutive Constraint (III.5), the identity that begins to rule what may be seen
 - Figures - the Senex (V.1), the Demanding Parent and the Inner Critic (V.5), the standard that moves and the accuser that keeps a life small, Tyrant (V.2), and the Saboteur (V.9), who takes up the rigid form as a weapon, the Rational Mind (V.5), reason kept as a form after the feeling has left it, the Senex (V.1), the old king who devours what is new, the Puer's partner, the Workaholic (V.9), the calling turned into a cage
 - Collective - Climax community and old growth (VI.3), Eroding Goals (VI.2), Rule Beating and Seeking the Wrong Goal (VI.2), the letter kept and the count served after the purpose has gone
 - Grounds - the Prison and the Waiting Room (VII.5), the Tundra (VII.3), the Long Winter and the Calm (VII.6)
 - Symbols - the Cage (VIII.3), the Amaranth (VIII.6), the unfading that refuses every ending
-- Marks gathered - Conservation (K) ↔ Exploitation (r), Release, Governing constraint, Renegotiation, Climax community and old growth, and the Senex, the store that seeds the next cycle beside the wall that only protects (III.4), Puer ↔ Senex (II.1), inner critic → earned authority (II.1), the Demanding Parent ↔ the Inner Critic, the Inner Flatterer, and the Pseudo-Warrior (V.5), the Inner Critic ↔ the Demanding Parent and the Inner Flatterer (V.5), Rule Beating and Seeking the Wrong Goal ↔ the Inner Flatterer, the Demanding Parent, and the Egregore (VI.2), the Rational Mind ↔ Conservation (K), efficiency bought with rigidity (V.5)
+- Marks gathered - Conservation (K) ↔ Exploitation (r), Release, Governing constraint, Renegotiation, Climax community and old growth, and the Senex, the store that seeds the next cycle beside the wall that only protects (III.4), Puer ↔ Senex (II.1), inner critic → earned authority (II.1), the Demanding Parent ↔ the Inner Critic, the Inner Flatterer, and the Pseudo-Warrior (V.5), the Inner Critic ↔ the Demanding Parent and the Inner Flatterer (V.5), Rule Beating and Seeking the Wrong Goal ↔ the Inner Flatterer, the Demanding Parent, and the Egregore (VI.2), the Rational Mind ↔ Conservation (K), efficiency bought with rigidity (V.5), the Inner Critic ↔ SELF-HOSTILITY, the voice that judges and the heat it runs on (I.2)
 
 *Reading* - Hillman's pair is the key. The rigid order is the Senex without the Puer, and the cure is renewal brought into the form, with the form kept. Rule Beating shows the same rigidity in an institution, the rule obeyed to its letter until it serves only the count.
 
@@ -425,14 +425,14 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 30. Exchange and its price
 *To give something for something, and to decide what has no price.*
 
-- Substrate - the Elbows (I.5), the ell that buyer and seller can both check, OBJECT (I.1), the thing that turns from commodity to heirloom and back
+- Substrate - the Elbows (I.5), the ell that buyer and seller can both check, OBJECT (I.1), the thing that turns from commodity to heirloom and back, SELF-HOSTILITY (I.2), pain paid as a fine for guilt, and the rite that counts the blows
 - Principles - Mercury and Venus (II.1), the asteroid goddesses (II.2), Juno among them, Ophiuchus (II.4), the market within walls where dangerous things are handled under watch, Aquarius (II.4), the son taken to pour for the gods and the horses paid to his father, Libra (II.4), the shared measure without which an exchange becomes a theft, the 2nd House (II.5), livelihood and the price a person sets on their own work
 - Processes - the Artisan in the Wild Orchard (III.7), the fruit given away and the gift that grows by moving, the Karma (III.9), the deed paid back in its own time
 - Creation - the First Victim (IV.1), the body paid for every made thing
 - Figures - the Prostitute (V.9), the Energy Worker (V.11), Hermes (V.3), the Gambler (V.9), the Miser and the Thief (seeds, V.9), the Sin-Eater (V.11), paid in sixpence for what no one will carry, the Magician (V.2) with Twardowski's contract, and the Caregiver (V.9) with the care chain, the Entrepreneur (V.9), who pays everyone first and lives on what is left, the Ancestor (V.6), the ledger of what the generations owe and give
 - Collective - Tragedy of the Commons (VI.2), the Attractiveness Principle (VI.2), an advantage spent by those it draws, Rule Beating and Seeking the Wrong Goal (VI.2), the count paid for in place of the good it stood for, the Influencer (VI.5), the Producer (VI.3), the self-feeder that everything eats, the Parasite (VI.3), the guest who eats and gives nothing back, and Accidental Adversaries (VI.2), two partners whose repairs make each other pay
 - Grounds - the Marketplace (VII.5), the Windfall and the Harvest (VII.6), the Underworld (VII.3), which lets nobody up without an exchange, and the relational card (VII.12), the five lines on which any exchange between two people stands
-- Symbols - the Acacia (VIII.6), shelter and protection paid for in dependence, the Mushroom (VIII.2), the fruit picked and carried away, the Lagotto Romagnolo (VIII.1), the find handed over for praise, the White Hole (VIII.4), giving that cannot receive
+- Symbols - the Acacia (VIII.6), shelter and protection paid for in dependence, the Mushroom (VIII.2), the fruit picked and carried away, the Lagotto Romagnolo (VIII.1), the find handed over for praise, the White Hole (VIII.4), giving that cannot receive, the Vanilla (VIII.6), the comfort whose makers are forgotten and the boy who was never paid
 - Marks gathered - the Prostitute ↔ the Victim, the Doll, and the Energy Worker's problem of exchange (V.9)
 
 *Reading* - the class's question is the Prostitute's, asked of every sacred good, a reading included. What a person will not sell shows what they hold sacred. Rule Beating adds the price of counting, a system paid for its measure in place of the good.
@@ -440,8 +440,10 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 ### 31. The broken rule
 *To break one rule of ordinary reality, and show what the rule was keeping out of sight.*
 
+- Substrate - SURPRISE-STARTLE (I.2), the blank in which a broken expectation is first felt, and wonder when it stays open
 - Grounds - the Impossible House (VII.5), the house larger inside than out, and the Zone (seed, VIII.7), the territory where the laws fail in patches
 - Symbols - the Surrealist and the Neo-Surrealist (VIII.7), the makers of the family's images, the first breaking the rule on purpose and the second passing it on broken without a remark, the Faceless, the Glitch, the Phantom, the Latent Apparition, and the Hybrid (VIII.7), and the Living Object, and the Headless and the Speaking Head (seeds, VIII.7), the Wild Card (VIII.3), the rule that confesses its own exception
+- Marks gathered - FEAR ↔ SURPRISE-STARTLE, the alarm and the blank before it (I.2)
 
 *Reading* - the members differ in which rule breaks, and the rule tells what was out of sight. Before saying what the break means, ask whether the person noticed it inside the image and whether it frightened or delighted them (part 02, the broken-rule check). The Surrealist makes such images on purpose and the Neo-Surrealist passes them on without a remark, and the class is read when one arrives unasked.
 
@@ -450,7 +452,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 
 - Substrate - CYCLE (I.1), the body's nested returns from breath to year, which a person rides, is caught in, or turns into a spiral, PATH (I.1), the Navel (I.5), the cord buried so that the child comes back, the Saṃskāra (I.6), the trace that brings the same reaction round, the Lata'if (I.5), the heart carried up to its source and brought back to the market, ITERATION (I.1), the same act done again, which builds a practice or wears a rut
 - Principles - the Moon (II.1), whose phases come round to the same face, and the elements turning into one another (II.3), Virgo (II.4), justice that left and the Virgin awaited
-- Processes - the Ego-Self Axis Cycle (III.3), each turn more conscious when it turns well, the adaptive cycle (III.4) with its remember, the World (III.8), the round closed and stepped out of, and the clocks of a life (III.9), with the Planetary Returns, the cycle that can be counted ahead, the Pilgrimage (III.7), the walker who has to bring the road home, Reorganization (α) (III.4), the loop that turns again from open ground, the Metanoia (III.7), teshuvah and tawbah, the turning back, the Karma (III.9), the deed that comes back to its doer, the Rubedo (III.2), the work returned to body and world
+- Processes - the Ego-Self Axis Cycle (III.3), each turn more conscious when it turns well, the adaptive cycle (III.4) with its remember, the World (III.8), the round closed and stepped out of, and the clocks of a life (III.9), with the Planetary Returns, the cycle that can be counted ahead, the Pilgrimage (III.7), the walker who has to bring the road home, Reorganization (α) (III.4), the loop that turns again from open ground, the Metanoia (III.7), teshuvah and tawbah, the turning back, the Karma (III.9), the deed that comes back to its doer, the Rubedo (III.2), the work returned to body and world, the Life Review (III.9), the life walked back
 - Grounds - the seasons and the times of day (VII.7), and the generating cycle of the Five Phases (VII.7), the Golden Age (a personal peak) (VII.6), the best years longed for and measured against
 - Figures - the Uroboros (V.1), the return that comes back the same, the Life/Death/Life Nature (Skeleton Woman) (V.3), the bond that dies and comes back, the Being of Light (V.11), the return to the body after the light, and the Ancestor (V.6), the dead who come home at their season and are sent back
 - Symbols - the Spiral (VIII.4), the return displaced, the Beaver (VIII.1), the pond and the meadow in turn, the Phoenix (seed, VIII.1), and the Hourglass (VIII.3), the glass that runs out and is turned, the Torus (VIII.4), the flow that comes back through its own middle, the Stork (VIII.1), the same nest every spring after the far side of the known world, the Ibis (VIII.1), the bald ibis taught its old route again
@@ -462,7 +464,7 @@ A class is a reading device. Its members share a dynamic and differ in everythin
 *To break, to scatter, and to gather the pieces into a whole that keeps the mark of the break.*
 
 - Substrate - PART-WHOLE and MERGING and SPLITTING (I.1), CARE and PANIC/GRIEF (I.2), the Liver (I.5), the organ that grows back from a third of itself, COLLECTION (I.1), the self gathered up after a fall
-- Processes - the Descent (III.7), the son raked out of the black river and sewn together, Rebirth (III.7), and Mortificatio (III.2)
+- Processes - the Descent (III.7), the son raked out of the black river and sewn together, Rebirth (III.7), and Mortificatio (III.2), the Life Review (III.9), the pieces of a life gathered and weighed, the holes kept
 - Creation - the Shattering of the Vessels and Repair (IV.1), the vessels broken and the sparks lifted, the First Victim (IV.1), the body cut apart to make a world, and Creation renewed and reversed (IV.1)
 - Figures - the Life/Death/Life Nature (Skeleton Woman) (V.3), the bones untangled and sung back to flesh, La Loba (V.3), the Natural Predator of the Psyche (Bluebeard) (V.3), the sisters cut apart and laid together again in *Fitcher's Bird*, the Healer (V.9), and the Shaman and the Soul Retriever (V.11)
 - Collective - the Decomposer (VI.3), the dead body returned to soil, and the Scavenger (VI.3), by whom nothing is wasted

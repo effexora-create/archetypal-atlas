@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 72 · [Index](00%20-%20Index%20and%20Map.md) · previous [71 Figures - The Classical Cast, Continued](71%20-%20Figures%20-%20The%20Classical%20Cast%20Continued.md) · next [73 Figures - The Classical Cast, Part Four](73%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Four.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer V, section V.9 continued - the Orphan, the Caregiver, the Biologist, the Psychologist, the Fool, and the Saboteur.*
 
@@ -244,7 +244,7 @@ In a reading the Fool shows in everyone else is pretending, I'm the only one who
 **Lines of transformation:** Fool → World is the line of the tarot, the card without a number passing through the twenty-one trumps (the World, III.8) [P]. Mockery → spared city is the line of the holy fool, crossed when the ruler listens [M]. Grief → another's name → saint is the line of the widow of Petersburg [M]. Licensed fool → silenced fool is the degeneration of the court [M/C]. Outsider → solver is the line of the far field [E]. Excuse → last trick lost or won is the line of the end of the game [P/S].
 
 ### The Saboteur
-*Figure · kin - the Trickster and the Shadow (V.1), the Rebel, the Victim, the Prostitute, the Innocent, and the Fool (V.9), the Judge and the Servant (seeds, V.9), Myss's Saboteur, Child, Victim, and Prostitute (V.4), Managers and Exiles (V.5), Policy Resistance and Fixes that Fail (VI.2), the Troll (VI.5), the Revolution (Uprising) (VII.6), Saturn and Mars (II.1), FEAR and RAGE (I.2), Self-protection (I.3), the Impostor (V.9)*
+*Figure · kin - the Trickster and the Shadow (V.1), the Rebel, the Victim, the Prostitute, the Innocent, and the Fool (V.9), the Judge and the Servant (seeds, V.9), Myss's Saboteur, Child, Victim, and Prostitute (V.4), Managers and Exiles (V.5), Policy Resistance and Fixes that Fail (VI.2), the Troll (VI.5), the Revolution (Uprising) (VII.6), Saturn and Mars (II.1), FEAR and RAGE (I.2), Self-protection (I.3), the Impostor (V.9), SELF-HOSTILITY (I.2)*
 
 The Saboteur never says no. It says yes, of course, right away, and then the work does not get done. The form is filled in twice because the first copy had an error. The meeting is postponed until everyone can attend. The essay is nearly finished for three years. The diet starts on Monday, every Monday. Nothing is refused, nobody disobeys, and the train arrives late every day by a few minutes that nobody can blame on anyone. The Saboteur is the archetype of the obedient refusal, the no that is carried out through perfect compliance, and it is the weapon of anyone who cannot say no aloud, an occupied people, a frightened employee, and a part of a person that has been told it has no right to object.
 

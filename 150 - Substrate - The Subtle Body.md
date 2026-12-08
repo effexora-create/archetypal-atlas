@@ -1,8 +1,8 @@
 # Substrate - The Subtle Body
 
-> Archetypal Atlas · part 150 · [Index](00%20-%20Index%20and%20Map.md) · previous [17 Substrate - Affects and Motives](17%20-%20Substrate%20-%20Affects%20and%20Motives.md) · next [151 Substrate - The Subtle Body, Continued](151%20-%20Substrate%20-%20The%20Subtle%20Body%20Continued.md)
+> Archetypal Atlas · part 150 · [Index](00%20-%20Index%20and%20Map.md) · previous [19 Substrate - Social Motives and the Trigrams](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md) · next [151 Substrate - The Subtle Body, Continued](151%20-%20Substrate%20-%20The%20Subtle%20Body%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer I, section I.5 - the subtle body opened, the frame of three layers, body, psyche, and tradition, the first centers written in full, the Heart, the Root, the Third Eye, Kuṇḍalinī, and the Palate, and the first two centers of the arc of the trunk, the Sacral and the Solar Plexus.*
 
@@ -205,7 +205,7 @@ In a reading Kuṇḍalinī shows in the person whose body has started doing thi
 **Lines of transformation:** Coiled → risen is the classical line through the centers, with a prepared base as its passage condition (the Root, I.5) [P]. Descent → ascent is the tantric line, emanation turned back into return (Hatley) [M]. Bent goddess → straightened goddess is Kubjikā's line [M]. Cosmic power → personal energy → evolutionary mechanism → psychological process → clinical syndrome → product is the modern line of the category (Yudiantara, Foxen) [C]. Spiritual emergency → spiritual emergence is the line of the Grofs, crisis carried into growth [P]. Fire → warmth is the line of Gopi Krishna's years [P]. Śakti and Śiva → union is the line to the inner Androgyne (V.1) [M]. Ascent → descent is the return of Aurobindo, of the Daoist circuit, and of the falling nectar [P]. Practitioner → guru → abuser is the institutional degeneration [E]. Seeker → collector of experiences is the inflated line [S].
 
 ### The Palate
-*Subtle center · kin - the Throat (I.5), the Chin and the Bindu (I.5), the Third Eye, the Heart, Kuṇḍalinī, the Solar Plexus, Da'ath, and the Alta Major (I.5), the Moon (II.1), disease avoidance (I.3), the Addict (V.9), the Mother (V.3), the Androgyne (V.1), the Linden (seed, VIII.6), the Pomegranate (VIII.6), the Sin-Eater (V.11), the Nosetip (I.5), the Clavicle Centre (I.5), the Three Channels (I.5)*
+*Subtle center · kin - the Throat (I.5), the Chin and the Bindu (I.5), the Third Eye, the Heart, Kuṇḍalinī, the Solar Plexus, Da'ath, and the Alta Major (I.5), the Moon (II.1), disease avoidance (I.3), the Addict (V.9), the Mother (V.3), the Androgyne (V.1), the Linden (seed, VIII.6), the Pomegranate (VIII.6), the Sin-Eater (V.11), the Nosetip (I.5), the Clavicle Centre (I.5), the Three Channels (I.5), CLEAN-DIRTY (I.1)*
 
 Run the tongue along the roof of the mouth. Behind the front teeth there are ridges, then a hard arch that rises and runs back, and then a softer part that moves when you swallow and ends in a small hanging grape. Many languages that looked at this vault saw a sky in it. Polish calls it *podniebienie*, the place under the heaven, and Russian *nëbo* is one vowel away from *nebo*, the sky. Greek anatomists called it *ouraniskos*, the little heaven, Spanish and Portuguese speak of the sky of the mouth, and the haṭha yogis named the practice of turning the tongue back behind it *khecarī*, she who moves in the sky. Every person carries a small heaven over the tongue. The Palate is the archetype of that inner sky and of the threshold beneath it, where whatever comes from outside is tasted, judged, and either swallowed or sent back.
 
@@ -321,5 +321,5 @@ In a reading the Solar Plexus shows in the person who cannot say no and the pers
 
 ---
 
-> Archetypal Atlas · part 150 · [Index](00%20-%20Index%20and%20Map.md) · previous [17 Substrate - Affects and Motives](17%20-%20Substrate%20-%20Affects%20and%20Motives.md) · next [151 Substrate - The Subtle Body, Continued](151%20-%20Substrate%20-%20The%20Subtle%20Body%20Continued.md)
+> Archetypal Atlas · part 150 · [Index](00%20-%20Index%20and%20Map.md) · previous [19 Substrate - Social Motives and the Trigrams](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md) · next [151 Substrate - The Subtle Body, Continued](151%20-%20Substrate%20-%20The%20Subtle%20Body%20Continued.md)
 >

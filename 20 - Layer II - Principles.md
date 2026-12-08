@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 20 · [Index](00%20-%20Index%20and%20Map.md) · previous [157 Substrate - The Inner Instrument, Continued](157%20-%20Substrate%20-%20The%20Inner%20Instrument%20Continued.md) · next [21 Principles - The Elements](21%20-%20Principles%20-%20The%20Elements.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Multivalent principles with no fixed face, recognizable in any costume - the planets, and the smaller bodies and points astronomy has added since, with Ceres, the first of them found, the Lunar Nodes, and Lilith, the Black Moon, among them.*
 
@@ -183,7 +183,7 @@ That double memory is the key to the archetype. Saturn hurts because structure h
 **Lines of transformation:** Kronos the devourer → Kronos the king of the Golden Age is one of mythology's strangest lines. The deposed tyrant who swallowed his children is remembered by Hesiod and Pindar as ruler of the happiest age and lord of the Isles of the Blessed. Puer ↔ Senex is Hillman's polarity (V.1), each turning into the other when the pair is split. Inner critic → earned authority is Liz Greene's line of integration.
 
 ### Uranus (Prometheus)
-*Outer planet · kin - Prometheus, the Fire-thief, the Revolutionary, the Trickster, Thunder, the Wild Card (VIII.3)*
+*Outer planet · kin - Prometheus, the Fire-thief, the Revolutionary, the Trickster, Thunder, the Wild Card (VIII.3), SURPRISE-STARTLE (I.2)*
 
 Every family has an uncle who left. Sometimes he went to India, sometimes he invented something, sometimes he simply stood up during Christmas dinner, said that he could not do this anymore, and walked out into the snow. The family tells the story for decades in tones ranging from horror to envy, and somewhere a young cousin is quietly taking notes. That cousin is where Uranus lives.
 
@@ -336,7 +336,7 @@ The questions follow the goddess. Who did you feed, and who fed you? What have y
 **Lines of transformation:** Seen → lost in the glare → computed → found again is the line of 1801 [E]. Planet → asteroid → dwarf planet is the line of its rank [E]. Ocean → buried brine → salt on the surface is the line of its body [E]. Daughter taken → torches lit at Etna → grain withheld → daughter returned for part of the year is the line of the goddess [M]. Famine → vow → temple → the people's records kept safe is the plebs' line [M/E]. Fox → straw → fire in the field → foxes in the Circus is the Cerealia's [M]. Feeder → mourner → striker, and feeder → never fed, are its two degenerations [S].
 
 ### Chiron
-*Centaur · kin - the Wounded Healer, the Teacher, the Mentor, the Bridge, the Healer (V.9), the Lost Messiah (V.9), the Teacher and the Student (V.9)*
+*Centaur · kin - the Wounded Healer, the Teacher, the Mentor, the Bridge, the Healer (V.9), the Lost Messiah (V.9), the Teacher and the Student (V.9), the Diagnosis (VII.6)*
 
 Chiron is the archetype of the doctor who cannot cure himself, which is to say of most good doctors. He was a centaur, half horse and half man, and unlike the rest of his rowdy family he was gentle, learned, and famous as a teacher. Heroes were sent to him as boys. He taught Achilles to fight, Asclepius to heal, and Jason to lead, presumably in separate classes.
 

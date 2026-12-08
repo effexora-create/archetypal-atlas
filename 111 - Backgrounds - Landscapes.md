@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 111 · [Index](00%20-%20Index%20and%20Map.md) · previous [110 Layer VII - Backgrounds (the scenery of a phase)](110%20-%20Layer%20VII%20-%20Backgrounds%20-%20Theory%20and%20Method.md) · next [112 Backgrounds - Landscapes, Continued, and Passages](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer VII, section VII.3 - the elemental grounds from the River to the Cave, with the Lagoon after the Shore.*
 
@@ -360,7 +360,7 @@ In a reading the Mountain is heard in steady effort toward a visible peak and in
 **Lines of transformation:** Volcano → mountain is the line of every extinct volcano, Góra Świętej Anny among them (VII.3). Climber → guide → elder is the human line. Outward ascent → inward turn is Petrarch's on Ventoux, and summit → descent with the vision, or collapse at altitude, the exit. Seen from below → climbed → seen from above → carried down is the whole course of the ground [S]. Fatigue → late summit → failing judgment on the descent is the line of the death zone (Firth and colleagues, 2008) [E]. Climb high → sleep low → acclimatized is the body's line [E]. Summit → anticlimax → the inward turn is the summit's quiet gift [M/S].
 
 ### The Volcano
-*Elemental ground · kin - the Mountain, the Underworld, and the Island (VII.3), the Fire (II.3), Pluto (II.1), the Wildfire and the Revolution (VII.6), the release phase of the adaptive cycle (III.4), Pioneer species (VI.3)*
+*Elemental ground · kin - the Mountain, the Underworld, and the Island (VII.3), the Fire (II.3), Pluto (II.1), the Wildfire and the Revolution (VII.6), the release phase of the adaptive cycle (III.4), Pioneer species (VI.3), CYCLIC CLIMAX (I.1)*
 
 A volcano is a mountain built from the inside, and the people who live on one mostly live on its quiet. For most of a volcano's life nothing happens on it except farming. The ash of old eruptions weathers into some of the richest soil on earth, vines of Lacryma Christi climb the slopes of Vesuvius, and the flanks of Java's volcanoes carry some of the densest rural populations anywhere. Grandparents remember a smell, a grey year, a story told by their grandparents, and the mountain above the terraces looks like any other mountain. The ground's first gift is abundance, and its first teaching is that the abundance and the danger are the same heat seen at two distances in time. A person standing on this ground lives well because of the thing that could end the life.
 

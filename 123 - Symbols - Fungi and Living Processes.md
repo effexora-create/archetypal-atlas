@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 123 · [Index](00%20-%20Index%20and%20Map.md) · previous [122 Symbols - Animals, Part Four](122%20-%20Symbols%20-%20Animals%20Part%20Four.md) · next [124 Symbols - Made Things](124%20-%20Symbols%20-%20Made%20Things.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-01.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer VIII, section VIII.2 - the fungi and living processes that pass between bodies, the Mushroom and Cross-Pollination. Made things follow in part 124.*
 
@@ -52,7 +52,7 @@ A picker who is unsure of a species cuts the cap and lays it gills down on a she
 **Lines of transformation:** Mycophobe ↔ mycophile is the Wassons' hinge between peoples [C]. Hidden body → fruit → spore is the cycle of the fungus [E]. Dead wood → soil is the line of white rot, and undigested forest → coal its contested deletion test [E]. Holy children → magazine → lost force is María Sabina's line, the sacred picked and spent [C/E]. Report → network → myth is the line of the wood-wide web [E]. Mushroom → food of the gods is Nero's joke on Claudius, poisoned and deified [M]. Cloud → matsutake is the pair of Hiroshima [C]. Point → ring → exhausted center is the line of the fairy ring [E/M]. Session → meaning or session → lasting fear is the double line of psilocybin [E]. Cap → spore print is the fruit's one image of itself [E].
 
 ### Cross-Pollination
-*Living process · kin - the Pollinator and Mutualist and Symbiont (VI.3), Coniunctio (III.2), the Wedding (Union) (VII.6), Mercury (II.1), the Divine Twins (IV.2), Eros (V.7), the Moth (VIII.1), the Mushroom (VIII.2), the Fern and the Rose (seed) (VIII.6), the Seducer (seed, V.9), the Rebis (V.8)*
+*Living process · kin - the Pollinator and Mutualist and Symbiont (VI.3), Coniunctio (III.2), the Wedding (Union) (VII.6), Mercury (II.1), the Divine Twins (IV.2), Eros (V.7), the Moth (VIII.1), the Mushroom (VIII.2), the Fern and the Rose (seed) (VIII.6), the Seducer (seed, V.9), the Rebis (V.8), the Vanilla (VIII.6)*
 
 In January 1862 a box of orchids from Madagascar reached Charles Darwin in Kent, and among them was a white flower shaped like a star whose nectar lay at the bottom of a green spur nearly thirty centimetres long. He wrote to Joseph Hooker that he could not imagine what insect could suck it. In his book on orchids that year he said it all the same, that somewhere in Madagascar there had to be a moth with a tongue that long, and that if it died out the orchid would die with it. The entomologists were amused. Darwin died in 1882, and in 1903 Walter Rothschild and Karl Jordan described a hawk moth from the island whose coiled tongue unrolled to the depth of the spur, and named it *praedicta*, the one foretold. The flower had drawn the shape of its stranger in its own body before anyone had seen him. Cross-Pollination is the archetype of that drawing, a life that cannot finish itself from inside and grows into its own form the outline of the other who will carry it to its kind.
 

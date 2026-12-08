@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 143 · [Index](00%20-%20Index%20and%20Map.md) · previous [142 Corpus Cross-Reference](142%20-%20Corpus%20Cross-Reference.md) · next [144 Worked Readings, Continued](144%20-%20Worked%20Readings%20Continued.md)
 >
-> Read from the manuals in the folders of Seasons 1 to 6. Last updated 2026-12-07.
+> Read from the manuals in the folders of Seasons 1 to 6. Last updated 2026-12-08.
 
 *The cross-reference of [part 142](142%20-%20Corpus%20Cross-Reference.md) read from the side of the atlas - every entry the manuals of the Seasons touch, from A to Z, with the keys of the manuals that touch it. Opened at v3.60, when part 142 took Season 6 and the path through the six seasons.*
 
@@ -38,7 +38,7 @@ Each entry with the manuals that touch it, 235 entries and sections touched 451 
 - [the Boiler Room](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md#the-boiler-room) (VII.5) - [S6.3]
 - [the Breasts](154%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Five.md#the-breasts) (I.5) - [S4.3], [S5.2]
 - [the Butterfly](122%20-%20Symbols%20-%20Animals%20Part%20Four.md#viii1-animals-part-four-emc) (VIII.1, seed) - [S2.2], [S4.4], [S4.10]
-- [CARE](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#care) (I.2) - [S5.3], [S6.1], [S6.3]
+- [CARE](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#care) (I.2) - [S5.3], [S6.1], [S6.3]
 - [the Carefree Dreamer](71%20-%20Figures%20-%20The%20Classical%20Cast%20Continued.md#the-carefree-dreamer) (V.9) - [S1.6], [S1.9], [S5.7], [S6.1]
 - [the Caregiver](72%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Three.md#the-caregiver) (V.9) - [S1.10]
 - [Cassiopeia](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#ii4-the-zodiac-true-sidereal-continued-emp) (II.4, seed) - [S3.4]
@@ -128,7 +128,7 @@ Each entry with the manuals that touch it, 235 entries and sections touched 451 
 - [the Lizard](122%20-%20Symbols%20-%20Animals%20Part%20Four.md#the-lizard) (VIII.1) - [S2.9]
 - [the Lost Messiah](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-lost-messiah) (V.9) - [S2.8]
 - [the Lover](68%20-%20Figures%20-%20The%20Primordial%20Drives.md#the-lover) (V.7) - [S4.2], [S5.2]
-- [LUST](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#lust) (I.2) - [S2.9], [S3.4], [S5.2]
+- [LUST](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#lust) (I.2) - [S2.9], [S3.4], [S5.2]
 - [the Magician](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#the-magician) (V.2) - [S1.5]
 - [the Major Arcana](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md#iii8-the-major-arcana-as-a-developmental-sequence-p) (III.8) - [S5.5]
 - [the Maker](43%20-%20Creation%20-%20Creator%20Faces.md#the-maker) (IV.2) - [S4.7], [S5.7]
@@ -193,7 +193,7 @@ Each entry with the manuals that touch it, 235 entries and sections touched 451 
 - [SEEKING](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#seeking) (I.2) - [S1.1], [S3.5], [S4.7], [S4.8], [S5.2], [S5.6], [S5.7]
 - [the Seer](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md#the-seer) (V.11) - [S1.4]
 - [the Self](50%20-%20Layer%20V%20-%20Figures.md#the-self) (V.1) - [S1.11], [S2.10], [S3.1], [S4.6], [S6.2]
-- [Self-protection](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#self-protection) (I.3) - [S4.2], [S6.3]
+- [Self-protection](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#self-protection) (I.3) - [S4.2], [S6.3]
 - [the Serpent](122%20-%20Symbols%20-%20Animals%20Part%20Four.md#viii1-animals-part-four-emc) (VIII.1, seed) - [S2.9], [S4.1], [S5.6]
 - [the Sexual Healer](81%20-%20Figures%20-%20Subtle%20Practice%20Continued.md#the-sexual-healer) (V.11) - [S2.9]
 - [the Shadow](50%20-%20Layer%20V%20-%20Figures.md#the-shadow) (V.1) - [S1.7], [S1.8], [S3.1], [S3.2], [S4.1], [S4.2], [S4.5], [S4.6], [S4.9], [S4.10], [S5.4]

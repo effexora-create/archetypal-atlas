@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 80 · [Index](00%20-%20Index%20and%20Map.md) · previous [74 Figures - The Classical Cast, Part Five](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md) · next [81 Figures - Subtle Practice, Continued](81%20-%20Figures%20-%20Subtle%20Practice%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer V, section V.11 - practitioners whose work deals in a good no instrument registers, from the Energy Worker to the Exorcist.*
 
@@ -73,7 +73,7 @@ When the Energy Worker appears in a reading, the period concerns the person's ow
 **Lines of transformation:** Patient → practitioner is the commonest line into the figure, and wounded healer → healer its mature form (Chiron, II.2). Novice → healer through the boiling of n|om is the Ju/'hoansi line (Katz). The downward lines are renewable blessing → priced level, *reiju* becoming a counted attunement, and practitioner → guru, the specialness that becomes the treatment.
 
 ### The Channel
-*Figure · kin - the Energy Worker, the Shaman, and the Angel (V.11), the Mystic (V.9), the Medial woman (V.3), Mercury and Neptune (II.1), the Dreamer (IV.2) and the Surrealist (VIII.7), the Temple (VII.5), the Root (I.5), the Spirit Guide (V.11), the Chakra Healer (V.11), Thoth and Ma'at (V.11), the Necromancer (V.11)*
+*Figure · kin - the Energy Worker, the Shaman, and the Angel (V.11), the Mystic (V.9), the Medial woman (V.3), Mercury and Neptune (II.1), the Dreamer (IV.2) and the Surrealist (VIII.7), the Temple (VII.5), the Root (I.5), the Spirit Guide (V.11), the Chakra Healer (V.11), Thoth and Ma'at (V.11), the Necromancer (V.11), AGENCY (I.1)*
 
 At Delphi the god did not write. He spoke through a woman. She was chosen from the local families, in later centuries an older woman dressed as a girl, and on the days of consultation she bathed in the spring, went down into the inner room of the temple, sat on a bronze tripod over a cleft in the rock, and answered in a voice that was hers and was said to be Apollo's. The Channel is that arrangement, a person who lends their voice so that something else can speak, and the question that has followed it for three thousand years is the one the pilgrims asked each other on the road home. Whose voice was that? This entry follows one consultation, from the question to the walk back down the mountain.
 

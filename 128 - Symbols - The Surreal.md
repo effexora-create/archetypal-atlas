@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 128 · [Index](00%20-%20Index%20and%20Map.md) · previous [127 Symbols - Plants, Continued](127%20-%20Symbols%20-%20Plants%20Continued.md) · next [140 Equivalence Index](140%20-%20Equivalence%20Index.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer VIII, section VIII.7 - images whose meaning lies in the rule of reality they break, opened by their two makers, the Surrealist and the Neo-Surrealist.*
 
@@ -110,7 +110,7 @@ In a session the figure shows in a level, funny account of something that should
 **Lines of transformation:** Collision → subtraction is the line from the Surrealist [S]. Found picture → world built by a crowd [E]. Unease → shared form [C]. Underground → institution, when the picture becomes a studio film and a season's style [E]. Deadpan → numbness is the degeneration [C]. Uneasy → homesick, when the empty mall is slowed and longed for, is the turn into the Dreamwave (VI.5) [S].
 
 ### The Faceless
-*Surreal image · kin - the Other, the Persona, and the Shadow (V.1), the Double (V.1), the Doll (VIII.3), the Living Object, and the Headless and the Speaking Head (seeds, VIII.7), the Surrealist (VIII.7), the Algorithm (VI.5), the Egregore (VI.4), the Carefree Dreamer (V.9), FEAR and PANIC/GRIEF (I.2), SURFACE (I.1)*
+*Surreal image · kin - the Other, the Persona, and the Shadow (V.1), the Double (V.1), the Doll (VIII.3), the Living Object, and the Headless and the Speaking Head (seeds, VIII.7), the Surrealist (VIII.7), the Algorithm (VI.5), the Egregore (VI.4), the Carefree Dreamer (V.9), FEAR and PANIC/GRIEF (I.2), SURFACE (I.1), the Paragon (Other People's Child) (V.5), the core SELF (I.2)*
 
 A child less than an hour old, who has never seen anything, will turn her head to follow three blots arranged as two above and one below, and will lose interest when the same three blots are turned upside down. Before she knows milk from hunger she knows where to look. A face is the first address anyone has. You go to it to find out whether you are safe, whether you are liked, whether what you just said arrived, and all your life you will check it the way you check a door you have locked. This entry begins with a face that has everything, and closes it.
 
@@ -163,7 +163,7 @@ This notice cannot be answered.
 **Lines of transformation:** Whole → opened → dead is Hundun's line, the kindness that kills by giving a face [M]. Face → still face → withdrawal is the infant's line, and it runs in minutes [E]. Blank → filled blank is the line of projection, the figure given its wants by those who stand in front of it [M/S]. Mask → Faceless is the degeneration when nobody expects the mask to come off [S], and Faceless → Other is the conversion when one answer comes back through any opening [S].
 
 ### The Glitch
-*Surreal image · kin - the Faceless and the Phantom (VIII.7), the Trickster (V.1), the Algorithm, the Digital Echo, and the Avatar (VI.5), the Surrealist (VIII.7), the Fractal (VIII.4), the Archetypal Image (VIII.5), the Mirror (seed, VIII.3), Uranus (II.1), Eris (II.2)*
+*Surreal image · kin - the Faceless and the Phantom (VIII.7), the Trickster (V.1), the Algorithm, the Digital Echo, and the Avatar (VI.5), the Surrealist (VIII.7), the Fractal (VIII.4), the Archetypal Image (VIII.5), the Mirror (seed, VIII.3), Uranus (II.1), Eris (II.2), SURPRISE-STARTLE (I.2)*
 
 A world is mostly agreement. The stairs have the number of steps they had yesterday, the clock on the oven agrees with the clock on the phone, the children's book on the shelf is spelled the way everyone remembers it, and the cup is where it was left. Nobody notices agreement. It is the hum a fridge makes, heard only when it stops. The cup is where it was left. The cup is where it was left.
 

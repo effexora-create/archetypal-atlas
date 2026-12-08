@@ -2,11 +2,11 @@
 
 > Archetypal Atlas · part 03 · [Index](00%20-%20Index%20and%20Map.md) · previous [02 Reading Tools and Method](02%20-%20Reading%20Tools%20and%20Method.md) · next [07 Concept Finder](07%20-%20Concept%20Finder.md)
 >
-> Generated from the parts by `_tools/generate_az_index.py`. Last generated 2026-12-07. Regenerate it after every addition (part 149).
+> Generated from the parts by `_tools/generate_az_index.py`. Last generated 2026-12-08. Regenerate it after every addition (part 149).
 
 *Every archetype in the atlas in one list, part by part and section by section, with each section in its own place and the parts of a section one after another. A name in bold opens its full entry. Under the full entries, the short entries of a section come first, and then the members of its families and the rows of its fixed tables, grouped by the framework or table they come from, each linked to the section where it is described. Seeds are listed in italics, as places held for entries still to be built, and a ground of Layer VII kept to its eleven fields is a seed with a link to its fields. A name written in full somewhere in the atlas is listed only there, in bold, so that each written archetype appears once, and a table row that names a different thing sharing a word keeps its place, PLAY among the affective systems beside Play (līlā), and the Five Phases, shown as phases, beside the elements.*
 
-424 entries under a heading of their own, 328 short entries, family members, and table rows, and 203 seeds.
+434 entries under a heading of their own, 328 short entries, family members, and table rows, and 247 seeds.
 
 Front and back matter - [00 Index and Map](00%20-%20Index%20and%20Map.md) · [01 Working Framework](01%20-%20Working%20Framework.md) · [02 Reading Tools and Method](02%20-%20Reading%20Tools%20and%20Method.md) · [07 Concept Finder](07%20-%20Concept%20Finder.md) · [110 Backgrounds - Theory and Method](110%20-%20Layer%20VII%20-%20Backgrounds%20-%20Theory%20and%20Method.md) · [140 Equivalence Index](140%20-%20Equivalence%20Index.md) · [141 Worked Readings](141%20-%20Worked%20Readings.md) · [142 Corpus Cross-Reference](142%20-%20Corpus%20Cross-Reference.md) · [143 Corpus Cross-Reference, Continued](143%20-%20Corpus%20Cross-Reference%20Continued.md) · [144 Worked Readings, Continued](144%20-%20Worked%20Readings%20Continued.md) · [149 Maintenance and Build Queue](149%20-%20Maintenance%20and%20Build%20Queue.md)
 
@@ -34,6 +34,7 @@ Front and back matter - [00 Index and Map](00%20-%20Index%20and%20Map.md) · [01
 - **[ATTRACTION](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#attraction)**
 - **[PATH](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#path)**
 - **[CYCLE](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#cycle)**
+- **[CYCLIC CLIMAX](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#cyclic-climax)**
 
 ---
 
@@ -69,8 +70,10 @@ Front and back matter - [00 Index and Map](00%20-%20Index%20and%20Map.md) · [01
 - **[MASS-COUNT](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#mass-count)**
 - **[OBJECT](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#object)**
 - **[COLLECTION](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#collection)**
+- **[AGENCY](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#agency)**
+- **[CLEAN-DIRTY](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#clean-dirty)**
 
-Seeds - *SCALE* · *MATCHING* · *CONTACT*
+Seeds - *SCALE* · *MATCHING* · *CONTACT* · *SOURCE PATH* · *PATH GOAL* · *SOURCE PATH VIA GOAL* · *CLOSED PATH MOVEMENT* · *MOVEMENT IN LOOPS* · *REVOLVING MOVEMENT* · *PATH TO ENDPOINT* · *LINEAR PATH FROM MOVING OBJECT* · *PATH TO OBJECT MASS* · *MULTIPLEX TO MASS* · *REFLEXIVE* · *ROTATION* · *EXPANSION* · *CAUSE* · *SUBSTANCE* · *REMOVAL* · *COMPLEXITY* · *PLUS-MINUS*
 
 ---
 
@@ -78,6 +81,7 @@ Seeds - *SCALE* · *MATCHING* · *CONTACT*
 
 ### [I.2 Primary affective systems [E]](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#i2-primary-affective-systems-e)
 
+- **[Core SELF](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#core-self)**
 - **[SEEKING](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#seeking)**
 - **[RAGE](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#rage)**
 - **[FEAR](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#fear)**
@@ -86,23 +90,31 @@ Seeds - *SCALE* · *MATCHING* · *CONTACT*
 
 ---
 
-## [17 Substrate - Affects and Motives](17%20-%20Substrate%20-%20Affects%20and%20Motives.md)
+## [17 Substrate - The Affective Systems, Continued](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md)
 
-### [I.2 Primary affective systems, continued [E]](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i2-primary-affective-systems-continued-e)
+### [I.2 Primary affective systems, continued [E]](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#i2-primary-affective-systems-continued-e)
 
-- **[CARE](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#care)**
-- **[LUST](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#lust)**
+- **[CARE](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#care)**
+- **[LUST](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#lust)**
+- **[SURPRISE-STARTLE](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#surprise-startle)**
+- **[SELF-HOSTILITY](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#self-hostility)**
 
-### [I.3 Fundamental social motives [E]](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e)
+Seeds - *HUNGER* · *THIRST* · *AIR HUNGER* · *SALT HUNGER* · *FATIGUE and SLEEPINESS* · *THERMAL DISTRESS* · *VISCERAL FULLNESS* · *NAUSEA and MALAISE* · *PAIN* · *ITCH* · *DISGUST* · *DISSMELL* · *SWEET PLEASURE and BITTER RECOIL* · *PLEASANT TOUCH* · *WARMTH and COOLNESS* · *PAIN FROM OUTSIDE* · *JOY (ENJOYMENT)* · *INTEREST-EXCITEMENT* · *SADNESS (DISTRESS-ANGUISH)* · *SHYNESS* · *SHAME-HUMILIATION* · *GUILT* · *ENVY* · *JEALOUSY* · *VALENCE* · *AROUSAL* · *DOMINANCE (POTENCY)* · *TENSION-RELAXATION*
 
-- **[Self-protection](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#self-protection)**
-- **[Disease avoidance](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#disease-avoidance)**
+---
 
-Social motives - [Affiliation](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Status](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Mate seeking](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Mate retention](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e) · [Kin care](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i3-fundamental-social-motives-e)
+## [19 Substrate - Social Motives and the Trigrams](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md)
 
-### [I.4 Elemental forces as a family - the eight trigrams [M]](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
+### [I.3 Fundamental social motives [E]](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i3-fundamental-social-motives-e)
 
-Trigrams - [☰ Qian](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☷ Kun](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☳ Zhen](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☵ Kan](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☶ Gen](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☴ Xun](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☲ Li](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☱ Dui](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
+- **[Self-protection](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#self-protection)**
+- **[Disease avoidance](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#disease-avoidance)**
+
+Social motives - [Affiliation](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i3-fundamental-social-motives-e) · [Status](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i3-fundamental-social-motives-e) · [Mate seeking](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i3-fundamental-social-motives-e) · [Mate retention](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i3-fundamental-social-motives-e) · [Kin care](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i3-fundamental-social-motives-e)
+
+### [I.4 Elemental forces as a family - the eight trigrams [M]](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
+
+Trigrams - [☰ Qian](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☷ Kun](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☳ Zhen](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☵ Kan](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☶ Gen](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☴ Xun](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☲ Li](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☱ Dui](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
 
 ---
 
@@ -434,8 +446,7 @@ Seeds - *Death* · *Justice*
 - **[Kairos](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md#kairos)**
 - **[The Planetary Returns](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md#the-planetary-returns)**
 - **[The Karma](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md#the-karma)**
-
-Seeds - *The Life Review*
+- **[The Life Review](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md#the-life-review)**
 
 ---
 
@@ -673,8 +684,7 @@ Selves of Voice Dialogue - [Pusher](63%20-%20Figures%20-%20Inner%20Roles.md#v5-i
 - **[The Rational Mind](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-rational-mind)**
 - **[The Aware Ego](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-aware-ego)**
 - **[The Inner Teenager](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-inner-teenager)**
-
-Seeds - *The Paragon (Other People's Child)*
+- **[The Paragon (Other People's Child)](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-paragon-other-peoples-child)**
 
 ---
 
@@ -873,7 +883,7 @@ Seeds - *The Dowser* · *The Constellator* · *The Ascended Master* · *The Faux
 - **[Saudade](100%20-%20Layer%20VI%20-%20Collective%20and%20Systemic.md#saudade)**
 - **[Jeong](100%20-%20Layer%20VI%20-%20Collective%20and%20Systemic.md#jeong)**
 
-Seeds - *Amae* · *Sisu* · *Nostalgia*
+Seeds - *Amae* · *Sisu* · *Nostalgia* · *Hiraeth*
 
 ---
 
@@ -1040,8 +1050,9 @@ Seeds - *[The Defeat](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#t
 
 - **[The Golden Age (a personal peak)](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-golden-age-a-personal-peak)**
 - **[The Betrayal](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-betrayal)**
+- **[The Diagnosis](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-diagnosis)**
 
-Seeds - *[The Long Winter](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-long-winter)* · *[The Thaw](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-thaw)* · *[The Aftermath](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-aftermath)* · *The Diagnosis* · *The Conundrum*
+Seeds - *[The Long Winter](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-long-winter)* · *[The Thaw](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-thaw)* · *[The Aftermath](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-aftermath)* · *The Conundrum*
 
 ---
 
@@ -1154,7 +1165,7 @@ Seeds - *The Serpent* · *The Wolf* · *The Eagle* · *The Raven* · *The Spider
 - **[The Mask](124%20-%20Symbols%20-%20Made%20Things.md#the-mask)**
 - **[The Wild Card](124%20-%20Symbols%20-%20Made%20Things.md#the-wild-card)**
 
-Seeds - *The Arrow* · *The Sword* · *The Cup* · *The Mirror* · *The Key* · *The Thread* · *The Crown* · *The Mark* · *The Vessel* · *The Nail Figure* · *The Bell* · *The Gromnica* · *The Kirtimukha* · *The Ring* · *The Spinner* · *The Veil*
+Seeds - *The Arrow* · *The Sword* · *The Cup* · *The Mirror* · *The Key* · *The Thread* · *The Crown* · *The Mark* · *The Vessel* · *The Nail Figure* · *The Bell* · *The Gromnica* · *The Kirtimukha* · *The Ring* · *The Spinner* · *The Veil* · *The Feather*
 
 ---
 
@@ -1196,8 +1207,9 @@ Seeds - *The Knot* · *The Cross* · *The Black Hole*
 - **[The Cannabis](127%20-%20Symbols%20-%20Plants%20Continued.md#the-cannabis)**
 - **[The Peyote](127%20-%20Symbols%20-%20Plants%20Continued.md#the-peyote)**
 - **[The Amaranth](127%20-%20Symbols%20-%20Plants%20Continued.md#the-amaranth)**
+- **[The Vanilla](127%20-%20Symbols%20-%20Plants%20Continued.md#the-vanilla)**
 
-Seeds - *The World Tree* · *The Oak* · *The Birch* · *The Linden* · *The Rose* · *The Palm Tree* · *The Vanilla* · *The Turmeric* · *The Aloe Vera* · *The Mint* · *The Comfrey*
+Seeds - *The World Tree* · *The Oak* · *The Birch* · *The Linden* · *The Rose* · *The Palm Tree* · *The Turmeric* · *The Aloe Vera* · *The Mint* · *The Comfrey*
 
 ---
 

@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 50 · [Index](00%20-%20Index%20and%20Map.md) · previous [44 Creation - The Creative Process](44%20-%20Creation%20-%20The%20Creative%20Process.md) · next [51 Figures - The Jungian Core, Continued](51%20-%20Figures%20-%20The%20Jungian%20Core%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *The personified cast a life is lived and read through, each entry tied back to the layers beneath it. This part holds the layer's opening and the first half of the Jungian core (V.1), from the Ego to the Father.*
 
@@ -14,7 +14,7 @@ The representational level, the cast of characters through which a life is lived
 ## V.1 The Jungian core, modernized [C]
 
 ### The Ego
-*Jungian figure · kin - the Persona, the Shadow, the Self, and the Hero (V.1), the King (V.2), the White Horseman (V.8), the Sun (II.1), the Helicopter (VIII.3), the Root (I.5), the Animus (V.1), the Rational Mind and the Aware Ego (V.5), the Jnani (V.11), the Double (V.1)*
+*Jungian figure · kin - the Persona, the Shadow, the Self, and the Hero (V.1), the King (V.2), the White Horseman (V.8), the Sun (II.1), the Helicopter (VIII.3), the Root (I.5), the Animus (V.1), the Rational Mind and the Aware Ego (V.5), the Jnani (V.11), the Double (V.1), the core SELF (I.2)*
 
 For a second or two after waking, nobody is home. Then the Ego arrives and puts the world back in order, the name, the room, the day of the week, last night's argument, the meeting at ten, the knee that hurts on the stairs. It does this every morning, and the whole archetype is in that small act. Out of a night of dreams and a body full of separate wants it assembles someone, gives that someone a name and a history, and walks them into the day.
 
@@ -214,7 +214,7 @@ In a reading the Androgyne shows in the person told all their life to choose, to
 **Lines of transformation:** Whole → cut → longing is Aristophanes' line in the *Symposium*, with love as the pursuit of the whole [M]. Two-faced Adam → Adam and Eve is the line of *Genesis Rabbah* 8.1 [M]. Androgyne → Great Mother and Attis is the Phrygian line of Agdistis, the double-sexed god cut by the fearful gods (Pausanias 7.17) [M]. King and queen → coniunctio → Rebis is the alchemical line of the *Rosarium*, ending in a birth (III.2) [C]. Man → woman → man, with prophecy, is the successive line of Tiresias [M]. Male bodhisattva → Guanyin is the line of Avalokiteśvara in China [C]. Two partners → fused couple is the degeneration of Salmacis [M]. Androgyny → degendering is Sandra Bem's own line, from a scale of both to a critique of the two [C]. Divided person → inner union is the line of tantric and alchemical practice (Kuṇḍalinī, I.5) [P].
 
 ### The Self
-*Jungian figure · kin - the Ego, the Shadow, the Child, the Androgyne, the Mana Personality, the Uroboros, the Inner Child, and the Divine Child (V.1), the Sun (II.1), Hestia (II.2), the Mystic (V.9), the River (VII.3), the Heart (I.5), the Mandala, the Center, the Monad (IV.1), CENTER-PERIPHERY and PART-WHOLE (I.1), the Aware Ego (V.5), the Rubedo (III.2), the Jnani (V.11), the Double (V.1)*
+*Jungian figure · kin - the Ego, the Shadow, the Child, the Androgyne, the Mana Personality, the Uroboros, the Inner Child, and the Divine Child (V.1), the Sun (II.1), Hestia (II.2), the Mystic (V.9), the River (VII.3), the Heart (I.5), the Mandala, the Center, the Monad (IV.1), CENTER-PERIPHERY and PART-WHOLE (I.1), the Aware Ego (V.5), the Rubedo (III.2), the Jnani (V.11), the Double (V.1), the core SELF (I.2)*
 
 At about three, children who have never seen one another's drawings begin to draw the same few figures, circles crossed by lines, circles inside circles, a ring of rays around a center. The first person a child draws often grows out of one of them, a sun given legs. The psyche draws its center before it draws a face. The Self is that center and also the whole round of which it is the middle, everything a person is, known and unknown, held together by something that seems to know the shape.
 

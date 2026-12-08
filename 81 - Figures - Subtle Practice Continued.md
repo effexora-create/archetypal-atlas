@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 81 · [Index](00%20-%20Index%20and%20Map.md) · previous [80 Figures - Subtle Practice](80%20-%20Figures%20-%20Subtle%20Practice.md) · next [82 Figures - Subtle Practice, Part Three](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer V, section V.11 continued - the Sin-Eater, the Space Clearer, the Spiritual Seeker, the Angel, the Guardian Angel, the Spirit Guide, the Animal Healer, and the Sexual Healer.*
 
@@ -14,7 +14,7 @@
 The section opened in part 80 with the Energy Worker, runs on here, and continues in [part 82](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md) and [part 83](83%20-%20Figures%20-%20Subtle%20Practice%20Part%20Four.md), where the family's seeds wait.
 
 ### The Sin-Eater
-*Figure · kin - the Empath, the Exorcist, the Shaman, the Energy Worker, the Space Clearer, and the Whisperer (V.11), the Palate, the Solar Plexus, and the Shoulders (I.5), the Victim (V.9) and the Martyr (seed, V.9), Thanatos (V.7), Charon (II.2), the family roles (V.6), the Ancestor (V.6), the Funeral (VII.6), the Bathhouse (VII.5), Disease avoidance (I.3), the Necromancer (V.11)*
+*Figure · kin - the Empath, the Exorcist, the Shaman, the Energy Worker, the Space Clearer, and the Whisperer (V.11), the Palate, the Solar Plexus, and the Shoulders (I.5), the Victim (V.9) and the Martyr (seed, V.9), Thanatos (V.7), Charon (II.2), the family roles (V.6), the Ancestor (V.6), the Funeral (VII.6), the Bathhouse (VII.5), Disease avoidance (I.3), the Necromancer (V.11), CLEAN-DIRTY (I.1), SELF-HOSTILITY (I.2)*
 
 When the corpse had been carried out of the house and laid on the bier, a loaf of bread was handed across it, then a bowl of beer made of maple wood, then a sixpence. The man who took them ate the bread and drank the beer over the dead, and in doing so took upon himself all the sins of the one who lay there, who would then rest and not walk at night. John Aubrey, gathering the old customs of England in the 1680s, recorded the practice in Herefordshire, where the office went to the poor, and named the man who held it the sin-eater (*Remaines of Gentilisme and Judaisme*). The Sin-Eater is the archetype of the one who swallows what others cannot carry and is paid for it. Its first act is a meal eaten over a body, by someone who was not the dead person's kin.
 
@@ -49,7 +49,7 @@ A reader meets the Sin-Eater in the asker who is tired in a way sleep does not r
 **Lines of transformation:** Absorber → outcast is the line of the Welsh sin-eater, paid to take in what others would not carry and shunned for it [M]. Grieving father → sin-eater is Munslow's conversion of grief into service [M]. Gift → poison is Parry's line of the Banaras gift, the sin carried with the offering [M/C]. Dead king → exiled Brahmin is the *katto*, the king's impurity ridden out of the valley [M]. Filth confessed → filth eaten → one clean life is the line of Tlazolteotl [M]. Moderator → trauma is the degeneration of carrying without digestion [E]. Carrier → one who digests is the maturation [S], and the village that pays one eater → the village that eats together its collective conversion [S].
 
 ### The Space Clearer
-*Figure · kin - the Exorcist, the Sin-Eater, the Energy Worker, the Attuner, and the Shaman (V.11), the Genius Loci (VI.4), Hestia (II.2), the Threshold (VII.4), the Hearth (VII.5), the Cemetery (VII.5), the Ruins (VII.3), the Funeral and the Homecoming (VII.6), Thanatos (V.7), the Decomposer (VI.3), Disease avoidance (I.3), the Palate (I.5), the Chakra Healer (V.11)*
+*Figure · kin - the Exorcist, the Sin-Eater, the Energy Worker, the Attuner, and the Shaman (V.11), the Genius Loci (VI.4), Hestia (II.2), the Threshold (VII.4), the Hearth (VII.5), the Cemetery (VII.5), the Ruins (VII.3), the Funeral and the Homecoming (VII.6), Thanatos (V.7), the Decomposer (VI.3), Disease avoidance (I.3), the Palate (I.5), the Chakra Healer (V.11), CLEAN-DIRTY (I.1)*
 
 The work begins at the door. In Polish houses, in the first days of January, someone climbs on a chair with a piece of blessed chalk and writes the year and three letters on the lintel, K+M+B, read as the three kings and also as a Latin prayer that Christ bless this house, and the letters are written fresh each year. A Jewish doorpost carries a small case with a scroll in it, a Shinto shrine a rope of twisted straw, and half the world leaves its shoes outside. A threshold is where a house decides what comes in. The Space Clearer is the figure who walks through it on purpose, when a place has become heavy, stale, or frightening to the people who live there, and whose work is to return the rooms to a state in which a life can go on in them.
 

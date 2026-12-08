@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 118 · [Index](00%20-%20Index%20and%20Map.md) · previous [117 Backgrounds - Events and Conditions, Continued](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md) · next [119 Backgrounds - Eras and the I Ching](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer VII, sections VII.7 and VII.8 - the temporal backgrounds with the times of day and the Night, and fast weather with the Aurora, the Eclipse, and the Rainbow. The collective eras and the sixty-four I Ching situations follow in part 119.*
 
@@ -221,7 +221,7 @@ In a reading the Aurora is the ground of a phase in which something far away lig
 **Lines of transformation:** Storm on the sun → light in the sky is the line of the one to three days [E]. Frequent → lived with and rare → read as a sign is the line of distance [E/C]. Light → current is the line of the wires [E]. Night → false dawn is the line of the miners [E]. Light → fire → war is the line of the omen [M/C]. Sound denied → sound recorded is the line of the north's knowledge confirmed [E]. Eye → camera is the line of the faint colour [E]. Wonder → spectacle is the degeneration [C].
 
 ### The Eclipse
-*Weather · kin - the Aurora (VII.8), Night and Dawn (VII.7), the Apocalypse and the Crisis (VII.9), the Coronation (Ascent to Authority) and the Birth (VII.6), hexagram 36 (VII.10), the Lunar Nodes (II.2), the Sun and the Moon (II.1), King and Sovereign (V.2), the Scientist (V.9), the Herald (V.9), FEAR and SEEKING (I.2), the Rainbow (VII.8)*
+*Weather · kin - the Aurora (VII.8), Night and Dawn (VII.7), the Apocalypse and the Crisis (VII.9), the Coronation (Ascent to Authority) and the Birth (VII.6), hexagram 36 (VII.10), the Lunar Nodes (II.2), the Sun and the Moon (II.1), King and Sovereign (V.2), the Scientist (V.9), the Herald (V.9), FEAR and SEEKING (I.2), the Rainbow (VII.8), SURPRISE-STARTLE (I.2)*
 
 At first nobody notices. The light on the pavement is a little thinner, as if a cloud had come over on a clear day, and the warmth on the back of the neck goes slightly off. Then the shadows of leaves under a tree turn into hundreds of small crescents, and a person who did not know what was coming begins to feel that something is wrong with the day. The Eclipse is the ground of the hour when the light that usually guides is covered, and of what people do with the fear, with what the dark shows, and with whoever stands nearest the throne. It comes at a time that can be known to the second, and it still arrives as if no one had been told.
 

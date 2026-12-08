@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 70 · [Index](00%20-%20Index%20and%20Map.md) · previous [69 Figures - Transformation](69%20-%20Figures%20-%20Transformation.md) · next [71 Figures - The Classical Cast, Continued](71%20-%20Figures%20-%20The%20Classical%20Cast%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer V, section V.9 - the figures most often named in archetypal reading, each with an entry of its own, from the Mystic to the Addict.*
 
@@ -138,7 +138,7 @@ The archetype comes to a reading at both ends of that arc. It comes to someone w
 **Lines of transformation:** Seeker → Mystic is the line of the ox-herding pictures, where the search ends once the seeker is forgotten (V.9). Child explorer → adult harvester is the developmental line of the explore-exploit trade-off [E]. Explorer → mapmaker is the maturation of the return, the find made usable for others [S]. Explorer → settler is the succession of the frontier, the explorer moving on as the settlers arrive (VII.3) [M]. Explorer → conqueror is the downward line, discovery turned into claim.
 
 ### The Victim
-*Figure · kin - the Victim in Myss's survival four and in Karpman's triangle (V.4, V.6), the Creator (V.9), the King of Life (V.8), the First Victim (IV.1) and the Sacrificed One (IV.2), the Community and its all against one (VII.5), Eris (II.2), the Orphan (V.4), the Addict (V.9), Żal (VI.1), the Impostor (V.9), the Savior (Rescuer) (V.9), the Lost Messiah (V.9), the Workaholic (V.9)*
+*Figure · kin - the Victim in Myss's survival four and in Karpman's triangle (V.4, V.6), the Creator (V.9), the King of Life (V.8), the First Victim (IV.1) and the Sacrificed One (IV.2), the Community and its all against one (VII.5), Eris (II.2), the Orphan (V.4), the Addict (V.9), Żal (VI.1), the Impostor (V.9), the Savior (Rescuer) (V.9), the Lost Messiah (V.9), the Workaholic (V.9), the Diagnosis (VII.6), AGENCY (I.1)*
 
 Every story of harm is told in sentences, and the Victim lives in their grammar more openly than any other archetype, because it is the archetype of who acts and who is acted upon. Its sentences change as it moves, and a reader who listens to the grammar can tell where a person stands long before the story is finished. This entry follows seven of those sentences.
 
@@ -413,7 +413,7 @@ In a reading the Rebel shows in the asker who rejects every suggestion, the read
 **Lines of transformation:** Child's no → self is the first maturation, the border that makes a person [E]. Slave → rebel is Camus's conversion, passed at the line that must not be crossed [C]. Reactive no → chosen no is the maturation from reactance to a refusal that knows its purpose [S]. Swallowed no → spoken no is the healing of the deflated face, a strike given its demands [S]. Rebel → tyrant is Kronos's degeneration, and the Revolution's devouring of its children its collective form (II.1, VII.6) [M].
 
 ### The Herald
-*Figure · kin - the Storyteller (V.9), the Teacher and the Student (V.9), Vogler's masks, with the Mentor, the Threshold Guardian, and the Ally (V.6), the Hero and the Trickster (V.1), Mercury (II.1), the Channel, the Angel, the Seer, and the Reader (V.11), the Spirit of the Times (VI.4), the Ladybird and the Pheasant (VIII.1), the Lighthouse (VIII.3), the Threshold and the Crossroads (VII.4), the Initiation (III.1), the Hero's Journey (III.7), the Lizard (VIII.1), the Lost Messiah (V.9), the Rainbow (VII.8), the Wild Card (VIII.3)*
+*Figure · kin - the Storyteller (V.9), the Teacher and the Student (V.9), Vogler's masks, with the Mentor, the Threshold Guardian, and the Ally (V.6), the Hero and the Trickster (V.1), Mercury (II.1), the Channel, the Angel, the Seer, and the Reader (V.11), the Spirit of the Times (VI.4), the Ladybird and the Pheasant (VIII.1), the Lighthouse (VIII.3), the Threshold and the Crossroads (VII.4), the Initiation (III.1), the Hero's Journey (III.7), the Lizard (VIII.1), the Lost Messiah (V.9), the Rainbow (VII.8), the Wild Card (VIII.3), SURPRISE-STARTLE (I.2)*
 
 Every hour, from the taller tower of St Mary's in Kraków, a trumpeter plays a short call four times, once to each side of the world, and each time breaks it off in the middle of a phrase. The city tells the reason. In 1241, the story goes, a watchman saw the Tatars coming and sounded the alarm, and an arrow went through his throat before he could finish. The story was first written down in 1928 by an American who wrote books for children. The call itself is far older. The city's accounts of 1392 already pay a watchman on that tower, and for centuries the watch played at dawn and at dusk to open and close the gates, and sounded the alarm when there was fire or an army on the road. The Herald is the archetype of the announcement that divides time into before and after. Its call is short. What it starts can take the rest of a life.
 

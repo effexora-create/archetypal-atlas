@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 08 · [Index](00%20-%20Index%20and%20Map.md) · previous [07 Concept Finder](07%20-%20Concept%20Finder.md) · next [10 Layer I - Substrate](10%20-%20Layer%20I%20-%20Substrate.md)
 >
-> Generated from the entries by `_tools/build_finder.py`. Last generated 2026-12-07. Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md).
+> Generated from the entries by `_tools/build_finder.py`. Last generated 2026-12-08. Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md).
 
 *Front matter - the second half of the concept finder, the phrases a client uses, layer by layer, each pointing to the entry that speaks in it. The methods, the alphabet, and the situations of a life stand in [part 07](07%20-%20Concept%20Finder.md).*
 
@@ -25,6 +25,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I'm drawn to · I can't stay away · I don't know why I keep going back · there's something about her* → [ATTRACTION](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#attraction) (I.1)
 - *I'm at a crossroads · I've lost my way · I'm on the right track · it's a dead end* → [PATH](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#path) (I.1)
 - *here we go again · every time · it always happens in autumn · I'm going round in circles* → [CYCLE](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#cycle) (I.1)
+- *it speaks in it's building up · I'm going to explode · it came to a head · I can't take much more of this* → [CYCLIC CLIMAX](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#cyclic-climax) (I.1)
 - *I'm always on the outside looking in · I never fit anywhere · everything revolves around him · I'm the glue* → [CENTER-PERIPHERY](12%20-%20Substrate%20-%20Image%20Schemas%20Part%20Three.md#center-periphery) (I.1)
 - *part of me wants · I'm falling apart · I feel torn · I need to pull myself together* → [PART-WHOLE](12%20-%20Substrate%20-%20Image%20Schemas%20Part%20Three.md#part-whole) (I.1)
 - *I've got nothing left · I'm running on empty · I feel hollow · something is missing* → [FULL-EMPTY](12%20-%20Substrate%20-%20Image%20Schemas%20Part%20Three.md#full-empty) (I.1)
@@ -38,15 +39,20 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *everything · always · nothing · all of them* → [MASS-COUNT](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#mass-count) (I.1)
 - *I can't throw it away · it's just a thing · it was his · I need something to hold* → [OBJECT](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#object) (I.1)
 - *just one more · it's incomplete · I need the whole set · I can't get rid of any of them* → [COLLECTION](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#collection) (I.1)
+- *it speaks in it just happened · it broke by itself · it wasn't me · they made me do it* → [AGENCY](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#agency) (I.1)
+- *it speaks in I feel dirty · it's filthy · I need a shower after that · I can't stand the mess* → [CLEAN-DIRTY](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#clean-dirty) (I.1)
+- *it speaks in I'm here · I just want to feel alive · I feel nothing · I don't feel real* → [Core SELF](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#core-self) (I.2)
 - *I need something new · there must be more than this · I'll be happy when · I can't settle* → [SEEKING](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#seeking) (I.2)
 - *it's not fair · how dare they · I'm so angry I could · I'm not angry* → [RAGE](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#rage) (I.2)
 - *something bad is going to happen · I froze · I couldn't move · I just ran* → [FEAR](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#fear) (I.2)
 - *we were just messing about · it was only a joke · I used to love it · I haven't laughed like that in years* → [PLAY](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#play) (I.2)
 - *I can't breathe without him · I felt like a lost child · I keep waiting for her to call · I can't let go* → [PANIC/GRIEF](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#panicgrief) (I.2)
-- *I just want everyone to be all right · who will look after them · I can't say no · nobody asks how I am* → [CARE](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#care) (I.2)
-- *I don't feel anything anymore · I can't stop thinking about him · we're like flatmates · I feel alive again* → [LUST](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#lust) (I.2)
-- *I need to feel safe · I don't trust them · I always sit facing the door · I check the locks twice* → [Self-protection](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#self-protection) (I.3)
-- *it makes my skin crawl · I feel dirty · I need a shower after seeing him · I can't touch that* → [Disease avoidance](17%20-%20Substrate%20-%20Affects%20and%20Motives.md#disease-avoidance) (I.3)
+- *I just want everyone to be all right · who will look after them · I can't say no · nobody asks how I am* → [CARE](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#care) (I.2)
+- *I don't feel anything anymore · I can't stop thinking about him · we're like flatmates · I feel alive again* → [LUST](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#lust) (I.2)
+- *it speaks in I didn't see it coming · it came out of nowhere · I nearly jumped out of my skin · you scared me* → [SURPRISE-STARTLE](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#surprise-startle) (I.2)
+- *it speaks in I can't stand myself · I'm so stupid · I hate myself · I'm disgusting* → [SELF-HOSTILITY](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#self-hostility) (I.2)
+- *I need to feel safe · I don't trust them · I always sit facing the door · I check the locks twice* → [Self-protection](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#self-protection) (I.3)
+- *it makes my skin crawl · I feel dirty · I need a shower after seeing him · I can't touch that* → [Disease avoidance](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#disease-avoidance) (I.3)
 - *I'm leaking energy · I can't collect myself · I can't see the point · that was the last drop* → [the Bindu](153%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Four.md#the-bindu) (I.5)
 - *it's eating at me · I can't digest this · I'm bitter · I've swallowed too much* → [the Liver](153%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Four.md#the-liver) (I.5)
 - *I can't decide · I've swallowed so much bitterness · it galls me · I didn't have the guts* → [the Gallbladder](154%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Five.md#the-gallbladder) (I.5)
@@ -103,6 +109,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I died and came back · I saw my whole life · I didn't want to return · they said it wasn't my time* → [the Near-Death Experience](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-near-death-experience) (III.7)
 - *I'm forty and I still feel like a teenager · I don't know what I'm for · I've done everything I was supposed to · I need to leave this life* → [the Eco-soulcentric Stages](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-eco-soulcentric-stages) (III.7)
 - *that's karma · what goes around comes around · I must have done something to deserve this · I'm paying for it now* → [the Karma](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md#the-karma) (III.9)
+- *it speaks in my whole life keeps coming back to me · I keep thinking about the year when · if only I had · was it worth it* → [the Life Review](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md#the-life-review) (III.9)
 
 ### Layer IV - Creation
 
@@ -146,6 +153,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *logically · it makes no sense · let's be rational · objectively* → [the Rational Mind](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-rational-mind) (V.5)
 - *part of me wants this and part of me wants that · I can feel both · I don't know yet · give me a day* → [the Aware Ego](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-aware-ego) (V.5)
 - *everyone's looking at me · they all hate me · nobody gets it · it's not fair* → [the Inner Teenager](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-inner-teenager) (V.5)
+- *it speaks in why can't you be more like · look at so-and-so's son · everyone my age already has · someone out there is doing this better* → [the Paragon (Other People's Child)](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-paragon-other-peoples-child) (V.5)
 - *my grandmother is with me · it runs in the family · I'm the first in my family to · I carry my father's war* → [the Ancestor](67%20-%20Figures%20-%20Relational%20and%20Field%20Roles.md#the-ancestor) (V.6)
 - *no one noticed · I was the easy one · I kept out of the way · I don't know what I want* → [the Lost Child](67%20-%20Figures%20-%20Relational%20and%20Field%20Roles.md#the-lost-child) (V.6)
 - *I can't stop thinking about him · I'd give up anything for her · I only feel alive when I'm in love · the next one will be the one* → [the Addicted Lover](68%20-%20Figures%20-%20The%20Primordial%20Drives.md#the-addicted-lover) (V.7)
@@ -198,6 +206,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *we did it · I finally won · they can't touch me now · I proved them all wrong* → [the Victory](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-victory) (VII.6)
 - *those were the days · we were happy and didn't know it · I peaked at thirty-five · it'll never be like that again* → [the Golden Age (a personal peak)](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-golden-age-a-personal-peak) (VII.6)
 - *I never saw it coming · I should have known · how could she · I'll never trust anyone again* → [the Betrayal](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-betrayal) (VII.6)
+- *it speaks in they found something · I have · they said it's · I can't remember what he told me* → [the Diagnosis](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-diagnosis) (VII.6)
 - *I can't sleep · it all comes back at three in the morning · everything looks worse at night · I do my best thinking after midnight* → [the Night](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-night) (VII.7)
 - *it all went dark for a while · I was eclipsed · I live in her shadow · I saw things I had never seen* → [the Eclipse](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-eclipse) (VII.8)
 
@@ -221,6 +230,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I just need to take the edge off · it helps me sleep · it's the only thing that helps the pain · I'm just chilling* → [the Cannabis](127%20-%20Symbols%20-%20Plants%20Continued.md#the-cannabis) (VIII.6)
 - *I need to see it clearly · I have to go there myself · I want to be shown · it's a long road* → [the Peyote](127%20-%20Symbols%20-%20Plants%20Continued.md#the-peyote) (VIII.6)
 - *some things never fade · I'll love her forever · it's still with me after all these years · I want to be remembered* → [the Amaranth](127%20-%20Symbols%20-%20Plants%20Continued.md#the-amaranth) (VIII.6)
+- *it speaks in I'm a bit vanilla · it's nothing special · it's just the usual · it smells like home* → [the Vanilla](127%20-%20Symbols%20-%20Plants%20Continued.md#the-vanilla) (VIII.6)
 
 ---
 

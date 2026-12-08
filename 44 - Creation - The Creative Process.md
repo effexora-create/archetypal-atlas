@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 44 · [Index](00%20-%20Index%20and%20Map.md) · previous [43 Creation - Creator Faces](43%20-%20Creation%20-%20Creator%20Faces.md) · next [50 Layer V - Figures](50%20-%20Layer%20V%20-%20Figures.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer IV continued, section IV.3 - the creative process, how a work arrives in a maker, with Wallas's four stages, the arc from preparation to verification, and Flow, the state in which the work carries the worker, written in full.*
 
@@ -13,7 +13,7 @@
 How a work arrives in a maker, as distinct from who makes it (IV.2) and how a world begins (IV.1). Two shapes of the process are written in full. Wallas's four stages follow a work from the first labour through the waiting and the flash to the test, and Flow is the state inside the work, when challenge and skill meet and the doing carries the one who does it. A creator's native face (IV.2) usually lives most strongly in one stage, and the stage they neglect tells where their work keeps breaking.
 
 ### Wallas's four stages
-*Creative process · kin - Flow (IV.3), the Maker, the Weaver, the Dreamer, the Dancer, the Singer, and Duende (IV.2), the Bricoleur and the Artificer (seeds, IV.2), Ex nihilo, Cosmic egg, Cosmogonic awakening, Earth-diver, Dream, and Deus faber (IV.1), Play (līlā) (IV.1), the Creator, the Scientist, and the Storyteller (V.9), the Uroboros (V.1), the Liminoid (III.1), the Enabling Constraint (III.5), the Cauda Pavonis and the Albedo (III.2), the Night (VII.7), Mercury (II.1), PLAY and SEEKING (I.2), PATH and CYCLE (I.1)*
+*Creative process · kin - Flow (IV.3), the Maker, the Weaver, the Dreamer, the Dancer, the Singer, and Duende (IV.2), the Bricoleur and the Artificer (seeds, IV.2), Ex nihilo, Cosmic egg, Cosmogonic awakening, Earth-diver, Dream, and Deus faber (IV.1), Play (līlā) (IV.1), the Creator, the Scientist, and the Storyteller (V.9), the Uroboros (V.1), the Liminoid (III.1), the Enabling Constraint (III.5), the Cauda Pavonis and the Albedo (III.2), the Night (VII.7), Mercury (II.1), PLAY and SEEKING (I.2), PATH and CYCLE (I.1), SURPRISE-STARTLE (I.2)*
 
 A mathematician who has failed for two weeks to solve a problem goes on a geological excursion, forgets it, and as he puts his foot on the step of a bus the answer is simply there. A songwriter gives up on a chorus at midnight and hears it in the shower the next morning. A programmer explains her bug out loud to a rubber duck on her desk and stops halfway through the sentence. A novelist walks the same loop of streets every afternoon because the next chapter only comes on the walk. A young scientist wakes with an idea so beautiful that she is sure of it, checks it, and finds that it is wrong. Wallas's four stages are the classic map of how new ideas arrive, preparation, incubation, illumination, and verification, conscious work, a time of stepping away, the flash, and the test. The map describes the creative act as an alternation between effort and surrender, and it holds in a garden, a laboratory, or a life as well as on a page. In a life the stages show whenever someone wrestles with a problem and the answer comes when they stop looking, and their sign is the idea that arrives on the way to somewhere else.
 

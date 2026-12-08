@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 116 · [Index](00%20-%20Index%20and%20Map.md) · previous [115 Backgrounds - Social and Built Grounds, Continued](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md) · next [117 Backgrounds - Events and Conditions, Continued](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-07.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
 
 *Layer VII, section VII.6 - grounds defined by something happening, from the Victory to the Vigil. The section continues in part 117.*
 
@@ -330,7 +330,7 @@ In a reading the Birth is the ground of a phase in which something is being born
 - *Mistaken for* - the lesser coniunctio (III.2), a fusion that will have to separate again
 
 ### The Funeral (Mourning)
-*Event ground · kin - the Birth, the Vigil, the Wedding (Union), the Homecoming, and the Long Winter (VII.6), the Waiting Room (Limbo) and the Hearth (Home) (VII.5), the Cemetery (VII.5), the Sanzu River (VII.4), the Threshold (Door, Gate) (seed, VII.4), the Underworld (VII.3), the Night (VII.7), the Ancestor (V.6), the Psychopomp (V.11), Demeter and Persephone (V.3), the Orphan (V.9), the Digital Echo (VI.5), Han and Żal (VI.1), the Initiation (III.1), the Descent (III.7), PANIC/GRIEF and CARE (I.2), Kin care (I.3), LINK and CYCLE (I.1), Saturn and the Moon (II.1), the Earth and the Water (II.3), the Owl and the Stork (VIII.1), the Necromancer (V.11), the Nigredo (III.2), PROCESS (I.1), the Cannabis (VIII.6), MASS-COUNT (I.1)*
+*Event ground · kin - the Birth, the Vigil, the Wedding (Union), the Homecoming, and the Long Winter (VII.6), the Waiting Room (Limbo) and the Hearth (Home) (VII.5), the Cemetery (VII.5), the Sanzu River (VII.4), the Threshold (Door, Gate) (seed, VII.4), the Underworld (VII.3), the Night (VII.7), the Ancestor (V.6), the Psychopomp (V.11), Demeter and Persephone (V.3), the Orphan (V.9), the Digital Echo (VI.5), Han and Żal (VI.1), the Initiation (III.1), the Descent (III.7), PANIC/GRIEF and CARE (I.2), Kin care (I.3), LINK and CYCLE (I.1), Saturn and the Moon (II.1), the Earth and the Water (II.3), the Owl and the Stork (VIII.1), the Necromancer (V.11), the Nigredo (III.2), PROCESS (I.1), the Cannabis (VIII.6), MASS-COUNT (I.1), the Life Review (III.9)*
 
 About seventy-eight thousand years ago at Panga ya Saidi, a cave in the hills behind the Kenyan coast, someone dug a pit, laid in it a child of about three on its side with the knees drawn up, apparently wrapped in something that has perished, with its head resting on what may have been a pillow, and covered it over. María Martinón-Torres and her colleagues, who published the find, named the child Mtoto, the Swahili for child, and it is the oldest known burial in Africa (*Nature*, 2021). Every people since has given its dead some form of leave-taking, and most have given the living a time apart around it. The Funeral is the ground of a death already complete and of the mourning that follows, the hours of the body in the house, the rite that carries it out, the meal after, and the months of black or white or silence, and it asks the living to do two things at once, to let the dead go and to keep them.
 
