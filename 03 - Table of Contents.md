@@ -2,11 +2,11 @@
 
 > Archetypal Atlas · part 03 · [Index](00%20-%20Index%20and%20Map.md) · previous [02 Reading Tools and Method](02%20-%20Reading%20Tools%20and%20Method.md) · next [07 Concept Finder](07%20-%20Concept%20Finder.md)
 >
-> Generated from the parts by `_tools/generate_az_index.py`. Last generated 2026-12-08. Regenerate it after every addition (part 149).
+> Generated from the parts by `_tools/generate_az_index.py`. Last generated 2026-12-09. Regenerate it after every addition (part 149).
 
 *Every archetype in the atlas in one list, part by part and section by section, with each section in its own place and the parts of a section one after another. A name in bold opens its full entry. Under the full entries, the short entries of a section come first, and then the members of its families and the rows of its fixed tables, grouped by the framework or table they come from, each linked to the section where it is described. Seeds are listed in italics, as places held for entries still to be built, and a ground of Layer VII kept to its eleven fields is a seed with a link to its fields. A name written in full somewhere in the atlas is listed only there, in bold, so that each written archetype appears once, and a table row that names a different thing sharing a word keeps its place, PLAY among the affective systems beside Play (līlā), and the Five Phases, shown as phases, beside the elements.*
 
-452 entries under a heading of their own, 327 short entries, family members, and table rows, and 230 seeds.
+456 entries under a heading of their own, 327 short entries, family members, and table rows, and 226 seeds.
 
 Front and back matter - [00 Index and Map](00%20-%20Index%20and%20Map.md) · [01 Working Framework](01%20-%20Working%20Framework.md) · [02 Reading Tools and Method](02%20-%20Reading%20Tools%20and%20Method.md) · [07 Concept Finder](07%20-%20Concept%20Finder.md) · [110 Backgrounds - Theory and Method](110%20-%20Layer%20VII%20-%20Backgrounds%20-%20Theory%20and%20Method.md) · [140 Equivalence Index](140%20-%20Equivalence%20Index.md) · [141 Worked Readings](141%20-%20Worked%20Readings.md) · [142 Corpus Cross-Reference](142%20-%20Corpus%20Cross-Reference.md) · [143 Corpus Cross-Reference, Continued](143%20-%20Corpus%20Cross-Reference%20Continued.md) · [144 Worked Readings, Continued](144%20-%20Worked%20Readings%20Continued.md) · [149 Maintenance and Build Queue](149%20-%20Maintenance%20and%20Build%20Queue.md)
 
@@ -438,10 +438,9 @@ Short entries - [Hero's Journey](35%20-%20Processes%20-%20Narrative%20Arcs%20and
 
 - **[The Near-Death Experience](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-near-death-experience)**
 - **[The Eco-soulcentric Stages](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-eco-soulcentric-stages)**
+- **[The Healing Process](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-healing-process)**
 
 Plotkin's stages - [Innocent in the Nest](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp) · [Explorer in the Garden](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp) · [Soul Apprentice at the Wellspring](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp) · [Master in the Grove of Elders](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp) · [Sage in the Mountain Cave](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#iii7-journey-templates-part-three-mcp)
-
-Seeds - *The Healing Process*
 
 ---
 
@@ -822,8 +821,9 @@ Short entries - [The Damsel](73%20-%20Figures%20-%20The%20Classical%20Cast%20Par
 ### [V.9 The classical cast of readings, part six [C/P/M]](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#v9-the-classical-cast-of-readings-part-six-cpm)
 
 - **[The Zootechnician](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-zootechnician)**
+- **[The Hermit](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-hermit)**
 
-Seeds - *The Hermit* · *The Servant* · *The Judge* · *The Priest and Priestess* · *The Visionary* · *The Vampire* · *The Thief* · *The Devil* · *The Knight* · *The Technician* · *The Ninja* · *The Quantum Physicist* · *The Ecologist* · *The Dog Breeder* · *The Miser* · *The Seducer* · *The Avenger*
+Seeds - *The Servant* · *The Judge* · *The Priest and Priestess* · *The Visionary* · *The Vampire* · *The Thief* · *The Devil* · *The Knight* · *The Technician* · *The Ninja* · *The Quantum Physicist* · *The Ecologist* · *The Dog Breeder* · *The Miser* · *The Seducer* · *The Avenger*
 
 ---
 
@@ -1061,12 +1061,13 @@ Seeds - *[The Hearth (Home)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20
 ### [VII.6 Events and conditions [M/C]](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#vii6-events-and-conditions-mc)
 
 - **[The Victory](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-victory)**
+- **[The Defeat](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-defeat)**
 - **[The Abundance](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-abundance)**
 - **[The Birth](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-birth)**
 - **[The Funeral (Mourning)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-funeral-mourning)**
 - **[The Vigil](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-vigil)**
 
-Seeds - *[The Defeat](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-defeat)* · *[The Siege](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-siege)* · *[The Harvest](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-harvest)* · *[The Famine (Drought)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-famine-drought)* · *[The Flood](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-flood)* · *[The Wildfire](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-wildfire)* · *[The Storm](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-storm)* · *[The Calm (Doldrums)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-calm-doldrums)* · *[The Feast](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-feast)* · *[The Wedding (Union)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-wedding-union)* · *[The Coronation (Ascent to Authority)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-coronation-ascent-to-authority)* · *[The Exodus](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-exodus)* · *[The Homecoming](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-homecoming)* · *[The Trial (Judgment)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-trial-judgment)* · *[The Contest (Tournament)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-contest-tournament)* · *[The Plague (Contagion)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-plague-contagion)* · *[The Windfall](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-windfall)* · *[The Reckoning](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-reckoning)* · *[The Revolution (Uprising)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-revolution-uprising)* · *[The Truce](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-truce)*
+Seeds - *[The Siege](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-siege)* · *[The Harvest](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-harvest)* · *[The Famine (Drought)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-famine-drought)* · *[The Flood](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-flood)* · *[The Wildfire](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-wildfire)* · *[The Storm](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-storm)* · *[The Calm (Doldrums)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-calm-doldrums)* · *[The Feast](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-feast)* · *[The Wedding (Union)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-wedding-union)* · *[The Coronation (Ascent to Authority)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-coronation-ascent-to-authority)* · *[The Exodus](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-exodus)* · *[The Homecoming](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-homecoming)* · *[The Trial (Judgment)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-trial-judgment)* · *[The Contest (Tournament)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-contest-tournament)* · *[The Plague (Contagion)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-plague-contagion)* · *[The Windfall](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-windfall)* · *[The Reckoning](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-reckoning)* · *[The Revolution (Uprising)](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-revolution-uprising)* · *[The Truce](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-truce)*
 
 ---
 
@@ -1204,8 +1205,9 @@ Seeds - *The Arrow* · *The Sword* · *The Cup* · *The Mirror* · *The Key* · 
 - **[The Spiral](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-spiral)**
 - **[The Torus](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-torus)**
 - **[The White Hole](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-white-hole)**
+- **[The Knot](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-knot)**
 
-Seeds - *The Knot* · *The Cross* · *The Black Hole*
+Seeds - *The Cross* · *The Black Hole*
 
 ### [VIII.5 The image itself [C/M/E]](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#viii5-the-image-itself-cme)
 

@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 121 · [Index](00%20-%20Index%20and%20Map.md) · previous [120 Layer VIII - Symbols](120%20-%20Layer%20VIII%20-%20Symbols.md) · next [122 Symbols - Animals, Part Four](122%20-%20Symbols%20-%20Animals%20Part%20Four.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer VIII, section VIII.1 continued - the Cassowary, the Great Crested Grebe, the Doberman, the Lagotto Romagnolo, the Bear, the Mammoth, and the Donkey. The Moth, the Owl, and the seeds of the animals continue in part 122.*
 
@@ -154,7 +154,7 @@ In a session the Lagotto shows in I find things for other people, I never get th
 **Lines of transformation:** Lagoon → drained land → truffle hills is the line of the breed [E]. Water dog → truffle dog is the change of 1840 to 1890 [E]. Sow → dog is the line of the law of 1985 [E]. Near loss → club → recognition is the line of the rescue [E]. Smell → circling → mark → hand is the line of a single find [E]. Finder → used finder is the degeneration [C].
 
 ### The Bear
-*Animal · kin - the Cassowary, the Doberman, and the Mammoth (VIII.1), the Wolf, the Serpent, the Eagle, and the Stag (seeds, VIII.1), the Owl (VIII.1), the Great Mother and the Animal (V.1), the Mother and Artemis (V.3), the Warrior (V.2), the Hermit (seed, V.9), the Cave, the Forest, and the Mountain (VII.3), Winter (VII.7), the Long Winter, the Thaw, the Wedding (Union), and the Funeral (Mourning) (VII.6), the Bathhouse (VII.5), the Birch and the World Tree (seeds, VIII.6), the Mugwort (VIII.6), Earth-diver (IV.1), Saturn and the Moon (II.1), the Earth (II.3), CARE, RAGE, and FEAR (I.2), the Lizard (VIII.1), the Puma (VIII.1)*
+*Animal · kin - the Cassowary, the Doberman, and the Mammoth (VIII.1), the Wolf, the Serpent, the Eagle, and the Stag (seeds, VIII.1), the Owl (VIII.1), the Great Mother and the Animal (V.1), the Mother and Artemis (V.3), the Warrior (V.2), the Hermit (V.9), the Cave, the Forest, and the Mountain (VII.3), Winter (VII.7), the Long Winter, the Thaw, the Wedding (Union), and the Funeral (Mourning) (VII.6), the Bathhouse (VII.5), the Birch and the World Tree (seeds, VIII.6), the Mugwort (VIII.6), Earth-diver (IV.1), Saturn and the Moon (II.1), the Earth (II.3), CARE, RAGE, and FEAR (I.2), the Lizard (VIII.1), the Puma (VIII.1)*
 
 The first cold nights of autumn make the body heavy. Food tastes better than it should, the bed pulls at four in the afternoon, and someone who has been busy all year wants to go into a dark room and stay there until the light changes. In the Bieszczady, in the far south-east of Poland, a brown bear is doing the same thing in earnest. She has eaten through the late summer until she is wide with fat, and now she digs a den under the roots of a fallen tree or in a hollow on a steep slope, lines it, and goes in. She will sleep there through the snow, and in January or February, without fully waking, she will give birth to cubs that weigh about as much as a loaf of bread and feed them on milk made from a body that eats nothing until spring. The Bear is the animal of the sleep that gives birth, met in a life as the withdrawal that heals or buries, the mother who protects and devours, and the strength that has to be named with care.
 

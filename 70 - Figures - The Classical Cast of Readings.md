@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 70 · [Index](00%20-%20Index%20and%20Map.md) · previous [69 Figures - Transformation](69%20-%20Figures%20-%20Transformation.md) · next [71 Figures - The Classical Cast, Continued](71%20-%20Figures%20-%20The%20Classical%20Cast%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer V, section V.9 - the figures most often named in archetypal reading, each with an entry of its own, from the Mystic to the Addict.*
 
@@ -14,7 +14,7 @@
 The figures most often named in archetypal reading - Pearson's twelve and the brand set, Myss's survival four and her gallery, Vogler's and Campbell's functions, and the wider gallery the reading traditions share. The family overviews in V.4 and V.6 describe the systems these figures come from. This section gives each figure its own entry. The Mystic opened it, and the Explorer (with the Seeker), the Victim, and the Creator followed, in that order so that the Victim's line into the Creator stands on the page. The Prostitute came next, beside the Victim it so often shares a life with. The Innocent and the Rebel followed, the first trust and the first no. The Herald and the Addict came next, the call that opens a chapter and the circle that keeps a person from walking through it.
 
 ### The Mystic
-*Figure · kin - the Seeker and the Sage (V.4), the Lover (V.7), the Addict (V.9), the Energy Worker (V.11), the Hermitage and the Temple (VII.5), the Ether (II.3), Neptune (II.1), the Heart (I.5), the Spiritual Seeker (V.11), FULL-EMPTY (I.1), the Lost Messiah (V.9), NEAR-FAR (I.1), the Rubedo (III.2), the Albedo (III.2), the Jnani (V.11), the Peyote (VIII.6)*
+*Figure · kin - the Seeker and the Sage (V.4), the Lover (V.7), the Addict (V.9), the Energy Worker (V.11), the Hermitage and the Temple (VII.5), the Ether (II.3), Neptune (II.1), the Heart (I.5), the Spiritual Seeker (V.11), FULL-EMPTY (I.1), the Lost Messiah (V.9), NEAR-FAR (I.1), the Rubedo (III.2), the Albedo (III.2), the Jnani (V.11), the Peyote (VIII.6), the Hermit (V.9)*
 
 The Mystic begins where knowing gives out. A person is walking, praying, nursing a child, sitting at a deathbed, or doing nothing in particular, and the edge between them and everything else thins until it is gone, and for a while there is no one standing apart to have the experience. Then the edge comes back, and the person is left holding something that felt more real than anything before it and that will not go into a sentence. William James gave the moment four marks, that it cannot be told, that it feels like knowledge, that it passes, and that it happens to a person more than a person does it. Nicholas of Cusa, coming home by sea from Constantinople, found the shape of what he had received in the meeting of opposites, the place where the greatest and the least coincide and a circle drawn infinitely large becomes a straight line. That phrase is the key to the archetype. Every mystic holds together two things ordinary thought keeps apart, and the figure lives in seven such pairs, each of them a motion a reader can watch in a person.
 
@@ -138,7 +138,7 @@ The archetype comes to a reading at both ends of that arc. It comes to someone w
 **Lines of transformation:** Seeker → Mystic is the line of the ox-herding pictures, where the search ends once the seeker is forgotten (V.9). Child explorer → adult harvester is the developmental line of the explore-exploit trade-off [E]. Explorer → mapmaker is the maturation of the return, the find made usable for others [S]. Explorer → settler is the succession of the frontier, the explorer moving on as the settlers arrive (VII.3) [M]. Explorer → conqueror is the downward line, discovery turned into claim.
 
 ### The Victim
-*Figure · kin - the Victim in Myss's survival four and in Karpman's triangle (V.4, V.6), the Creator (V.9), the King of Life (V.8), the First Victim (IV.1) and the Sacrificed One (IV.2), the Community and its all against one (VII.5), Eris (II.2), the Orphan (V.4), the Addict (V.9), Żal (VI.1), the Impostor (V.9), the Savior (Rescuer) (V.9), the Lost Messiah (V.9), the Workaholic (V.9), the Diagnosis (VII.6), AGENCY (I.1), the Martyr (V.9), SHAME-HUMILIATION (I.2)*
+*Figure · kin - the Victim in Myss's survival four and in Karpman's triangle (V.4, V.6), the Creator (V.9), the King of Life (V.8), the First Victim (IV.1) and the Sacrificed One (IV.2), the Community and its all against one (VII.5), Eris (II.2), the Orphan (V.4), the Addict (V.9), Żal (VI.1), the Impostor (V.9), the Savior (Rescuer) (V.9), the Lost Messiah (V.9), the Workaholic (V.9), the Diagnosis (VII.6), AGENCY (I.1), the Martyr (V.9), SHAME-HUMILIATION (I.2), the Defeat (VII.6)*
 
 Every story of harm is told in sentences, and the Victim lives in their grammar more openly than any other archetype, because it is the archetype of who acts and who is acted upon. Its sentences change as it moves, and a reader who listens to the grammar can tell where a person stands long before the story is finished. This entry follows seven of those sentences.
 

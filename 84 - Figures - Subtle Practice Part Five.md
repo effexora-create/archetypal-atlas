@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 84 · [Index](00%20-%20Index%20and%20Map.md) · previous [83 Figures - Subtle Practice, Part Four](83%20-%20Figures%20-%20Subtle%20Practice%20Part%20Four.md) · next [100 Layer VI - Collective and Systemic](100%20-%20Layer%20VI%20-%20Collective%20and%20Systemic.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer V, section V.11 continued - the Herbalist, who heals with plants and knows the dose at which a plant cures or kills, the Reiki Healer, whose hands wait over a client, and the Reiki Master, who passes the line on, with the seeds of the family. Layer VI follows in part 100.*
 
@@ -68,7 +68,7 @@ The questions ask what is taken and how. What plant knowledge came down to you, 
 **Lines of transformation:** Hundred herbs tasted → seventy poisonings → the herbal is Shennong's line [M]. Latin pharmacopoeia → English for the poor is Culpeper's [M]. All things poison → the dose decides is Paracelsus's [C]. Twenty herbs of a family recipe → foxglove → digitalis is Withering's, and old woman → legend of Mother Hutton its afterlife [E/M]. Handful of *qinghao* → cold water → juice → artemisinin is the line of Ge Hong and Tu Youyou [E]. Herb swapped → kidneys fail is the line of the Brussels capsules [E]. Bundle blessed on 15 August → under the eaves → for the winter's fevers is the Polish line [M]. Surgeon → memory lost → village *znachor* → trial → recognised is the line of *Znachor* [M].
 
 ### The Reiki Healer
-*Figure · kin - the Reiki Master, the Energy Worker, the Attuner, the Channel, and the Herbalist (V.11), the Healer and the Caregiver (V.9), the Hara (I.5), the Hands (seed, I.5), CONTACT (seed, I.1), CARE (I.2), PLEASANT TOUCH (seed, I.2), Affiliation (I.3), the Sanatorium (Hospital) (seed, VII.5)*
+*Figure · kin - the Reiki Master, the Energy Worker, the Attuner, the Channel, and the Herbalist (V.11), the Healer and the Caregiver (V.9), the Hara (I.5), the Hands (seed, I.5), CONTACT (seed, I.1), CARE (I.2), PLEASANT TOUCH (seed, I.2), Affiliation (I.3), the Sanatorium (Hospital) (seed, VII.5), the Healing Process (III.7)*
 
 She asks me to take off my shoes and my watch, and that is all. The table is narrow and warmer than I expected, with a paper sheet that crackles when I lie down, and she lays a blanket over my legs without asking whether I want one. Then she stands behind my head and says she won't talk, that I can talk if I like, and that if anything feels wrong I should tell her. Her hands come down over my eyes and stop just short of touching. I can feel the warmth of them on my eyelids. I teach chemistry, and my first thought is that warm skin radiates and two centimetres is nothing. My second thought doesn't come for a long time.
 

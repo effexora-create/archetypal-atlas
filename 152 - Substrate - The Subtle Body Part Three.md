@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 152 · [Index](00%20-%20Index%20and%20Map.md) · previous [151 Substrate - The Subtle Body, Continued](151%20-%20Substrate%20-%20The%20Subtle%20Body%20Continued.md) · next [153 Substrate - The Subtle Body, Part Four](153%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Four.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer I, section I.5 continued - the Throat, the Knees, the Earth Star, and the Etheric Template, which finish the reading of the body from above the head to below the feet, then the thirteen-centre map with the Cheeks and the Chin on the face, the High Heart in the upper chest, and the Navel.*
 
@@ -420,7 +420,7 @@ Here the diary is hard to keep. The envoy breathes in, and in again, and out for
 *Imagined:* the diary of the antechamber, the envoy who keeps it, the sighs entered in it, and its entries on the size of the room and the end of the reign. The emperor and his diarist, the offices of the body, the Greek padding, the instruction of the guards, the physicians' measure, the grief of the classic, the sigh, and the charts are reported from the sources.
 
 ### The Navel
-*Subtle center · kin - the Root, the Sacral, the Solar Plexus, the Heart, the Palate, Kuṇḍalinī, the Chin, the Nosetip, the Spleen, the Liver, the Breasts, the Gallbladder, the Legs and Soles, and the Lata'if (I.5), the Three Channels (I.5), the Hara (I.5), the Three Cinnabar Fields (seed, I.5), the Chakra Healer (V.11), the Mother (V.3), the Great Mother and the Child (V.1), the Allotment (V.1), the Mountain and the Island (VII.3), the Hearth (Home) (VII.5), the Thread (seed, VIII.3), the Knot (seed, VIII.4), the Lotus (VIII.6), the Earth (II.3), CARE and PANIC/GRIEF (I.2), Kin care (I.3), FULL-EMPTY (I.1)*
+*Subtle center · kin - the Root, the Sacral, the Solar Plexus, the Heart, the Palate, Kuṇḍalinī, the Chin, the Nosetip, the Spleen, the Liver, the Breasts, the Gallbladder, the Legs and Soles, and the Lata'if (I.5), the Three Channels (I.5), the Hara (I.5), the Three Cinnabar Fields (seed, I.5), the Chakra Healer (V.11), the Mother (V.3), the Great Mother and the Child (V.1), the Allotment (V.1), the Mountain and the Island (VII.3), the Hearth (Home) (VII.5), the Thread (seed, VIII.3), the Knot (VIII.4), the Lotus (VIII.6), the Earth (II.3), CARE and PANIC/GRIEF (I.2), Kin care (I.3), FULL-EMPTY (I.1)*
 
 To find the middle of the world, the story goes, the king of the gods let two eagles go at the same moment from its two ends, and where they met he set down a stone. Here two eagles set out again, one from the far edge of the world and one from the far edge of a body, and every pass brings them nearer.
 

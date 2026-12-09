@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 71 · [Index](00%20-%20Index%20and%20Map.md) · previous [70 Figures - The Classical Cast of Readings](70%20-%20Figures%20-%20The%20Classical%20Cast%20of%20Readings.md) · next [72 Figures - The Classical Cast, Part Three](72%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Three.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer V, section V.9 continued - the Carefree Dreamer, the Coach, the Healer, the Destroyer, and the Scientist.*
 
@@ -90,7 +90,7 @@ A reader meets the Coach in the asker who wants to be told what to do and in the
 **Lines of transformation:** Rescuer → Coach is Emerald's conversion, from taking the problem over to leaving it with its owner (V.6) [C/P]. Teller → asker is Gallwey's line, instruction replaced by attention [P]. Scaffold → scaffold removed is the line of help built to be withdrawn [C]. *Shu* → *ha* → *ri* is the Japanese succession, the form kept, broken, and left [M]. Outside eye → inner eye is the maturation of the one coached [S], and player → coach the succession by which a career turns into service [S]. Coach → controller is the degeneration into living through the other [E], and coach → cheerleader the degeneration into praise without truth [S].
 
 ### The Healer
-*Figure · kin - Chiron (II.2), the Shaman, the Energy Worker, the Exorcist, the Soul Retriever, and the Sin-Eater (V.11), the Whisperer (V.11), the Caregiver (V.9) and the Savior (Rescuer) (V.9), the Coach (V.9), the Mother (V.3), CARE (I.2), the Heart (I.5), the Plague (VII.6), Thanatos (V.7), the Water (II.3), the Psychopomp (V.11), the Mugwort (VIII.6), the Lost Messiah (V.9), the Workaholic (V.9), the Teacher and the Student (V.9), the Cannabis (VIII.6), Green Tara (V.3), the Herbalist (V.11), the Diagnosis (VII.6), the Reiki Healer (V.11)*
+*Figure · kin - Chiron (II.2), the Shaman, the Energy Worker, the Exorcist, the Soul Retriever, and the Sin-Eater (V.11), the Whisperer (V.11), the Caregiver (V.9) and the Savior (Rescuer) (V.9), the Coach (V.9), the Mother (V.3), CARE (I.2), the Heart (I.5), the Plague (VII.6), Thanatos (V.7), the Water (II.3), the Psychopomp (V.11), the Mugwort (VIII.6), the Lost Messiah (V.9), the Workaholic (V.9), the Teacher and the Student (V.9), the Cannabis (VIII.6), Green Tara (V.3), the Herbalist (V.11), the Diagnosis (VII.6), the Reiki Healer (V.11), the Healing Process (III.7)*
 
 The sixteenth-century army surgeon Ambroise Paré ended his case notes with one sentence so often that it became his motto. I dressed him, and God healed him. The word *heal* says the same thing in its roots. It comes from the Old English for whole, which also gave *health* and *holy*, and it names something that happens in the one who was hurt. Nobody has ever knitted another person's bone. The Healer is the figure who attends that knitting, who cleans the wound, sets the ends together, keeps the room quiet, and waits, and the archetype begins with knowing which part of the work is hers.
 

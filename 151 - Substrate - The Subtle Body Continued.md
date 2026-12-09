@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 151 · [Index](00%20-%20Index%20and%20Map.md) · previous [150 Substrate - The Subtle Body](150%20-%20Substrate%20-%20The%20Subtle%20Body.md) · next [152 Substrate - The Subtle Body, Part Three](152%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Three.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer I, section I.5 continued - Da'ath, the Alta Major, and the Shoulders, which close the arc of the trunk and the back of the body, and the first centers read from above the head, the Soul Star, the Diamond Eye, and the Nosetip.*
 
@@ -17,7 +17,7 @@ The Alta Major, built after the three, faces the other way. The centers of the a
 The Shoulders, built after the Alta Major, lie on either side of the hand that holds. The Alta Major asks who holds a person from behind, and the Shoulders ask what that person carries and who keeps the record of it, so the two read together as the back of the body, held and loaded. Above them both the Soul Star of part 151 stands outside the body altogether [S].
 
 ### Da'ath
-*Hidden center · kin - the Crown and the Bindu (I.5), the Throat (I.5), the Tree on the Body (seed, I.5), the Heart, the Third Eye, the Palate, the Sacral, the Solar Plexus, and the Alta Major (I.5), the Reader (V.11), the Mystic and the Innocent (V.9), the Child (V.1), the Initiation and Liminality (III.1), Coniunctio (III.2), the Narrow Passage and the Bridge (VII.4), the Exodus (VII.6), the Desert (VII.3), the Apocalypse (VII.9), the Key (seed, VIII.3), the Knot (seed, VIII.4), the Assistant and the Algorithm (VI.5), the Lunar Nodes (II.2), the Clavicle Centre (I.5)*
+*Hidden center · kin - the Crown and the Bindu (I.5), the Throat (I.5), the Tree on the Body (seed, I.5), the Heart, the Third Eye, the Palate, the Sacral, the Solar Plexus, and the Alta Major (I.5), the Reader (V.11), the Mystic and the Innocent (V.9), the Child (V.1), the Initiation and Liminality (III.1), Coniunctio (III.2), the Narrow Passage and the Bridge (VII.4), the Exodus (VII.6), the Desert (VII.3), the Apocalypse (VII.9), the Key (seed, VIII.3), the Knot (VIII.4), the Assistant and the Algorithm (VI.5), the Lunar Nodes (II.2), the Clavicle Centre (I.5)*
 
 Put a hand around the back of the neck. It is the narrowest place on the body's middle line, and everything that joins a head to its life goes through it in a space the hand can close, the cord of the spine, the breath, the food, and the blood on its way up and down. The bone the skull rests on is called the atlas. Plato said the gods built the neck as an isthmus, to keep what thinks apart from what lives. The Kabbalists drew ten lights on their Tree, and in the gap under the highest three, on the middle line, some of them drew one more in a dotted outline and called it *Da'at*, knowledge, which the English lodges spell Da'ath. Laid on a body, it falls at the throat and the nape. Da'ath is the archetype of the joint between knowing and being, the narrow place where what a person knows either comes down into the life or stays in the head. It is a center that is never quite counted.
 

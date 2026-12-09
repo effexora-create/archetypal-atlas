@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 07 · [Index](00%20-%20Index%20and%20Map.md) · previous [03 Table of Contents](03%20-%20Table%20of%20Contents.md) · next [08 Concept Finder, Continued](08%20-%20Concept%20Finder%20Continued.md)
 >
-> Generated from `_data/concept finder.tsv` and the entries by `_tools/build_finder.py`. Last generated 2026-12-08. Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md).
+> Generated from `_data/concept finder.tsv` and the entries by `_tools/build_finder.py`. Last generated 2026-12-09. Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md).
 
 *Front matter - a key to the atlas in plain words. The methods and tools come first, then one alphabet of the names the entries go by, the people, places, and tales that recur across them, and the situations of a life, and last the phrases a client uses, layer by layer. Every key points to its entry.*
 
@@ -10,7 +10,7 @@
 
 ## How to use
 
-Three doors lead in. A reader who has a word for what is happening - anger, a threshold, the obstacle - looks it up in the alphabet, where the plain names of 414 entries and the names of people, places, and tales that recur across them stand with 79 situations of a life, the situations in italics. A reader who has only the client's sentence looks under What a client says, in [part 08](08%20-%20Concept%20Finder%20Continued.md), where 216 entries are keyed by the phrases they speak in, or searches the part for a word of the sentence. A reader who wants a method or a tool begins with the list below. A situation names the entries in which it is most central, the strongest first and at most five, found in their purposes of appearance and in the sentence that says where each shows itself, so it gives a first guess for a reading, to be tested in the session. The entries a situation names are opened from [part 03](03%20-%20Table%20of%20Contents.md), the table of contents, and the lines from one entry to another stand on the card of each entry, under Lines of transformation.
+Three doors lead in. A reader who has a word for what is happening - anger, a threshold, the obstacle - looks it up in the alphabet, where the plain names of 418 entries and the names of people, places, and tales that recur across them stand with 83 situations of a life, the situations in italics. A reader who has only the client's sentence looks under What a client says, in [part 08](08%20-%20Concept%20Finder%20Continued.md), where 223 entries are keyed by the phrases they speak in, or searches the part for a word of the sentence. A reader who wants a method or a tool begins with the list below. A situation names the entries in which it is most central, the strongest first and at most five, found in their purposes of appearance and in the sentence that says where each shows itself, so it gives a first guess for a reading, to be tested in the session. The entries a situation names are opened from [part 03](03%20-%20Table%20of%20Contents.md), the table of contents, and the lines from one entry to another stand on the card of each entry, under Lines of transformation.
 
 ## Theory, method, and tools
 
@@ -96,6 +96,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - Being drawn → [ATTRACTION](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#attraction) (I.1)
 - Being pushed → [COMPULSION](10%20-%20Layer%20I%20-%20Substrate.md#compulsion) (I.1)
 - The best time of a life → [the Golden Age (a personal peak)](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-golden-age-a-personal-peak) (VII.6)
+- Binding that holds and can be undone → [the Knot](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-knot) (VIII.4)
 - The bird of return → [the Stork](122%20-%20Symbols%20-%20Animals%20Part%20Four.md#the-stork) (VIII.1)
 - *birth and pregnancy* → the Birth (VII.6), the Bear (VIII.1), the Perinatal Matrices (III.7), the Divine Child (V.1), PROCESS (I.1)
 - Birth as the shape of a crisis → [the Perinatal Matrices](35%20-%20Processes%20-%20Narrative%20Arcs%20and%20Journey%20Templates.md#the-perinatal-matrices) (III.7)
@@ -130,7 +131,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 
 - Calling back what fright took, the safe home, the soulstealer, and the look back → [the Soul Retriever](80%20-%20Figures%20-%20Subtle%20Practice.md#the-soul-retriever) (V.11)
 - Care that plants for others → [the Nurturing Generative Adult](65%20-%20Figures%20-%20Inner%20Roles%20Part%20Three.md#the-nurturing-generative-adult) (V.5)
-- *career and calling* → the Reader (V.11), DIVERSION (I.1), the Soul Retriever (V.11), the Troll (VI.5), the Owl (VIII.1)
+- *career and calling* → the Reader (V.11), the Artisan in the Wild Orchard (III.7), DIVERSION (I.1), the Soul Retriever (V.11), the Troll (VI.5)
 - *caring for someone* → the Caregiver (V.9), RESTRAINT REMOVAL (I.1), the White Hole (VIII.4), Disease avoidance (I.3), Aquarius (II.4)
 - The carried breath → [the Whale](120%20-%20Layer%20VIII%20-%20Symbols.md#the-whale) (VIII.1)
 - The carried home → [the Nomad](73%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Four.md#the-nomad) (V.9)
@@ -157,6 +158,8 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - *competition and rivalry* → COUNTERFORCE (I.1), Aries (II.4), Gemini (II.4), Scorpius (II.4), Orion (II.4)
 - *conflict and quarrels* → COUNTERFORCE (I.1), PART-WHOLE (I.1), CYCLIC CLIMAX (I.1), Circulatio (III.2), Climax community and old growth (VI.3)
 - *contact with the dead* → the Necromancer (V.11), the Ancestor (V.6), the Cemetery (VII.5), the Ether (II.3), Żal (VI.1)
+- The contest lost in front of others → [the Defeat](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-defeat) (VII.6)
+- *convalescence and relapse* → the Healing Process (III.7), PROCESS (I.1), RESTRAINT REMOVAL (I.1), ENABLEMENT (I.1), ITERATION (I.1)
 - Conversion at the base as a budget → [the Producer](104%20-%20Collective%20-%20Ecological%20Roles.md#the-producer) (VI.3)
 - The cool inside the bitter → [the Aloe Vera](127%20-%20Symbols%20-%20Plants%20Continued.md#the-aloe-vera) (VIII.6)
 - The costly sign → [the Pheasant](120%20-%20Layer%20VIII%20-%20Symbols.md#the-pheasant) (VIII.1)
@@ -299,7 +302,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - The hinge that decides → [the Crisis](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#the-crisis) (VII.9)
 - *hoarding and clutter* → OBJECT (I.1), COLLECTION (I.1), FULL-EMPTY (I.1), the Bindu (I.5), Conservation (K) (III.4)
 - The holy that devours → [the Dark Goddess](61%20-%20Figures%20-%20The%20Feminine%20Continued.md#the-dark-goddess) (V.3)
-- *hospital and surgery* → the Inn (Waystation) (VII.5), PANIC/GRIEF (I.2), the Near-Death Experience (III.7), the Reiki Healer (V.11), the Sanatorium (Hospital) (VII.5)
+- *hospital and surgery* → the Inn (Waystation) (VII.5), PANIC/GRIEF (I.2), the Near-Death Experience (III.7), the Healing Process (III.7), the Reiki Healer (V.11)
 - How an idea arrives → [Wallas's four stages](44%20-%20Creation%20-%20The%20Creative%20Process.md#wallass-four-stages) (IV.3)
 - The humble bearer who sees → [the Donkey](121%20-%20Symbols%20-%20Animals%20Continued.md#the-donkey) (VIII.1)
 - The hunter in the sky → [Orion](24%20-%20Principles%20-%20The%20Zodiac%20Part%20Three.md#orion) (II.4)
@@ -346,6 +349,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - The kept seam → [the Hybrid](128%20-%20Symbols%20-%20The%20Surreal.md#the-hybrid) (VIII.7)
 - The key-gate between heart and voice → [the Clavicle Centre](155%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Six.md#the-clavicle-centre) (I.5)
 - Klein → [MERGING and SPLITTING](13%20-%20Substrate%20-%20Image%20Schemas%20Part%20Four.md#merging-and-splitting) (I.1), [PANIC/GRIEF](16%20-%20Substrate%20-%20The%20Affective%20Systems.md#panicgrief) (I.2)
+- *knots and entanglement* → Han (VI.1), the Knot (VIII.4), Żal (VI.1)
 - The knotted grief → [Han](100%20-%20Layer%20VI%20-%20Collective%20and%20Systemic.md#han) (VI.1)
 - Knowledge that has and has not come down → [Da'ath](151%20-%20Substrate%20-%20The%20Subtle%20Body%20Continued.md#daath) (I.5)
 - Korczak → [the Healthy Adult](63%20-%20Figures%20-%20Inner%20Roles.md#the-healthy-adult) (V.5), [the Wounded Child](65%20-%20Figures%20-%20Inner%20Roles%20Part%20Three.md#the-wounded-child) (V.5), [the Nurturing Generative Adult](65%20-%20Figures%20-%20Inner%20Roles%20Part%20Three.md#the-nurturing-generative-adult) (V.5), [the Orphan](72%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Three.md#the-orphan) (V.9), [the Teacher and the Student](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-teacher-and-the-student) (V.9)
@@ -375,6 +379,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - Long and hidden knowledge → [the Wizard](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-wizard) (V.9)
 - *looking back on a life* → SURPRISE-STARTLE (I.2), the Life Review (III.9), the Storyteller (V.9), Man in a hole (III.6), the Golden Age (a personal peak) (VII.6)
 - The loom as a philosophy of making → [the Weaver](43%20-%20Creation%20-%20Creator%20Faces.md#the-weaver) (IV.2)
+- *losing a contest or an election* → the Defeat (VII.6), the Overcompensator (V.5)
 - *losing a job* → Man in a hole (III.6), the Desert (VII.3), Reorganization (α) (III.4), the Traps (III.4)
 - *loss of faith* → the Dark Night of the Soul (III.7), the Liminoid (III.1), the Sixteen Figures (V.4), the Djinn (V.11), the Egregore (VI.4)
 - Love read from the body, the pulse and the physician's ruse, and the cost of a secret love → [the Lover](68%20-%20Figures%20-%20The%20Primordial%20Drives.md#the-lover) (V.7)
@@ -395,8 +400,6 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - Marzanna → [the Life/Death/Life Nature (Skeleton Woman)](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#the-lifedeathlife-nature-skeleton-woman) (V.3), [the Dark Goddess](61%20-%20Figures%20-%20The%20Feminine%20Continued.md#the-dark-goddess) (V.3)
 - The matched task → [Flow](44%20-%20Creation%20-%20The%20Creative%20Process.md#flow) (IV.3)
 - The mature end of succession → [Climax community and old growth](105%20-%20Collective%20-%20Ecological%20Roles%20Continued.md#climax-community-and-old-growth) (VI.3)
-- Māui → [Scorpius](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#scorpius) (II.4), [the Island](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-island) (VII.3)
-- Maya → [Scorpius](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#scorpius) (II.4), [Orion](24%20-%20Principles%20-%20The%20Zodiac%20Part%20Three.md#orion) (II.4)
 - The measure given a body → [the Paragon (Other People's Child)](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-paragon-other-peoples-child) (V.5)
 - The measure that eats its purpose → [Rule Beating and Seeking the Wrong Goal](101%20-%20Collective%20-%20Systems%20Archetypes.md#rule-beating-and-seeking-the-wrong-goal) (VI.2)
 - The measured reach → [the Elbows](153%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Four.md#the-elbows) (I.5)
@@ -506,12 +509,13 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - Reading as a vocation → [the Reader](80%20-%20Figures%20-%20Subtle%20Practice.md#the-reader) (V.11)
 - Reading by counting → [the Numerologist](83%20-%20Figures%20-%20Subtle%20Practice%20Part%20Four.md#the-numerologist) (V.11)
 - Reading water → [the River](111%20-%20Backgrounds%20-%20Landscapes.md#the-river) (VII.3)
-- *recovery and sobriety* → the Desert (VII.3), BALANCE (I.1), ENABLEMENT (I.1), PROCESS (I.1), CLEAN-DIRTY (I.1)
+- *recovery and sobriety* → the Healing Process (III.7), the Desert (VII.3), BALANCE (I.1), ENABLEMENT (I.1), PROCESS (I.1)
 - The reddening → [the Rubedo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-rubedo) (III.2)
 - The refusable question → [the Scientist](71%20-%20Figures%20-%20The%20Classical%20Cast%20Continued.md#the-scientist) (V.9)
 - The remedy that feeds the problem → [Fixes that Fail](101%20-%20Collective%20-%20Systems%20Archetypes.md#fixes-that-fail) (VI.2)
 - The remembered future → [the Dreamwave](107%20-%20Collective%20-%20Digital%20and%20Contemporary.md#the-dreamwave) (VI.5)
-- *repair and making do* → the Bricoleur (IV.2), the Shattering of the Vessels and Repair (IV.1), Accidental Adversaries (VI.2), the Maker (IV.2), Flow (IV.3)
+- *repair and making do* → the Bricoleur (IV.2), the Shattering of the Vessels and Repair (IV.1), the Healing Process (III.7), Accidental Adversaries (VI.2), the Maker (IV.2)
+- Repair in its own time → [the Healing Process](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-healing-process) (III.7)
 - Repentance, conversion, teshuvah, tawbah, the turn of the soul, guilt and shame, apology and amends, quantum change, regret of action and inaction, forced confession and counterfeit remorse → [the Metanoia](35%20-%20Processes%20-%20Narrative%20Arcs%20and%20Journey%20Templates.md#the-metanoia) (III.7)
 - The reserve kept to one side → [the Spleen](153%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Four.md#the-spleen) (I.5)
 - The residual claim → [the Entrepreneur](73%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Four.md#the-entrepreneur) (V.9)
@@ -520,7 +524,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - Return → [CYCLE](11%20-%20Substrate%20-%20Image%20Schemas%20Continued.md#cycle) (I.1)
 - The return from the border → [the Near-Death Experience](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-near-death-experience) (III.7)
 - The returning distance → [the Ego-Self Axis Cycle](32%20-%20Processes%20-%20The%20Ego-Self%20Axis%20Cycle.md#the-ego-self-axis-cycle) (III.3)
-- *revenge and grudges* → Scorpius (II.4), the Nail Figure (VIII.3), RAGE (I.2), the Gallbladder (I.5)
+- *revenge and grudges* → Scorpius (II.4), the Nail Figure (VIII.3), RAGE (I.2), the Gallbladder (I.5), the Defeat (VII.6)
 - The reward after the struggle → [the Elysian Fields](112%20-%20Backgrounds%20-%20Landscapes%20Continued.md#the-elysian-fields) (VII.3)
 - Rhythm, trance, entrainment, the heartbeat, drumming, the beat of a people → [the Drum](124%20-%20Symbols%20-%20Made%20Things.md#the-drum) (VIII.3)
 - The rigidity trap and the poverty trap → [the Traps](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md#the-traps) (III.4)
@@ -542,7 +546,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - Santiago → [the Pilgrimage](36%20-%20Processes%20-%20Journey%20Templates%20Continued.md#the-pilgrimage) (III.7), [the White Horseman](69%20-%20Figures%20-%20Transformation.md#the-white-horseman) (V.8)
 - Saturn's old man → [the Senex](52%20-%20Figures%20-%20The%20Jungian%20Core%20Part%20Three.md#the-senex) (V.1)
 - Scale → [the Fractal](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-fractal) (VIII.4)
-- *school and exams* → RESTRAINT REMOVAL (I.1), SHYNESS (I.2), SHAME-HUMILIATION (I.2), the Demanding Parent (V.5), Rule Beating and Seeking the Wrong Goal (VI.2)
+- *school and exams* → RESTRAINT REMOVAL (I.1), SHYNESS (I.2), SHAME-HUMILIATION (I.2), the Artisan in the Wild Orchard (III.7), the Demanding Parent (V.5)
 - Schopenhauer → [MERGING and SPLITTING](13%20-%20Substrate%20-%20Image%20Schemas%20Part%20Four.md#merging-and-splitting) (I.1), [the Atman](156%20-%20Substrate%20-%20The%20Inner%20Instrument.md#the-atman) (I.6)
 - The sea-goat → [Capricornus](23%20-%20Principles%20-%20The%20Zodiac%20Continued.md#capricornus) (II.4)
 - The sealed round → [Circulatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#circulatio) (III.2)
@@ -579,6 +583,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - The small go-between → [the Ladybird](120%20-%20Layer%20VIII%20-%20Symbols.md#the-ladybird) (VIII.1)
 - The small one inside → [the Homunculus](128%20-%20Symbols%20-%20The%20Surreal.md#the-homunculus) (VIII.7)
 - The softener → [the Cannabis](127%20-%20Symbols%20-%20Plants%20Continued.md#the-cannabis) (VIII.6)
+- *solitude and withdrawal* → the Hermit (V.9), the Night (VII.7), the Impotent Lover (V.7), Hestia (II.2), the Wanderer in the Cocoon (III.7)
 - Solomon → [the Buddhi](156%20-%20Substrate%20-%20The%20Inner%20Instrument.md#the-buddhi) (I.6), [Sophia](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#sophia) (V.3), [the Aware Ego](66%20-%20Figures%20-%20Inner%20Roles%20Part%20Four.md#the-aware-ego) (V.5)
 - Solon → [the Thespian at the Oasis](36%20-%20Processes%20-%20Journey%20Templates%20Continued.md#the-thespian-at-the-oasis) (III.7), [the Eco-soulcentric Stages](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-eco-soulcentric-stages) (III.7)
 - The soul as an inner other → [the Anima](50%20-%20Layer%20V%20-%20Figures.md#the-anima) (V.1)
@@ -598,14 +603,14 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - The subtle body read in three layers, and why there is no single chakra system → [I.5 The subtle body - centers, channels, and maps](150%20-%20Substrate%20-%20The%20Subtle%20Body.md#i5-the-subtle-body---centers-channels-and-maps-pme)
 - *success and fame* → Climax community and old growth (VI.3), VERTICALITY (I.1), ENVY (I.2), the 10th House (II.5), the Mana Personality (V.1)
 - Suffering as testimony → [the Martyr](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-martyr) (V.9)
-- Sunday → [MOVEMENT IN LOOPS](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#movement-in-loops) (I.1), [the Workaholic](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-workaholic) (V.9)
+- Sunday → [MOVEMENT IN LOOPS](14%20-%20Substrate%20-%20Image%20Schemas%20Part%20Five.md#movement-in-loops) (I.1), [the Workaholic](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-workaholic) (V.9), [the Defeat](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-defeat) (VII.6)
 - The sweetness that hides its making → [the Vanilla](127%20-%20Symbols%20-%20Plants%20Continued.md#the-vanilla) (VIII.6)
 
 **T**
 
 - Taizong → [the Near-Death Experience](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-near-death-experience) (III.7), [the Protector-Controller](65%20-%20Figures%20-%20Inner%20Roles%20Part%20Three.md#the-protector-controller) (V.5)
 - The teacher from elsewhere → [the Spirit Guide](81%20-%20Figures%20-%20Subtle%20Practice%20Continued.md#the-spirit-guide) (V.11)
-- *teachers and mentors* → the Teacher and the Student (V.9), Baba Yaga (V.3), the Spirit Guide (V.11), PROCESS (I.1), the Mana Personality (V.1)
+- *teachers and mentors* → the Teacher and the Student (V.9), Baba Yaga (V.3), the Artisan in the Wild Orchard (III.7), the Spirit Guide (V.11), PROCESS (I.1)
 - *teaching what one was taught* → the Attuner (V.11), Revolt and Remember (III.4), the Reiki Master (V.11), the Initiation (III.1), the Energy Worker (V.11)
 - *temporary living* → the Inn (Waystation) (VII.5)
 - Tenderness and tending → [CARE](17%20-%20Substrate%20-%20The%20Affective%20Systems%20Continued.md#care) (I.2)
@@ -621,7 +626,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - Touch, imagination, and imitation → [the Energy Worker](80%20-%20Figures%20-%20Subtle%20Practice.md#the-energy-worker) (V.11)
 - The trace that outlives the act → [the Digital Echo](107%20-%20Collective%20-%20Digital%20and%20Contemporary.md#the-digital-echo) (VI.5)
 - *trauma and abuse* → SURPRISE-STARTLE (I.2), FEAR (I.2), the Diamond Eye (I.5), the Blisshead (V.5), the Detached Protector (V.5)
-- *travel and pilgrimage* → the Pilgrimage (III.7), the Descent (III.7), the Shaman (V.11), PATH (I.1), the Inn (Waystation) (VII.5)
+- *travel and pilgrimage* → the Pilgrimage (III.7), the Descent (III.7), the Shaman (V.11), PATH (I.1), the Hermit (V.9)
 - Trust broken from inside → [the Betrayal](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-betrayal) (VII.6)
 - Trust, its two failures, assigned innocence, and the way back that runs forward → [the Innocent](70%20-%20Figures%20-%20The%20Classical%20Cast%20of%20Readings.md#the-innocent) (V.9)
 - The turning won → [the Victory](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-victory) (VII.6)
@@ -671,6 +676,7 @@ Three doors lead in. A reader who has a word for what is happening - anger, a th
 - The winter count as a reading exercise, and subtracting the era from the person → [the Spirit of the Times](106%20-%20Collective%20-%20Collective%20Spirits.md#the-spirit-of-the-times) (VI.4)
 - Wirikuta → [the Pilgrimage](36%20-%20Processes%20-%20Journey%20Templates%20Continued.md#the-pilgrimage) (III.7), [the Peyote](127%20-%20Symbols%20-%20Plants%20Continued.md#the-peyote) (VIII.6)
 - Wisdom as a woman → [Sophia](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#sophia) (V.3)
+- Withdrawal for the sake of sight → [the Hermit](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-hermit) (V.9)
 - The withdrawn light → [the Night](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#the-night) (VII.7)
 - The word answerable to the measure → [Thoth and Ma'at](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md#thoth-and-maat) (V.11)
 - The word that divides a life → [the Diagnosis](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-diagnosis) (VII.6)

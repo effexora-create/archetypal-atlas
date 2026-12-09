@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 43 · [Index](00%20-%20Index%20and%20Map.md) · previous [41 Creation - Cosmogonic Modes, Continued](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md) · next [44 Creation - The Creative Process](44%20-%20Creation%20-%20The%20Creative%20Process.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer IV continued, section IV.2 - the creator faces, who makes, with the Maker, the Weaver, the Dreamer, the Dancer, the Singer, and the Bricoleur written in full. The creative process, how a work arrives in a maker, follows in part 44.*
 
@@ -51,7 +51,7 @@ In the relief at Deir el-Bahari the two children stand complete on the wheel bef
 **Lines of transformation:** Clay → wheel → child and *ka* → womb is Khnum's line [M]. Kneaded → flung from the cord → noble and humble is Nüwa's line, the first mass production and its rank [M]. Boast → body made → place found is Enki's line, and frail being → no place the limit of Ninmah's [M]. Spoiled vessel → remade vessel is Jeremiah's line [M]. Wet figure → fire → burst is the line of Dolní Věstonice, the first fired works made to break [E]. Made → loved → overvalued is the IKEA effect, and unfinished → unvalued its condition [E]. Labour → work is Arendt's line, what is eaten turned into what lasts [C]. Maker → Pygmalion is the degeneration, the made thing preferred to the living [M/C].
 
 ### The Weaver
-*Creator face · kin - Neith, Spider Grandmother, the Moirai, the Norns, Mokosh, Arachne, Penelope, Philomela, Mercury (II.1), the Labyrinth (VII.4), the Fractal (VIII.4), the Singer and the Maker (IV.2), LINK (I.1), Wallas's four stages (IV.3), PROCESS (I.1), the Bricoleur (IV.2)*
+*Creator face · kin - Neith, Spider Grandmother, the Moirai, the Norns, Mokosh, Arachne, Penelope, Philomela, Mercury (II.1), the Labyrinth (VII.4), the Fractal (VIII.4), the Singer and the Maker (IV.2), LINK (I.1), Wallas's four stages (IV.3), PROCESS (I.1), the Bricoleur (IV.2), the Knot (VIII.4)*
 
 Every family has a weaver. She knows who is not speaking to whom, whose birthday is next, which cousin needs a phone call, and how the grandfather's war really went, as opposed to how he told it. Remove her and the family stays intact for a while, then quietly stops being a fabric and becomes a pile of threads, all of them still technically related.
 
@@ -348,7 +348,7 @@ In the tavern in Cádiz nobody applauded after the second song, and the listener
 **Lines of transformation:** Muse → angel → duende is Lorca's line of the three powers, from outside and above to inside and below [M]. Household goblin → flamenco word → theory of art is the line of the word, from the folk *duende* through the talk of the 1920s to the lecture of 1933 [C]. Skill → silence → mockery → the glass → the second song is Pastora Pavón's line in the tavern at Cádiz [M/P]. Soles of the feet → throat → room is the line of the body [M]. Black sounds → chills → communion is the line of the listener, from the separation call to kama muta [E/C]. Polish → wound admitted → a work that lives is the line of integration [S]. Breakthrough → breakdown as habit is the degeneration [C]. Lecture on the dark power → death near Granada is Lorca's own line [E].
 
 ### The Bricoleur
-*Creator face · kin - the Maker and the Weaver (IV.2), the Artificer and the Builder (seeds, IV.2), Wallas's four stages (IV.3), the Enabling Constraint (III.5), the Trickster (V.1), COLLECTION and PART-WHOLE (I.1), SEEKING and PLAY (I.2), the Workshop (Forge) (seed, VII.5), the Wild Card (VIII.3)*
+*Creator face · kin - the Maker and the Weaver (IV.2), the Artificer and the Builder (seeds, IV.2), Wallas's four stages (IV.3), the Enabling Constraint (III.5), the Trickster (V.1), COLLECTION and PART-WHOLE (I.1), SEEKING and PLAY (I.2), the Workshop (Forge) (seed, VII.5), the Wild Card (VIII.3), the Knot (VIII.4)*
 
 Halfway home from the park, with the shops shut and the baby asleep, a wheel falls off the pushchair. Nadia crouches on the pavement with the wheel in one hand and the bent pin of the axle in the other, and her eyes go over everything she is carrying. A hair grip. The ring of keys. A carrier bag. Her husband starts looking for a taxi on his phone. By the time he has found one she has pushed the hair grip through the hole where the pin was, bent both ends round with her teeth, and is walking on, and the pushchair leans a little to the left all the way home.
 

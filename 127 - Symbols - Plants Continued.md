@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 127 · [Index](00%20-%20Index%20and%20Map.md) · previous [126 Symbols - Plants](126%20-%20Symbols%20-%20Plants.md) · next [128 Symbols - The Surreal](128%20-%20Symbols%20-%20The%20Surreal.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer VIII, section VIII.6 continued - the Mugwort, the Pomegranate, the Cannabis, the Peyote, the Amaranth, the Vanilla, and the Aloe Vera written in full, the herb of the threshold, the fruit that binds, the plant that softens, the cactus of the vision hunted, the flower that does not fade, the sweetness that hides its making, and the cool inside the bitter, with the seeds of the plants. The surreal follows in part 128.*
 
@@ -325,7 +325,7 @@ The questions ask what the sweetness cost. What in you is called plain that took
 **Lines of transformation:** Lovers killed → grass dries → bush and vine → the hidden flower is the Totonac line [M]. Twenty barren years → a boy's thumb → two pods → a world's vanilla → no pay is the line of Albius [E/M]. Flower at dawn → closed by noon → pollinated or lost is the line of the morning [E]. Green and tasteless → killed → sweated → dried → rested → fragrant is the line of the cure [E]. Formula with vanilla → vanilla ketchup preferred decades later is the line of early comfort [E]. Rare spice → synthetic vanillin → vanilla as the word for plain is the line of the name [E/C]. Comfort taken → its makers forgotten is the degeneration, and comfort received → its hands named its integration [S].
 
 ### The Aloe Vera
-*Plant · kin - the Cactus, the Acacia, the Amaranth, and the Vanilla (VIII.6), the Herbalist (V.11), the Healer (V.9), ENVY and CARE (I.2), SURFACE (I.1), the Desert (VII.3), the Threshold (Door, Gate) (seed, VII.4), the Hearth (Home) (seed, VII.5), the Cemetery (VII.5), Saturn (II.1)*
+*Plant · kin - the Cactus, the Acacia, the Amaranth, and the Vanilla (VIII.6), the Herbalist (V.11), the Healer (V.9), ENVY and CARE (I.2), SURFACE (I.1), the Desert (VII.3), the Threshold (Door, Gate) (seed, VII.4), the Hearth (Home) (seed, VII.5), the Cemetery (VII.5), Saturn (II.1), the Healing Process (III.7)*
 
 The pup was pulled from the side of a big plant on the windowsill across the landing on the day she moved in, and handed over in a yoghurt pot wrapped in a carrier bag. For the new flat, the neighbour said at the door. It had four grey-green leaves and hardly any root. She put it on the kitchen sill above the cooker, because that was where the light was, and forgot it for most of a year.
 

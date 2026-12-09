@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 110 · [Index](00%20-%20Index%20and%20Map.md) · previous [107 Collective - Digital and Contemporary](107%20-%20Collective%20-%20Digital%20and%20Contemporary.md) · next [111 Backgrounds - Landscapes](111%20-%20Backgrounds%20-%20Landscapes.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Theory and method for the situation side of a reading - why settings count as archetypes, the eleven reading fields, pace types, the prospect-refuge grid, how backgrounds are read, and the relational card for a ground two people share.*
 
@@ -114,7 +114,7 @@ The eleven fields read a ground as one person stands on it. Many of the grounds 
 
 **The card.** Each line runs between two ends, and each end tends to call up certain figures [S].
 
-- *Mutual dependence* - how far each one's outcome rests on what the two do together, from two people who could each manage alone to two who cannot reach their best without the other. High dependence calls up the Lover (V.7) and the Caregiver (V.9), low dependence the Explorer (V.9) and the Hermit (seed, V.9).
+- *Mutual dependence* - how far each one's outcome rests on what the two do together, from two people who could each manage alone to two who cannot reach their best without the other. High dependence calls up the Lover (V.7) and the Caregiver (V.9), low dependence the Explorer (V.9) and the Hermit (V.9).
 - *Power* - who holds whose outcome, from an even hold to one person deciding what happens to both while the other has no say over their own. The top of a steep ground calls up the King and his Tyrant (V.2), the bottom the Victim and the Orphan (V.9).
 - *Conflict of interest* - whether one person's best is the other's worst, from interests that run together, where getting in step is all that is needed, to a pure contest. A contest calls up the Warrior (V.2) and the Destroyer (V.9), interests that run together the Community (VII.5).
 - *Future interdependence* - how far what is done now shapes what the two can do to each other later, from a single crossing to a bond that runs for decades. A short future calls up the Trickster (V.1) and the Other (V.1), a long one the Father (V.1) and the vow.

@@ -2,9 +2,9 @@
 
 > Archetypal Atlas · part 75 · [Index](00%20-%20Index%20and%20Map.md) · previous [74 Figures - The Classical Cast, Part Five](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md) · next [80 Figures - Subtle Practice](80%20-%20Figures%20-%20Subtle%20Practice.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
-*Layer V, section V.9 continued - the Zootechnician, the one who shapes living beings for human use, with the seeds of the cast still to be built.*
+*Layer V, section V.9 continued - the Zootechnician, the one who shapes living beings for human use, and the Hermit, the one who leaves the village to see, with the seeds of the cast still to be built.*
 
 ---
 
@@ -99,11 +99,72 @@ The figure speaks in "they're my girls", "it's a business, you can't get attache
 
 **Lines of transformation:** Selection → close breeding → a fixed type is Bakewell's line [E], and tarpan lost → *konik* bred back is Vetulani's [E]. Forceful handling → fear of people → less milk, and training → less fear → more milk is the stockperson's line [E]. Mother refuses → tied close at dusk → song → tears → the calf drinks is the line of the coaxing ritual [P]. Animal as living machine → animal whose fear changes its body is the line of the discipline from its founders to welfare science [C/E]. Herd → white winter → a father at the mine → a daughter learning to make a herd pay is the line of the dzud [E]. Number → name and name → list are the figure's two flips [S].
 
+### The Hermit
+*Figure · kin - the Mystic, the Nomad, the Noonday Demon, the Wizard, the Martyr, the Fool, and the Biologist (V.9), the Judge, the Thief, and the Servant (seeds, V.9), the Senex (V.1), the Lost Child (V.6), the Jnani (V.11), the Hermitage (Monastery) (VII.5), the Desert and the Mountain (VII.3), the Dark Night of the Soul (III.7), the Void and the Shiva (IV.1), Saturn (II.1), the Lighthouse (VIII.3), the Bear and the Puma (VIII.1), the Cactus (VIII.6), SHYNESS (I.2)*
+
+Matteo. Your mother says you have blocked everybody, me included, which is fair, so she will print this at the copy shop by the tram stop and put it under your door. If you are reading it, she did. I am not writing to get you out of your room. I want to say that first, in case you were about to stop reading. I am writing because I am in a room too, a bigger one, at two thousand three hundred metres, and there is nobody to tell about it.
+
+#### The first week
+
+Gianni's knee went in October and somebody had to sit with the dam through the winter, read the gauges morning and evening, radio the numbers down, keep the snow off the hut roof. I said yes before he had finished asking. Since your aunt died the flat has been loud with nothing, if that makes sense. The television on for company. Neighbours on the stairs being kind.
+
+Up here there is no television, and the first week was the worst week I can remember. The quiet went into my ears like water. I could hear my own blood. Everything I had kept down with the noise came up at once, your aunt, the hospital, a thing I said to your mother at the funeral that I have not taken back. I talked to the stove. I went out to read the gauges three times a day when twice was enough, just to have somewhere to go. My heart slowed down, I could feel it in the evenings, and in the same evenings I sat by the stove as lonely as I have ever been, with the two of them in the room together.
+
+#### The winter room
+
+Half an hour along the lake there is a mountain refuge, shut until June. By the custom of these mountains one room of it is never locked, the winter room, with blankets and a stove and a box of candles, for whoever arrives in the dark. I go and check it on Sundays.
+
+Two weeks ago I saw headlamps over there at nine at night and walked across with a thermos. Two young women on skis, caught by the dark, one with a hand gone white. We sat on the bunks and I held her fingers in my armpit while they told me about their jobs in Turin, and they left at first light. Nobody is allowed to lock that door. It belongs to whoever needs it. I have started oiling the hinges on Sundays, which nobody asked me to do.
+
+#### One bar
+
+To send these I walk twenty minutes up to the ridge, where the phone gets one bar if I hold it over my head. Last week while it loaded I read about young people in China who go up into the mountains to live as hermits in huts, like the old monks, and who come down once a week to a guesthouse to download films on its wifi. One of the old ones up there told a reporter that a mountain does not need to be high, so long as it has signal.
+
+I laughed out loud on the ridge, by myself, with my arm in the air. I brought the whole town up here with me, in my phone and in my head.
+
+#### What you can see from here
+
+At night, from the dam wall, you can see the whole valley, every village a little heap of lights, the road a string between them, a car moving along it very slowly. Everything I have ever done happened down there somewhere, and from up here it is all the size of a hand.
+
+I have been seeing things I could not see from inside them. For thirty years in the signal box I was alone too, and liked it, and called it a job. Your aunt did the talking for both of us, and when she died I lost my voice in rooms and blamed the rooms. And I have been angry with your mother for being tired, when she has every reason. I do not know what you see from your room. I would like to, if you ever want to say.
+
+#### Your note
+
+Your mother sent me a photograph of the paper you pushed back under the door. One line, in pencil. How cold is it at night.
+
+Minus nineteen last night, by the thermometer on the gauge house. The stove takes a log every two hours, so I sleep in pieces. In the morning the inside of the window has ferns of ice on it, and there is a raven that comes to the rail when I put the coffee grounds out, and looks at me sideways, and leaves. I have started saving him the crusts.
+
+#### March
+
+The road crews come in April, and Gianni in May. I find I do not want to go down. I am afraid of the bar, mostly, of somebody asking me what it was like and waiting for the answer. Some mornings I think I could stay up here for good, and I know that would be a different thing from a winter. I have started packing anyway, one box a day, slowly, so that I do not notice.
+
+#### Coming down
+
+I come down on the twelfth. On the Saturday I will take the train to Milan and climb your mother's stairs and sit on the floor outside your door, if that is all right with you. You do not have to open it. I will tell you about the raven through the wood. Your mother says she will leave a cushion out for my knees.
+
+#### The Hermit in a reading
+
+The archetype speaks in the language of withdrawal and of the view from outside. I need to get away from everyone, leave me alone, I've always been a loner, I can only think when I'm by myself, I'm going off grid, I don't want to see anyone, I haven't left the house in weeks, I'm better on my own, I came back and saw it all differently, I don't know how to come back. It shows itself in retreats, sabbaticals, solo journeys, and seasons of living alone after a death or a divorce, in night work and lone posts, in the pull toward a monastery, a cabin, or a hut, in a teenager or a grown child who will not leave a room, in people who switch off their phones or vanish from a group, in grief that wants no visitors, and in the return, when what was seen alone has to be carried back to a table of people. In an image it is the lantern held up on a height, the old man with the hourglass, the hut on the mountain, the cell, the unlocked winter room, the dark window of a shut-in, and the lights of a valley seen from above. The reader asks whether the solitude was chosen or fell on the asker, what it lets them see that the village hides, whether the door is latched from inside, who has been let in, how long the season is meant to last, and what they will carry back down, and to whom.
+
+#### The card
+
+**Core principle:** The Hermit is the principle of withdrawal for the sake of sight - the one who goes out of the village, for a season or a life, to see what can be seen only from outside it, who keeps an unlatched door at the edge, and who may carry a light back down, met as the lantern on the height, the recluse in a mountain hut, the poustinik whose door had no latch, and the shut-in whose door is locked from inside, and read in the atlas as the question of what a person can see only alone, and whether they can come back with it.
+
+**Purposes of appearance:** It appears in retreats, sabbaticals, solo journeys, and seasons of living alone after a death, a divorce, or a burnout, in lone work, night shifts, and remote posts, in the call to a contemplative or monastic life, in the wish to vanish, in withdrawal from friends, groups, or screens, in young people and adults who stop leaving their rooms, in grief that wants no visitors, in the return from solitude and its awkwardness, and when card IX of the tarot is drawn.
+
+**Dynamics & mechanics:** Bill Porter (Red Pine), *Road to Heaven: Encounters with Chinese Hermits* (1993), with his return of 2013, when he found several hundred where there had been dozens, Edward A. Burger's film *Amongst White Clouds* (2005, dated variously), Lin Qiqing in *Sixth Tone* (2019), who gives about six hundred hermits in the Zhongnan mountains, and Wang Shuangxing in *Southern People Weekly* (2018), who traces the rush of young people there to a web article of 2012 and quotes the monk Tianyu, a mountain need not be high so long as it has signal, give the hermits of Zhongnan [E/P]. Aat Vervoorn's *Men of the Cliffs and Caves* (1990), Fan Ye's motives for reclusion in the *Hou Hanshu*, and the Cold Mountain poems of Han Shan, whose dates are uncertain, give the Chinese tradition of the recluse [M/C]. Catherine de Hueck Doherty's *Poustinia* (1975) gives the poustinik of her Russian childhood, whose door had no latch and who dropped everything when a farmer needed his hay brought in before the rain [M/P]. The sayings of Amma Syncletica, that many who live in the mountains behave as if in the town and that one can be solitary in mind in a crowd, Manu 6.2 on the householder who sees his grandchild and goes to the forest, the Sufi *chilla* of forty days, the Camaldolese hermitages of Bielany in Kraków, founded in 1604, and the Irish *díseart* give other forms of chosen withdrawal [M]. Helen Farley (*A Cultural History of Tarot*, 2009) gives the old man of the Italian decks with his hourglass, later taken for a lantern, and Arthur Edward Waite (1909) the lantern with a star held on a height [M]. Thuy-vy Nguyen, Richard Ryan, and Edward Deci (*Personality and Social Psychology Bulletin*, 2018) found that fifteen minutes alone without devices lowers both the high pleasant and the high unpleasant feelings, bringing calm and for some loneliness, and relaxes those who chose it, Netta Weinstein, Matti Vuorre, Mark Adams, and Thuy-vy Nguyen (*Scientific Reports*, 2023) found in a diary of three weeks that the loneliness of a day spent alone fell away when the solitude was chosen while its gains in autonomy and lower stress stayed, Weinstein, Heather Hansen, and Nguyen (*Solitude*, 2024) give its kinds, Robert Coplan and colleagues (2019) give aloneliness, the distress of too little time alone, Christopher Long and James Averill (2003) the freedoms of solitude and the danger of its attraction, and Alexander Danvers and colleagues (2023) the point near three quarters of waking time alone beyond which loneliness is hard to avoid [E]. Saitō Tamaki (1998) gives *hikikomori*, Takahiro Kato, Shigenobu Kanba, and Alan Teo (*World Psychiatry*, 2020) its criteria, and Kato, Norman Sartorius, and Naotaka Shinfuku (2024) the Japanese government's estimate of 1.46 million people aged 15 to 64 [E]. Michael Finkel's *The Stranger in the Woods* (2017) gives Christopher Knight, twenty-seven years alone in the woods of Maine on what he stole, who said he lost his identity because there was no audience, a living person kept on the card [E]. The portrait rests on the winter room of the Alpine refuges, left unlocked through the closed season for whoever arrives, and on the guardians who keep high dams through the winter [P]. The mechanism is withdrawal from the field of others, which lowers arousal and quiets the social self so that what the noise covered comes up, grief, memory, and the shape of a life seen whole, and which turns to rest and sight when it is chosen and has a door, and to loneliness or entrapment when it is imposed or cannot be left [E/S]. The image schemas are NEAR-FAR, the village seen from the height, CONTAINER, the cell and the room, and PATH, out and back again (I.1), the substrate is SEEKING in the search and PANIC/GRIEF in the loneliness, with SHYNESS in the shadow (I.2), and the principle is Saturn, time and limit (II.1) [S]. ↔ The Hermitage (Monastery) (VII.5) is the ground the Hermit chooses, and the Desert and the Mountain (VII.3) the grounds that call a person out. The Mystic (V.9) seeks union and the Hermit distance, and the two often share a hut. The Nomad (V.9) leaves the village and keeps moving, and the Hermit leaves and stays put. The Noonday Demon (V.9) is the restlessness that visits the cell. The Jnani (V.11) asks who it is that is alone. The Senex (V.1) is the old order withdrawn into itself, and the Lost Child (V.6) the child who learned to disappear. The bipolarity runs between solitude chosen with a door and solitude that has locked itself, and the flip comes when the hut becomes the only place a person can bear, or when someone shut in a room lets one line out under the door.
+
+**Light pole:** Solitude chosen and given a season, quiet that lets what the noise covered come up, the village seen whole from the height, a door kept unlatched for whoever arrives, help given when a neighbour's hay has to come in, and a light carried back down to people who could not have seen it from inside.
+
+**Shadow pole:** The inflated face is the hermit as a superior - solitude worn as purity, contempt for the village, the hut made into an identity and a refuge from every claim, and the town carried up the mountain in the head. The deflated face is withdrawal that cannot return - the door locked from inside, a room not left for months or years, loneliness taken for peace, and a self that thins out when there is no one left to be anyone for.
+
+**Task of integration:** Go out to see, and leave the door unlatched. Integration asks a person to choose their solitude and give it a season, to let the quiet bring up what the noise kept down, to keep a door open for whoever arrives, to tell rest from hiding, and to carry what they saw back down to a table of people.
+
+**Lines of transformation:** Householder → grandchild seen → forest is Manu's line [M]. Village → hut at the edge → hay brought in → back to the hut is the poustinik's line [M/P]. Old man with the hourglass → hermit with the lantern is the line of card IX [M]. City → mountain hut → guesthouse wifi is the Zhongnan line of the present century [E]. Fifteen minutes alone → lower arousal → calm or loneliness is the deactivation line, with chosen → calm and imposed → loneliness as its fork [E]. Retreat → no return → *hikikomori* is the degeneration [E/S]. Withdrawal → sight → return with a light is the Hermit's own line [S].
+
 **Seeds for later entries**
 
 *From the wider gallery of readings.*
-
-**The Hermit** (seed) - Card IX with the lantern, the desert fathers, the *pustelnik* of the Polish forests, and Thoreau at Walden, solitude chosen for the sake of a light that can be carried back (the Hermitage, VII.5). The seed asks what can be seen only from outside the village.
 
 **The Servant** (seed) - The one who serves, from Isaiah's suffering servant to the steward of a great house, with Robert Greenleaf's servant-leader (1970) as its mature form and Myss's Slave, the will surrendered to another, as its shadow. The seed asks whom the service is really for.
 

@@ -2,13 +2,13 @@
 
 > Archetypal Atlas · part 116 · [Index](00%20-%20Index%20and%20Map.md) · previous [115 Backgrounds - Social and Built Grounds, Continued](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md) · next [117 Backgrounds - Events and Conditions, Continued](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer VII, section VII.6 - grounds defined by something happening, from the Victory to the Vigil. The section continues in part 117.*
 
 ---
 
-*Read each entry on the eleven fields defined in part 110 (VII.2), where the pace types and the prospect-refuge grid also live. The Abundance, the Birth, and the Vigil are written in the full form, and the grounds kept to their fields are seeds for full entries.*
+*Read each entry on the eleven fields defined in part 110 (VII.2), where the pace types and the prospect-refuge grid also live. The Abundance, the Birth, the Defeat, and the Vigil are written in the full form, and the grounds kept to their fields are seeds for full entries.*
 
 ## VII.6 Events and conditions [M/C]
 
@@ -78,17 +78,77 @@ The ground speaks in we did it, I finally won, they can't touch me now, I proved
 **Lines of transformation:** Struggle → turning → trophy → weathered trophy is the line of the *tropaion* [M]. Victory → triumph → whisper → return to the ranks is the line of the Roman rite [M]. Victory → Pyrrhic ruin is Pyrrhus's degeneration [E]. Victory → victory disease → defeat is the line from the conquests of 1942 to Midway [E]. Victory → generosity → peace is the line of Appomattox [E]. Victory → contested credit → national myth is the line of the Miracle on the Vistula [E]. Victory → Abundance is consolidation, and Victory → Icarus arc the rise and fall [S]. Resolve → Victory → the hound cooked is the line of the Gallbladder (I.5) [M].
 
 ### The Defeat
-- *Light* - humility, recalibration, the end of a wrong road, a descent that teaches
-- *Shadow* - humiliation, despair, the identity of the loser
-- *Pace* - sudden, then viscous
-- *Prospect / refuge* - low prospect, low refuge
-- *Opportunities* - learning, release from a false goal, the death of the Hero (V.1)
-- *Conditions* - loss of resources and status, shame
-- *Asks* - honest assessment, grief, regrouping
-- *Inhabitants* - the Defeated, the Victor, the Comforter, the Critic
-- *Signs* - loss, rejection, failure
-- *Exit* - recovery (the Man in a Hole arc), or permanent withdrawal from the field
-- *Mistaken for* - final death, when it is the mortificatio that precedes the next form (III.2)
+*Event ground · kin - the Victory, the Betrayal, the Contest (Tournament), the Reckoning, the Truce, the Siege, and the Aftermath (VII.6), the Crisis (VII.9), the Arena (Stage) (VII.5), Man in a hole (III.6), Release (Ω) (III.4), the Nigredo (III.2), the Victim (V.9), SHAME-HUMILIATION (I.2), PLUS-MINUS (I.1)*
+
+The numbers on the screen at the back of the community hall stop moving a little after eleven. Liz has been watching them all night with a paper cup of water in her hand, and for two hours they have swung, her name up, his name up, and now the last poll is in and they do not swing any more. Two hundred and twelve. Somebody behind her says oh, under their breath, and then nobody says anything. She feels the floor tilt a few degrees toward the stage. Her face goes hot and her hands go cold, and she puts the cup down very carefully on a stacking chair, as if it were the cup that might break.
+
+#### The call
+
+There is a speech in her jacket pocket. She wrote it on Sunday, the one where she thanks everyone and says the real work starts tomorrow. She goes into the kitchen behind the hall, where the volunteers' sandwiches are curling under plastic wrap, and calls the man who has just beaten her. He picks up on the first ring. She hears a room full of cheering behind him go quiet as he walks out of it. She says congratulations, Dave, and means about half of it, and he says thank you, Liz, it was close, it was a good race, and they are both very polite, the way people are at a car accident.
+
+Then she turns the speech over and writes a different one on the back, standing at the counter, and goes out and reads it to forty people who have given her their evenings since March. Afterwards it is the call she cannot get out of her head, and not the speech.
+
+#### The morning after
+
+She goes to the bakery at eight because she always goes to the bakery at eight. The woman at the counter, who had her sign in the window, gives her a cinnamon bun and will not take money for it, and a man she has known since school looks at the bread very hard until she has gone. Out on the sidewalk she finds she is walking smaller, shoulders in, the way she walked at fourteen. Everywhere in the town is a place where somebody saw her lose.
+
+#### Two hundred and twelve
+
+For a month she does arithmetic in bed. Two hundred and twelve is the curling club she never went to. It is the answer about the arena in the second debate, which she knew was wrong while she was still giving it. It is the Saturday she spent at her son's tournament instead of knocking on doors on the east side. It is one more week. She does the sums again in the morning, in the shower.
+
+Her husband says nobody remembers the debate. She knows he is right and she cannot stop.
+
+#### More was lost at Mohács
+
+Her father-in-law, Laci, who is eighty-four and came over as a boy after the rising in Budapest was put down, comes to Sunday dinner and watches her not eat. At the end of the meal he pats her hand and says, in Hungarian and then in English for her, more was lost at Mohács. It is what his mother used to say when he dropped a plate. A battle, he says with his mouth full, that the Hungarians lost to the Turks, king and all, five hundred years ago.
+
+She laughs, for the first time in a week, and then she cries, and he goes on eating his cake.
+
+#### The third week
+
+In the third week she does not get up. She lies with the curtains shut and the phone face down and hears the town going on without her outside, the garbage truck, the school buses, a dog. She thinks there is no way out of this, that she cannot live in a place where everyone knows. Her sister drives over from Hamilton without being asked and makes her shower and takes her to the doctor, who asks her straight out whether she has thought of not being here at all. She says no, and it is true, and then she cries in the parking lot for ten minutes while her sister holds her purse.
+
+#### The handshake line
+
+Her son's peewee team loses the final the same month, four to one, on a Saturday morning in the cold of the rink. When the buzzer goes, the boys who have lost skate slowly into a line, their faces shining with snot and fury, and pass the boys who have won, touching gloves with every one of them, good game, good game, all the way down. Her son is the last in the line. He cries in the car with his helmet still on. She drives him home and does not tell him it does not matter, and when they pull into the driveway he says, through the visor, that he wants a burger.
+
+#### Question period
+
+In February she goes to the council meeting and sits in the public seats, third row, in her good coat. Dave is in the chair she wanted. He sees her and nods. When the clerk calls question period she gets up and walks down the aisle toward the microphone.
+
+#### The Defeat in a reading
+
+The archetype speaks in the language of losing in front of others. I lost, we were beaten, it was so close, if only I'd, everyone saw, I can't show my face, I'm a loser, I'll never try again, it was rigged, I have to ring and congratulate him, more was lost at Mohács, I'm picking myself up, we'll be back. It shows itself after lost elections, matches, finals, court cases, custody hearings, tenders, auditions, and promotions, after a business goes under or a campaign fails, in the night of the count and the morning after, in the call or the handshake owed to the winner, in counterfactual sums that will not stop, in shame that shrinks the body in the street, in grudges, recounts, and claims of theft, in a defeat that a family or a people keeps as its story, and in the first time a person stands up again in the same room. In an image it is a scoreboard that has stopped, a speech turned over and rewritten on the back, a line of beaten players touching gloves, a battlefield walked afterwards with bread and water, an old proverb of a lost battle said over a dropped plate, and a microphone in the aisle. The reader asks what was lost and in front of whom, whether the loss has been named and grieved, what the asker owes the winner and what the winner owes them, which counterfactual they keep running, whether the defeat has turned into a trap with no way out, what false goal it may have ended, and when they mean to step back into the field. A defeat that has turned into entrapment, with no way out, no point, or thoughts of not being here, goes to a doctor or a crisis line the same day.
+
+#### The ground in eleven fields
+
+- *Light* - humility and recalibration, the end of a wrong road, a descent that teaches, the concession that lets a town or a team go on as one, the company of those who have lost before, and a loss that frees a person from a goal they never truly wanted
+- *Shadow* - humiliation, despair, the identity of the loser taken on whole, the counterfactual sum run every night, the grudge, the claim that it was stolen, a defeat made into a people's sacred wound, and defeat turned into entrapment
+- *Pace* - sudden, a single hour in which the numbers stop moving, then viscous, weeks in which the body slows, the street feels watched, and days are measured in what was lost
+- *Prospect / refuge* - low prospect, low refuge, the future seen only through the loss and nowhere in the town where nobody saw, widening as the people who did not leave are let back in
+- *Opportunities* - learning, release from a false goal, honest assessment of what went wrong, the death of the Hero (V.1) and the person under the role, the dignity of conceding well, and a return to the field on new terms
+- *Conditions* - loss of resources, status, and face, a winner who must be acknowledged, witnesses, shame, a body flooded and then emptied, and a community that has to keep living together
+- *Asks* - honest assessment, grief, the call or the handshake owed to the winner, rest, letting others in, regrouping, and a measured first step back into the same room
+- *Inhabitants* - the Defeated, the Victor, the Comforter who walks the field afterwards with bread and water, the Critic, the supporter who wants a recount and a grievance, the old one who has lost worse, and the child who watches how the loss is borne
+- *Signs* - loss, rejection, failure, a stopped scoreboard, "if only", "I can't show my face", a speech rewritten on the back of another, walking smaller, curtains drawn by day, and a proverb about a battle five centuries old
+- *Exit* - recovery along the arc of Man in a hole (III.6), a return to the field, a new field chosen, permanent withdrawal from the field, or, where defeat has hardened into entrapment, help sought the same day
+- *Mistaken for* - final death, when it is the mortificatio that precedes the next form (III.2). The Betrayal (VII.6) is a loss inside a bond, and the Defeat a loss in a contest whose rules both sides accepted. The Crisis (VII.9) is the hour of decision, and the Defeat its verdict.
+
+#### The six fields
+
+**Core principle:** The Defeat is the principle of the contest lost in front of others - the ground a person, a team, or a people stands on after the count has stopped, where the body sinks, the street watches, and the mind runs its sums, and where the loss, owned and conceded, can end a wrong road and keep a community whole, or, refused or swallowed whole, harden into grievance or entrapment, met as the call made to the winner, the line of beaten players touching gloves, a proverb of a battle lost five hundred years ago, and a song of a battlefield walked with bread and wine, and read in the atlas as the question of what was lost, before whom, and how a person comes back into the field.
+
+**Purposes of appearance:** It appears after lost elections, matches, finals, court cases, custody hearings, tenders, auditions, interviews, and promotions, after a business fails or a cause is beaten, in national and family stories built around a lost battle, in the shame and the counterfactual thinking that follow, in grudges, recounts, and claims of a stolen result, in depression and in the turn from defeat to entrapment, and in the first return to the field.
+
+**Dynamics & mechanics:** Paul Gilbert and Steven Allan ("The role of defeat and entrapment (arrested flight) in depression", *Psychological Medicine*, 1998) give the Defeat and Entrapment Scales, with defeat linked to depression beyond hopelessness, and Rory O'Connor (*Crisis*, 2011) and O'Connor and Olivia Kirtley (*Philosophical Transactions of the Royal Society B*, 2018) give the integrated motivational-volitional model, in which defeat and humiliation, through entrapment, raise the risk of suicidal thinking, and in which belonging, support, coping, and problem-solving weaken the step, so that entrapment is a path with exits and not a fate, with the World Health Organization's guidance for media (2023) behind the line on help in the reading [E]. Sam Golden and colleagues (*Nature Protocols*, 2011) give social defeat in mice, after which most avoid others and about a third stay resilient though still anxious, Yuying Hsu and Larry Wolf (*Animal Behaviour*, 1999) the loser effect in the mangrove killifish, Lee Dugatkin (1997) a model of it, and Yan, Smith, Filice, and Dukas (*Animal Behaviour*, 2024) a meta-analysis in which prior losers lose about two thirds of their next contests and loser effects are no stronger than winner effects [E]. Allan Mazur and Alan Booth (1998) give testosterone falling in losers, and Shawn Geniole and colleagues (*Hormones and Behavior*, 2017) show the effect small, clearer in real contests than in the laboratory, and near nothing among women in the laboratory, with fans of losing teams falling too (Bernhardt and colleagues, 1998) [E]. Victoria Medvec, Scott Madey, and Thomas Gilovich (*Journal of Personality and Social Psychology*, 1995) give the silver medallist less happy than the bronze, McGraw, Mellers, and Tetlock (2005) and Allen, Knipler, and Chan (2019) the failures to repeat it, and Hedgcock, Luangrath, and Webster (2021) its partial return, so that what holds is the silver medallist's if only [E]. Christopher Anderson, André Blais, Shaun Bowler, Todd Donovan, and Ola Listhaug (*Losers' Consent*, 2005) show that democratic regimes depend on the losers consenting to their loss, Adam Przeworski (1991) calls democracy the system in which parties lose elections, Paul Corcoran (*Political Communication*, 1994) reads the concession speech as a formula performed under great stress, and Peter Esaiasson, Sveinung Arnesen, and Hannah Werner (*Comparative Political Studies*, 2023) find that a good loser's message from a voter's own leader raises the losers' sense that the process was fair [E/C]. The Hungarian *több is veszett Mohácsnál*, more was lost at Mohács, from the battle of 29 August 1526 in which King Louis II drowned in the Csele stream in flight, said half in jest as bitter consolation, found in János Arany's poem of 1856 after István Széchenyi's all was lost at Mohács (1841), and older as more was lost at Buda (Gábor O. Nagy, *Mi fán terem?*, 1979), gives the proverb of the portrait [P/M]. The songs of Kosovo in Vuk Karadžić's collection give Prince Lazar's choice of the heavenly kingdom, the earthly one being brief, and the Kosovo Maiden, who walks the field on Sunday morning with white bread and red wine, washes and feeds the living, and learns from the dying standard-bearer Pavle Orlović that her three betrothed have fallen where the blood rose to the stirrup, and Thomas Emmert (*Serbian Golgotha*, 1990) shows how the defeat of Vidovdan became the centre of a people's hope and resurrection, the myth taking its mature form only in the nineteenth century [M/C]. Ivan Morris (*The Nobility of Failure*, 1975) gives the Japanese love of the noble loser and *hōgan-biiki*, sympathy for the Lieutenant Yoshitsune, first attested in a verse of 1638, the beaten teams of Kōshien give the soil scooped from the infield while the winners sing, and the shogi player who ends the game by saying *makemashita*, I have lost, gives the loss spoken by the loser [M/P]. Yeghishe gives the Armenian defeat of Avarayr in 451, kept as a feast, and the saying that death not understood is death and death understood is immortality [M]. Samuel Beckett (*Worstward Ho*, 1983) gives "Try again. Fail again. Fail better.", a passage that goes on to fail worse [C]. The handshake line of ice hockey, kept by custom without a rule, gives the losers' passage past the winners [P]. The portrait rests on a municipal election lost by two hundred and twelve votes in a small Ontario town, the concession call, and a family with roots in the Hungary of 1956 [P]. The mechanism is a social rank lost in public, which lowers arousal and drive, turns attention to the counterfactual, and pulls the body into the posture of submission, and which resolves through grief, acknowledgement of the winner, and a return to the field, or hardens through humiliation and entrapment into grievance or despair [E/S]. The image schemas are VERTICALITY in the fall, PLUS-MINUS in the score, and PATH in the road ended (I.1), the substrate is SHAME-HUMILIATION and PANIC/GRIEF, with RAGE in the grudge (I.2) and Status (I.3), and the principles are Mars, the contest, and Saturn, the verdict and its weight (II.1) [S]. ↔ The Victory (VII.6) is the same turning seen from the other side. The Betrayal (VII.6) is a loss inside a bond, and the Defeat a loss in a contest. The Crisis (VII.9) is the hour of decision, and the Defeat may be its verdict. Man in a hole (III.6) is the arc of the way out, and the Nigredo (III.2) the blackening a defeat can open. SHAME-HUMILIATION (I.2) is the affect the ground runs on, and the Victim (V.9) the figure a defeated person may become if the loss is made an identity. The bipolarity runs between a defeat owned and a defeat refused or swallowed whole, and the flip comes when a loser concedes and the field stays whole, or when a loss is turned into a grievance or a trap.
+
+**Light pole:** A loss named and grieved, the winner acknowledged, a wrong road ended, the old ones who have lost worse laughing with the young, a line of beaten players touching gloves, and the first question asked again in the same room.
+
+**Shadow pole:** The inflated face is the defeat refused - it was stolen, the recount without end, the grudge kept for a generation, and a lost battle made a people's sacred wound and a claim on others. The deflated face is the defeat swallowed whole - I am a loser, the curtains drawn, the sums run every night, withdrawal from every field, and defeat hardened into entrapment.
+
+**Task of integration:** Concede, grieve, and come back. Integration asks a person to say what was lost and before whom, to make the call or the handshake owed to the winner, to let the sums stop, to let others in, to tell a defeat from a trap and seek help the same day when it has become one, and to step back into the field when they are ready, on terms of their own.
+
+**Lines of transformation:** Count → defeat → concession → the field kept whole is the line of losers' consent [E]. Defeat → entrapment → despair is the degeneration that help interrupts, and defeat → support → recovery its turning [E]. Battle lost → king drowned → more was lost at Mohács → a dropped plate is the line of the Hungarian proverb [P/M]. Battle lost → heavenly kingdom chosen → the defeat as a people's centre is the Kosovo line [M]. Final lost → line of handshakes → good game is the line of the rink [P]. Loss → shame → withdrawal → return is the arc of Man in a hole [S].
 
 ### The Siege
 - *Light* - endurance, solidarity, holding what matters

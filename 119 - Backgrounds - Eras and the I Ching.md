@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 119 · [Index](00%20-%20Index%20and%20Map.md) · previous [118 Backgrounds - Seasons and Weather](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md) · next [120 Layer VIII - Symbols](120%20-%20Layer%20VIII%20-%20Symbols.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer VII continued, sections VII.9 and VII.10 - the collective eras with the Apocalypse and the Crisis, and the sixty-four I Ching situations, each with what it asks.*
 
@@ -84,7 +84,7 @@ A reader meets the ground in "my world has ended", "nothing will ever be the sam
 **Lines of transformation:** Before → the hour → after is the ground's own succession. Empire → empire judged is the line of Daniel and of John, the eternal shown to be temporary [M]. Prophecy → disappointment → a new church is the line of the Millerites, some of whom became the Adventists [E]. Apocalypse with a kingdom → bare apocalypse is Anders's degeneration, the end stripped of its unveiling [C]. Catastrophe within → world destroyed → world rebuilt is Freud's line of Schreber [C]. "After this nothing happened" → radical hope is Lear's maturation, a future entered before it can be pictured [C]. Ragnarök → the green earth is the Norse cycle [M], and the Tower → the Star the same passage in the Major Arcana (III.8) [M].
 
 ### The Crisis
-*Collective era · kin - the Apocalypse, the Interregnum, the four turnings, and Acceleration (VII.9), the Eclipse (VII.8), the Trial (Judgment), the Plague (Contagion), the Siege, the Revolution (Uprising), and the Aftermath (VII.6), the Spirit of the Times (VI.4), Policy Resistance (VI.2), Release (III.4), the Initiation (III.1), the Healer and the Herald (V.9), King and Sovereign (V.2), Mars and Pluto (II.1), FEAR and CARE (I.2), the Nigredo (III.2), the Wild Card (VIII.3), the Golden Age (a personal peak) (VII.6), the Diagnosis (VII.6), CYCLIC CLIMAX (I.1)*
+*Collective era · kin - the Apocalypse, the Interregnum, the four turnings, and Acceleration (VII.9), the Eclipse (VII.8), the Trial (Judgment), the Plague (Contagion), the Siege, the Revolution (Uprising), and the Aftermath (VII.6), the Spirit of the Times (VI.4), Policy Resistance (VI.2), Release (III.4), the Initiation (III.1), the Healer and the Herald (V.9), King and Sovereign (V.2), Mars and Pluto (II.1), FEAR and CARE (I.2), the Nigredo (III.2), the Wild Card (VIII.3), the Golden Age (a personal peak) (VII.6), the Diagnosis (VII.6), CYCLIC CLIMAX (I.1), the Defeat (VII.6), the Healing Process (III.7)*
 
 For six days the river rose a few centimetres an hour, and by the sixth our street had learned words it never needed before, crest, levee, the gauge at the bridge. We checked the gauge on our phones the way you check a sleeping baby. Nobody went to work. The school car park became a place where strangers filled sandbags in a line, passing them hand to hand to a lorry, and the man from number twelve, whom most of us knew only as the one who never cut his hedge, turned out to know how to stack them so they would hold. Everything was happening at once. Under all of it we knew that the water would come over the bank or it would not, and that on Thursday night we would find out which.
 

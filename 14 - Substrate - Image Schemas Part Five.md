@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 14 · [Index](00%20-%20Index%20and%20Map.md) · previous [13 Substrate - Image Schemas, Part Four](13%20-%20Substrate%20-%20Image%20Schemas%20Part%20Four.md) · next [16 Substrate - The Affective Systems](16%20-%20Substrate%20-%20The%20Affective%20Systems.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer I, section I.1 continued - the schema of the many seen as a mass or as countable ones, MASS-COUNT, the schema of the bounded thing, OBJECT, and the schema of many things gathered into one, COLLECTION, which close the schemas of the table, the schema of the doer, AGENCY, the schema of the stain and the washing, CLEAN-DIRTY, the round with no start and no end, MOVEMENT IN LOOPS, and the sign every schema carries, PLUS-MINUS, with the seeds of SCALE, MATCHING, and CONTACT and of sixteen more, the finer forms of PATH, the transformations, CAUSE, SUBSTANCE, REMOVAL, and COMPLEXITY. The primary affective systems follow in part 16.*
 
@@ -365,7 +365,7 @@ The schema speaks in the language of going round. It speaks in round and round, 
 **Lines of transformation:** Straight walk → sun hidden → curve unfelt → own track crossed → sun seen → straight again is the line of the lost walker [E]. Ring line → no recovery time → delay carried round → loop cut open into a line with an end is the line of the transit operator [E/P]. Pig → snake → rooster → pig, each biting the next, is the hub of the wheel of becoming [M]. Ring → detour with an end → rest → ring again is the line of the bus [S]. Comfort with no end → wheel → trap is the degeneration, and trap → a step off at any stop its release [S].
 
 ### PLUS-MINUS
-*Image schema · kin - VERTICALITY, BALANCE, FULL-EMPTY, CENTER-PERIPHERY, PART-WHOLE, NEAR-FAR, and CLEAN-DIRTY (I.1), SCALE (seed, I.1), MOVEMENT IN LOOPS (I.1), VALENCE (seed, I.2), SEEKING, FEAR, and SHAME-HUMILIATION (I.2), Status (I.3), Libra (II.4), Inflation (III.3), the Inner Critic (V.5), the Judge (seed, V.9)*
+*Image schema · kin - VERTICALITY, BALANCE, FULL-EMPTY, CENTER-PERIPHERY, PART-WHOLE, NEAR-FAR, and CLEAN-DIRTY (I.1), SCALE (seed, I.1), MOVEMENT IN LOOPS (I.1), VALENCE (seed, I.2), SEEKING, FEAR, and SHAME-HUMILIATION (I.2), Status (I.3), Libra (II.4), Inflation (III.3), the Inner Critic (V.5), the Judge (seed, V.9), the Defeat (VII.6)*
 
 The light through the blind is grey, and I have put a minus on the day before my eyes are properly open. It lies on me like the weight of the duvet. Then the radio says the rain will clear before lunch, and something in my chest lifts. I still haven't looked out of the window.
 

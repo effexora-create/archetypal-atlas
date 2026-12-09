@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 08 · [Index](00%20-%20Index%20and%20Map.md) · previous [07 Concept Finder](07%20-%20Concept%20Finder.md) · next [10 Layer I - Substrate](10%20-%20Layer%20I%20-%20Substrate.md)
 >
-> Generated from the entries by `_tools/build_finder.py`. Last generated 2026-12-08. Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md).
+> Generated from the entries by `_tools/build_finder.py`. Last generated 2026-12-09. Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md).
 
 *Front matter - the second half of the concept finder, the phrases a client uses, layer by layer, each pointing to the entry that speaks in it. The methods, the alphabet, and the situations of a life stand in [part 07](07%20-%20Concept%20Finder.md).*
 
@@ -113,9 +113,11 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I saw what I was doing · I can't believe I was that person · it hit me · I need to make it right* → [the Metanoia](35%20-%20Processes%20-%20Narrative%20Arcs%20and%20Journey%20Templates.md#the-metanoia) (III.7)
 - *everyone's looking at me · I don't know who I am around them · I'm different with every group · I can't be myself there* → [the Thespian at the Oasis](36%20-%20Processes%20-%20Journey%20Templates%20Continued.md#the-thespian-at-the-oasis) (III.7)
 - *I don't know who I am anymore · the old life doesn't fit · I had to leave · I can't go back* → [the Wanderer in the Cocoon](36%20-%20Processes%20-%20Journey%20Templates%20Continued.md#the-wanderer-in-the-cocoon) (III.7)
+- *I know what I'm here to do and now I need the form · I've mastered this and it has become too small · people keep asking me to teach · my work wants to become something new* → [the Artisan in the Wild Orchard](36%20-%20Processes%20-%20Journey%20Templates%20Continued.md#the-artisan-in-the-wild-orchard) (III.7)
 - *I need to walk this off · I made a vow · I have to go there · it was the hardest and the best thing I ever did* → [the Pilgrimage](36%20-%20Processes%20-%20Journey%20Templates%20Continued.md#the-pilgrimage) (III.7)
 - *I died and came back · I saw my whole life · I didn't want to return · they said it wasn't my time* → [the Near-Death Experience](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-near-death-experience) (III.7)
 - *I'm forty and I still feel like a teenager · I don't know what I'm for · I've done everything I was supposed to · I need to leave this life* → [the Eco-soulcentric Stages](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-eco-soulcentric-stages) (III.7)
+- *I just want to be back to normal · two weeks and I'll be good as new · I'm worse than when I started · it's taking forever* → [the Healing Process](37%20-%20Processes%20-%20Journey%20Templates%20Part%20Three.md#the-healing-process) (III.7)
 - *that's karma · what goes around comes around · I must have done something to deserve this · I'm paying for it now* → [the Karma](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md#the-karma) (III.9)
 - *it speaks in my whole life keeps coming back to me · I keep thinking about the year when · if only I had · was it worth it* → [the Life Review](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md#the-life-review) (III.9)
 
@@ -124,6 +126,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *who am I really · under all of it · my higher self · my essence* → [the Monad](40%20-%20Layer%20IV%20-%20Creation.md#the-monad) (IV.1)
 - *I need to be alone · I don't want anything · let it all burn · I can hold it* → [the Shiva](40%20-%20Layer%20IV%20-%20Creation.md#the-shiva) (IV.1)
 - *someone had to pay for it · I gave up everything for this family · it was me or the project · they always blame me* → [the First Victim](40%20-%20Layer%20IV%20-%20Creation.md#the-first-victim) (IV.1)
+- *it all fell apart at once · the vision was too big for my life · I'm picking up the pieces · I keep finding light in strange places* → [the Shattering of the Vessels and Repair](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#the-shattering-of-the-vessels-and-repair) (IV.1)
 - *I need space · I can't breathe in this · we were never apart · I had to be the one who said it* → [the World Parents (separation)](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#the-world-parents-separation) (IV.1)
 - *something came from us that neither of us could make · we made each other · it was like coming home · the world opened when we met* → [the Hieros Gamos](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#the-hieros-gamos) (IV.1)
 - *it didn't work again · I'm starting from scratch · the first time was a disaster · I've had three careers* → [the Abortive Attempts](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#the-abortive-attempts) (IV.1)
@@ -179,6 +182,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I need someone to show me · I learned everything from her · I'm always the one explaining · nobody ever taught me* → [the Teacher and the Student](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-teacher-and-the-student) (V.9)
 - *don't mind me · I'll eat later · someone has to do it · after everything I've done* → [the Martyr](74%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Five.md#the-martyr) (V.9)
 - *they're my girls · it's a business, you can't get attached · I know every one of them · the numbers don't lie* → [the Zootechnician](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-zootechnician) (V.9)
+- *I need to get away from everyone · leave me alone · I've always been a loner · I can only think when I'm by myself* → [the Hermit](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-hermit) (V.9)
 - *I saw a light that knew me · I was loved without conditions · I was shown my whole life · they told me to go back* → [the Being of Light](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md#the-being-of-light) (V.11)
 - *something was in the room · I couldn't move · it sat on me · there was a shadow in the corner* → [the Being of Darkness](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md#the-being-of-darkness) (V.11)
 - *I wrote it all down · I need to keep track · it isn't fair · what goes around comes around* → [Thoth and Ma'at](82%20-%20Figures%20-%20Subtle%20Practice%20Part%20Three.md#thoth-and-maat) (V.11)
@@ -219,6 +223,7 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *I keep coming back to the same issues · I'm going round in circles · just when I'm close it slips away · I'm lost* → [the Labyrinth](113%20-%20Backgrounds%20-%20Thresholds%20and%20Passages.md#the-labyrinth) (VII.4)
 - *it's only for a night · it's temporary · I'm between places · I'm just a temp* → [the Inn (Waystation)](114%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds.md#the-inn-waystation) (VII.5)
 - *we did it · I finally won · they can't touch me now · I proved them all wrong* → [the Victory](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-victory) (VII.6)
+- *I lost · we were beaten · it was so close · if only I'd* → [the Defeat](116%20-%20Backgrounds%20-%20Events%20and%20Conditions.md#the-defeat) (VII.6)
 - *those were the days · we were happy and didn't know it · I peaked at thirty-five · it'll never be like that again* → [the Golden Age (a personal peak)](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-golden-age-a-personal-peak) (VII.6)
 - *I never saw it coming · I should have known · how could she · I'll never trust anyone again* → [the Betrayal](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-betrayal) (VII.6)
 - *it speaks in they found something · I have · they said it's · I can't remember what he told me* → [the Diagnosis](117%20-%20Backgrounds%20-%20Events%20and%20Conditions%20Continued.md#the-diagnosis) (VII.6)
@@ -245,6 +250,8 @@ The phrases come from the paragraph of each entry that says what the archetype s
 - *swear it · I'll never forget this · god help you if you break it · I'll hold you to that* → [the Nail Figure](124%20-%20Symbols%20-%20Made%20Things.md#the-nail-figure) (VIII.3)
 - *what goes around comes around · it all comes back to me · I keep circling the same thing · I give and give and nothing comes back* → [the Torus](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-torus) (VIII.4)
 - *I'm fine · don't worry about me · I don't need anything · I'd rather give than get* → [the White Hole](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-white-hole) (VIII.4)
+- *I'm in knots · my stomach's in a knot · it's so tangled I don't know where to start · the harder I pull the tighter it gets* → [the Knot](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md#the-knot) (VIII.4)
+- *someone has to stay · I'm the one who didn't leave · they all steer by me · if I go who will* → [the Acacia](126%20-%20Symbols%20-%20Plants.md#the-acacia) (VIII.6)
 - *I just need to take the edge off · it helps me sleep · it's the only thing that helps the pain · I'm just chilling* → [the Cannabis](127%20-%20Symbols%20-%20Plants%20Continued.md#the-cannabis) (VIII.6)
 - *I need to see it clearly · I have to go there myself · I want to be shown · it's a long road* → [the Peyote](127%20-%20Symbols%20-%20Plants%20Continued.md#the-peyote) (VIII.6)
 - *some things never fade · I'll love her forever · it's still with me after all these years · I want to be remembered* → [the Amaranth](127%20-%20Symbols%20-%20Plants%20Continued.md#the-amaranth) (VIII.6)

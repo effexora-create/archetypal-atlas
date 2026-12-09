@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 124 · [Index](00%20-%20Index%20and%20Map.md) · previous [123 Symbols - Fungi and Living Processes](123%20-%20Symbols%20-%20Fungi%20and%20Living%20Processes.md) · next [125 Symbols - Patterns and the Image](125%20-%20Symbols%20-%20Patterns%20and%20the%20Image.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer VIII, section VIII.3 - made things, the Helicopter, the Lighthouse, the Cage, the Doll, the Hourglass, the Drum, the Mask, and the Wild Card, with the seeds of the section. Patterns and forms and the image itself follow in part 125.*
 
@@ -497,7 +497,7 @@ The figure speaks in "I'm the wild card", "nobody knows what I'll do", "I can fi
 **Lines of transformation:** Right bower → left bower → best bower → joker → wild is the card's history [E]. Blank tile → any letter → no points is the line of the free value [E]. Wild card added → three of a kind made more often → ranking reversed → reversed again is Gadbois's line [E]. Pattern → read by the opponent → randomised → unreadable is the minimax line [E]. Twenty-four runes → a blank stone → a quarrel over the rules is the line of the blank rune [P]. Held → played at the end → the winning hand is the joker's line in a game and in a life [S].
 
 ### The Nail Figure
-*Made thing · kin - the Doll, the Mask, and the Cage (VIII.3), the Mark, the Ring, and the Sword (seeds, VIII.3), the Knot (seed, VIII.4), the Library and the Museum (VII.5), the Betrayal (VII.6), the Trial (Judgment) (VII.6), the Crossroads (VII.4), the Avenger and the Judge (seeds, V.9), the Ancestor (V.6), Han (VI.1), Libra (II.4), RAGE (I.2), Self-protection (I.3), LINK (I.1)*
+*Made thing · kin - the Doll, the Mask, and the Cage (VIII.3), the Mark, the Ring, and the Sword (seeds, VIII.3), the Knot (VIII.4), the Library and the Museum (VII.5), the Betrayal (VII.6), the Trial (Judgment) (VII.6), the Crossroads (VII.4), the Avenger and the Judge (seeds, V.9), the Ancestor (V.6), Han (VI.1), Libra (II.4), RAGE (I.2), Self-protection (I.3), LINK (I.1)*
 
 Her brother has his hand flat on the kitchen table, and he makes her say it back to him. If I drink again, you don't pick up the phone. She says it. He has heard versions of it from her for three years, and this time he wants it in words he can hold her to, so he makes her say it twice, and then he goes home and she sits there feeling something go into her that will not come out on its own.
 

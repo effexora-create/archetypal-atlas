@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 114 · [Index](00%20-%20Index%20and%20Map.md) · previous [113 Backgrounds - Thresholds and Passages](113%20-%20Backgrounds%20-%20Thresholds%20and%20Passages.md) · next [115 Backgrounds - Social and Built Grounds, Continued](115%20-%20Backgrounds%20-%20Social%20and%20Built%20Grounds%20Continued.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
 
 *Layer VII, section VII.5 - communities, institutions, houses, and the places people build or gather in, continued in part 115.*
 
@@ -418,7 +418,7 @@ A reader meets the Laboratory in it's just an experiment, I'm testing it, I'll s
 - *Mistaken for* - the Community. The Ship has a mission and an end date.
 
 ### The Inn (Waystation)
-*Social ground · kin - the Hearth (Home), the Community, the City, the Marketplace, the Exile (Foreign Land), the Sanatorium (Hospital), the Waiting Room (Limbo), and the Bathhouse (VII.5), the Road and the Crossroads (VII.4), the Pilgrimage (III.7), Reorganization (α) (III.4), the Nomad and the Storyteller (V.9), the Other (V.1), the Parasite (VI.3), the Genius Loci (VI.4), Affiliation (I.3), CONTAINER and NEAR-FAR (I.1)*
+*Social ground · kin - the Hearth (Home), the Community, the City, the Marketplace, the Exile (Foreign Land), the Sanatorium (Hospital), the Waiting Room (Limbo), and the Bathhouse (VII.5), the Road and the Crossroads (VII.4), the Pilgrimage (III.7), Reorganization (α) (III.4), the Nomad and the Storyteller (V.9), the Other (V.1), the Parasite (VI.3), the Genius Loci (VI.4), Affiliation (I.3), CONTAINER and NEAR-FAR (I.1), the Healing Process (III.7)*
 
 The last one comes in late with rain on his shoulders and the face most of them have by then, the face of someone who has been in a car or a train since morning and has used up his talking. Just the one night, he says. I give him the key to nine, tell him breakfast is from seven, and watch him go up the stairs with his bag held a little away from his body, as if he did not want to put it down anywhere yet.
 
