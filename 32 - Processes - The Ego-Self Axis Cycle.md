@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 32 · [Index](00%20-%20Index%20and%20Map.md) · previous [31 Processes - Alchemical Operations](31%20-%20Processes%20-%20Alchemical%20Operations.md) · next [33 Processes - The Adaptive Cycle](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-08.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-22.
 
 *Layer III continued, section III.3 - the ego-Self axis cycle, written as the cycle as a whole and its three stations, Inflation, Alienation, and Restoration.*
 
@@ -13,7 +13,7 @@
 Edward Edinger, *Ego and Archetype* (1972), after Erich Neumann's ego-Self axis. A cycle that repeats across the whole lifespan, written here as four entries, the cycle as a whole first and then its three stations, Inflation, Alienation, and Restoration. Naming the current station is often the single most useful thing to tell a spiritually active person, because inflation feels like truth from the inside and alienation feels like permanent loss.
 
 ### The Ego-Self Axis Cycle
-*Process · kin - Inflation, Alienation, and Restoration (III.3), the Self and the Ego (V.1), the Spiral (VIII.4), the adaptive cycle (III.4), the Hero's Journey (III.7), the Initiation (III.1), the World (III.8), the Exile (Foreign Land) (VII.5)*
+*Process · kin - Inflation, Alienation, and Restoration (III.3), the Self and the Ego (V.1), the Spiral (VIII.4), the adaptive cycle (III.4), the Hero's Journey (III.7), the Initiation (III.1), the World (III.8), the Exile (Foreign Land) (VII.5), ☰ Qian (I.4)*
 
 #### One second
 
@@ -59,7 +59,7 @@ His father comes out to him. The parable ends with the father standing outside t
 
 #### The card
 
-**Core principle:** The Ego-Self axis cycle is the principle of the returning distance - a person's relation to what is larger than them is lost twice, once by closing the gap until the larger seems their own and once by widening it until the larger seems gone, and is found as a distance that can be crossed in both directions. Its price is that the turns are lived one fall at a time, and that no map of the wheel exempts anyone from the next turn.
+**Core principle:** The returning distance - a person's relation to what is larger than them is lost twice, once by closing the gap until the larger seems their own and once by widening it until the larger seems gone, and is found as a distance that can be crossed in both directions. Its price is that the turns are lived one fall at a time, and that no map of the wheel exempts anyone from the next turn.
 
 **Phases:** Inflation, alienation, and restoration, each written as its own entry in this section. The cycle lives in the hinges between them. The fall comes when a borrowed size meets a limit - a failure, the end of a term of power, the body's exhaustion, a refusal from outside. The coming to oneself comes when attention moves off the size of the self onto something larger that does not shame it - a face that turns back, awe, a teacher, a duty, a beauty. The next rise comes out of the restored relation itself, when a new success or opening is taken as one's own.
 
@@ -74,7 +74,7 @@ His father comes out to him. The parable ends with the father standing outside t
 *Imagined:* the four-month-old and the girl in the doorway are composites of typical scenes, and the grown life at three speeds is constructed. The filmed pairs, the king's letter, the three traditions, and the parable are reported.
 
 ### Inflation
-*Process station · kin - the Ego-Self Axis Cycle, Alienation, and Restoration (III.3), the Self (V.1), the Puer and Puella aeternus (V.1), the Mana Personality (V.1), the Magician (V.2), the Influencer (VI.5), the Lightworker (V.11), the Herald (V.9), the Savior (Rescuer) (V.9), the Lost Messiah (V.9), PLUS-MINUS (I.1), the Governing Constraint (III.5)*
+*Process station · kin - the Ego-Self Axis Cycle, Alienation, and Restoration (III.3), the Self (V.1), the Puer and Puella aeternus (V.1), the Mana Personality (V.1), the Magician (V.2), the Influencer (VI.5), the Lightworker (V.11), the Herald (V.9), the Savior (Rescuer) (V.9), the Lost Messiah (V.9), PLUS-MINUS (I.1), the Governing Constraint (III.5), Ex nihilo (IV.1), ☰ Qian (I.4), Projectio (III.2)*
 
 The old manuals of the heart rank its two weathers, contraction and expansion, and put the danger in the pleasant one. Stand on the carpet, one teacher said, and beware of expansiveness. In Arabic the carpet and the expansiveness grow from one root, the verb to spread, and the warning is that a heart spread wide forgets its manners on the carpet of the one who spread it. A soap bubble teaches the same thing to anyone who watches one long enough. As it swells its wall thins, and the thinning makes the colours, so the bubble is never more beautiful than just before it goes.
 
@@ -92,9 +92,9 @@ At last it speaks to heaven as an equal. In a cell in a Vilnius monastery a youn
 
 #### The card
 
-**Core principle:** Inflation is the principle of the borrowed size - the ego takes the measure of something larger that it has touched, a success, an office, an opening, an archetype it has integrated, and wears it as its own. Every beginning needs a little of it. Its price is paid first by the people standing nearest, then in the advice that stops reaching, and at the end in the fall it prepares.
+**Core principle:** The borrowed size - the ego takes the measure of something larger that it has touched, a success, an office, an opening, an archetype it has integrated, and wears it as its own. Every beginning needs a little of it. Its price is paid first by the people standing nearest, then in the advice that stops reaching, and at the end in the fall it prepares.
 
-**Purposes of appearance:** It appears at beginnings, where a borrowed size lets a person start, after a breakthrough, a first success, or an inner opening, after long inner work as the mana personality who speaks for what they integrated, and in anyone who holds power for years with few checks. In a dream it shows as flight, a throne, a stage, a body grown enormous, a voice that fills a stadium, or a house that is suddenly a palace.
+**Purposes of appearance:** At beginnings, where a borrowed size lets a person start, after a breakthrough, a first success, or an inner opening, after long inner work as the mana personality who speaks for what they integrated, and in anyone who holds power for years with few checks. In a dream it shows as flight, a throne, a stage, a body grown enormous, a voice that fills a stadium, or a house that is suddenly a palace.
 
 **Light pole:** The courage of a beginning, joy in one's own reach, a large plan held lightly, and an expansion that keeps its manners, as the Sufi teachers allowed - wide open, with the carpet still under the feet.
 
@@ -131,9 +131,9 @@ Homer leaves the first one on the plain. After the line about the paths of men h
 
 #### The card
 
-**Core principle:** Alienation is the principle of the kept measure - a person falls out of the larger center and goes on measuring themselves against it, now as worse, so that the exile is still a form of self-importance. Its gift is the discovery that the self is not the center. Its price is isolation, a body that turns on itself, and every year spent doing the old arithmetic in reverse.
+**Core principle:** The kept measure - a person falls out of the larger center and goes on measuring themselves against it, now as worse, so that the exile is still a form of self-importance. Its gift is the discovery that the self is not the center. Its price is isolation, a body that turns on itself, and every year spent doing the old arithmetic in reverse.
 
-**Purposes of appearance:** It comes after a fall, a lost office, a breakdown, a calling taken too literally, or a spiritual high that ended, and sometimes, as on the Aleian plain, with no fall anyone can find. In a dream it shows as wandering a plain, a desert, or the edge of a town, a house where nobody answers, the dreamer turned into an animal, or a figure seen from behind, walking away.
+**Purposes of appearance:** After a fall, a lost office, a breakdown, a calling taken too literally, or a spiritual high that ended, and sometimes, as on the Aleian plain, with no fall anyone can find. In a dream it shows as wandering a plain, a desert, or the edge of a town, a house where nobody answers, the dreamer turned into an animal, or a figure seen from behind, walking away.
 
 **Two directions of dissatisfaction:** Sideways, against other people, it repeats the old pride with the sign reversed and tends either to settle back into the old shape or to break. Upward, against what a person is turned toward, it keeps a direction in the dark and is the first stage of a reorganisation [C/P]. The two feel alike at night. The question that tells them apart is whom the person is measuring themselves against.
 
@@ -174,19 +174,21 @@ A reader meets restoration in sessions after a crisis has turned. The client spe
 
 The Book of Job keeps a detail about restoration that is easy to pass over. The voice from the whirlwind has shown Job the foundations of the earth and the morning stars singing together, and Job has said that he abhors himself and repents in dust and ashes, and still the restoration waits. It comes, the text says, "when he prayed for his friends" (Job 42.10), the same friends who had spent thirty chapters telling him he must have deserved what happened. The axis, restored, turns outward. The small self that awe produces, in Bai's tourists as in Job, reaches for other people.
 
-**Core principle:** Restoration is the principle of the crossable distance - the ego stands in conscious relation to the larger centre, small and connected at once, neither fused with it nor cut off from it. Its price is that it cannot be kept as an achievement and has to be found again at every turn of the cycle.
+**Core principle:** The crossable distance - the ego stands in conscious relation to the larger centre, small and connected at once, neither fused with it nor cut off from it. Its price is that it cannot be kept as an achievement and has to be found again at every turn of the cycle.
 
-**Purposes of appearance:** It appears when a fall has been lived through to its end, after awe, after a long illness or a confession, in grief that has begun to turn, and in the middle and later years of a life that has been round the wheel more than once. In dreams it shows as a return home, a meal shared, a guide met halfway, a figure seen from the front, solid ground under bare feet, or a larger presence that is plainly other and plainly kind.
+**Purposes of appearance:** When a fall has been lived through to its end, after awe, after a long illness or a confession, in grief that has begun to turn, and in the middle and later years of a life that has been round the wheel more than once. In dreams it shows as a return home, a meal shared, a guide met halfway, a figure seen from the front, solid ground under bare feet, or a larger presence that is plainly other and plainly kind.
 
-**Dynamics & mechanics:** Edinger's ego-Self axis (1972) names the relation, and Michael Fordham's deintegration and reintegration describe the same rhythm from infancy, a self that opens toward the world and gathers itself again. Ed Tronick's work on mismatch and repair gives the fastest clock, and Heinz Kohut's transmuting internalization the developmental one, in which small, bearable failures by a caregiver are taken in as structure. The station begins inside the fallen one, as a turn of attention away from the size of the self, and is completed from outside, by a presence that comes to meet it [M/E]. Awe gives a small self without shame, and its smallness leads toward others [E]. In Kazimierz Dąbrowski's theory of positive disintegration (1964) the nearest state is secondary integration, reached through conflict between levels, in which a person's values have been ranked from within [C]. The station holds while the person keeps the distance open, sleeps, laughs, and gives credit away, and it ends when a new gift is taken as personal property [C]. Its substrate is CARE and SEEKING in balance (I.2), and its sign in the body is warmth moving downward and breath settling low (the Earth Star and the Root, I.5).
+**Dynamics & mechanics:** Ed Tronick's work on mismatch and repair gives the fastest clock, and Heinz Kohut's transmuting internalization the developmental one, in which small, bearable failures by a caregiver are taken in as structure. The station begins inside the fallen one, as a turn of attention away from the size of the self, and is completed from outside, by a presence that comes to meet it [M/E]. Awe gives a small self without shame, and its smallness leads toward others [E]. The station holds while the person keeps the distance open, sleeps, laughs, and gives credit away, and it ends when a new gift is taken as personal property [C]. Its substrate is CARE and SEEKING in balance (I.2), and its sign in the body is warmth moving downward and breath settling low (the Earth Star and the Root, I.5).
 
 **Light pole:** Plain speech, humour about oneself, gratitude without self-abasement, steadiness through the next rise and fall, a strength that no longer needs to stand at the front, and attention that turns toward other people.
 
-**Shadow pole:** The inflated face is pride in one's humility, the restored teacher who sells the restoration, and the collective that turns a vision received in the dust into a mission over others. The deflated face is the bypass, a quick borrowed peace that skips the fall and is loud about its calm.
+**Shadow pole:** *Inflated* - pride in one's humility, the restored teacher who sells the restoration, and the collective that turns a vision received in the dust into a mission over others. *Deflated* - the bypass, a quick borrowed peace that skips the fall and is loud about its calm.
 
 **Task of integration:** Keep the distance open from both sides. Turn toward what is larger without claiming it, let it come toward you without mistaking its coming for your size, and spend what returns on someone else.
 
 **Lines of transformation:** Alienation → restoration is the coming to oneself, its passage condition attention moved to a larger good that does not shame [E/C]. Restoration → inflation is the next rise, completed when a gift is taken as one's own [C]. Restoration → pride in humility is the third conceit, "worse am I" worn as a virtue [M]. Restoration → service is Job's line, the axis turned toward others [M]. Repeated restorations → the spiral of a life (the Spiral, VIII.4) [C/S].
+
+**Sources:** Edinger's ego-Self axis (1972) names the relation, and Michael Fordham's deintegration and reintegration describe the same rhythm from infancy, a self that opens toward the world and gathers itself again. In Kazimierz Dąbrowski's theory of positive disintegration (1964) the nearest state is secondary integration, reached through conflict between levels, in which a person's values have been ranked from within [C].
 
 *Layer III continues in [part 33](33%20-%20Processes%20-%20The%20Adaptive%20Cycle.md) with the adaptive cycle (III.4), in [part 34](34%20-%20Processes%20-%20The%20Constraint%20Arc.md) with the constraint arc (III.5), in [part 35](35%20-%20Processes%20-%20Narrative%20Arcs%20and%20Journey%20Templates.md) with the narrative arc shapes (III.6) and the journey templates (III.7), which run on in parts 36 and 37, and in [part 38](38%20-%20Processes%20-%20The%20Major%20Arcana%20and%20the%20Clocks%20of%20a%20Life.md) with the Major Arcana as a developmental sequence (III.8) and the clocks of a life (III.9).*
 

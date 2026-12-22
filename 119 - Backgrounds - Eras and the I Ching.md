@@ -2,13 +2,13 @@
 
 > Archetypal Atlas · part 119 · [Index](00%20-%20Index%20and%20Map.md) · previous [118 Backgrounds - Seasons and Weather](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md) · next [120 Layer VIII - Symbols](120%20-%20Layer%20VIII%20-%20Symbols.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-09.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-22.
 
-*Layer VII continued, sections VII.9 and VII.10 - the collective eras with the Apocalypse and the Crisis, and the sixty-four I Ching situations, each with what it asks.*
+*Layer VII continued, sections VII.9 and VII.10 - the collective eras with the Apocalypse, the Crisis, and the High, and the sixty-four I Ching situations, each with what it asks.*
 
 ---
 
-*Read each entry on the eleven fields defined in part 110 (VII.2). The Apocalypse and the Crisis are written in the full form.*
+*Read each entry on the eleven fields defined in part 110 (VII.2). The Apocalypse, the Crisis, and the High are written in the full form.*
 
 ## VII.9 Collective eras [M/P/E]
 
@@ -16,7 +16,7 @@ Backgrounds that cover whole populations. Every personal phase sits inside one, 
 
 **The mythic ages** [M] - Hesiod's sequence of Golden, Silver, Bronze, Heroic, and Iron ages, and the Hindu yugas from the Satya to the Kali Yuga. Both encode the archetype of *decline from an original fullness*. Worth reading in a person's story, because many people carry a private myth of a lost golden age, whether childhood, an early community, or a first teacher, and measure every present against it. The personal form is the Golden Age (a personal peak) (VII.6), written in full among the events and conditions.
 
-**The four turnings** [P, contested] - William Strauss and Neil Howe, *The Fourth Turning* (1997). A proposed cycle of roughly eighty years in four phases - a *High* (strong institutions, conformity), an *Awakening* (spiritual upheaval against those institutions), an *Unraveling* (individualism, weakening institutions), and a *Crisis* (institutions rebuilt through upheaval), whose ground is written in full below as the Crisis. Historians widely dispute its predictive claims. It remains useful as a vocabulary for the collective weather a generation grew up in.
+**The four turnings** [P, contested] - William Strauss and Neil Howe, *The Fourth Turning* (1997). A proposed cycle of roughly eighty years in four phases - a *High* (strong institutions, conformity), written in full below as the High, an *Awakening* (spiritual upheaval against those institutions), an *Unraveling* (individualism, weakening institutions), and a *Crisis* (institutions rebuilt through upheaval), whose ground is written in full below as the Crisis. Historians widely dispute its predictive claims. It remains useful as a vocabulary for the collective weather a generation grew up in.
 
 **Integrative and disintegrative phases** [E, contested] - Peter Turchin's structural-demographic theory (*Ages of Discord*, 2016, *End Times*, 2023), which models alternating periods of social stability and instability driven by factors such as elite overproduction and popular immiseration. Contested and data-driven, and the most rigorous attempt to model collective backgrounds quantitatively.
 
@@ -69,56 +69,58 @@ A reader meets the ground in "my world has ended", "nothing will ever be the sam
 
 #### The six fields
 
-**Core principle:** The Apocalypse is the principle of the end that unveils - a world ending and, in ending, shown for what it was, so that what a life or a people rested on becomes visible at the moment it gives way. Its question is what was seen, and whether there is an after.
+**Core principle:** The end that unveils - a world ending and, in ending, shown for what it was, so that what a life or a people rested on becomes visible at the moment it gives way. Its question is what was seen, and whether there is an after.
 
-**Purposes of appearance:** It appears when a private world ends, in a betrayal discovered, a diagnosis, a bankruptcy, a death, the fall of a teacher or a church, and when a collective one does, in war, collapse, or the loss of a way of life. It appears as a mood before any event, in countdowns, signs, and the relief of expecting the end, and afterwards, in the plain work of those who are still here. It appears in readings whenever something hidden is about to be said.
+**Purposes of appearance:** When a private world ends, in a betrayal discovered, a diagnosis, a bankruptcy, a death, the fall of a teacher or a church, and when a collective one does, in war, collapse, or the loss of a way of life. It appears as a mood before any event, in countdowns, signs, and the relief of expecting the end, and afterwards, in the plain work of those who are still here. It appears in readings whenever something hidden is about to be said.
 
-**Dynamics & mechanics:** John Collins's definition (*Semeia* 14, 1979) makes an apocalypse a revelation, given through an otherworldly mediator, of another world and a coming salvation, and the founding texts, Daniel (about 165 BCE) and the Revelation of John (about 95 CE), were written under foreign empires [M/C]. Norman Cohn's *The Pursuit of the Millennium* (1957) follows the mood through the medieval poor, and Frank Kermode's *The Sense of an Ending* (1967) shows why people need an end in order to give the middle a shape [C]. The Millerites' Great Disappointment of 1844 is the classic failed date. Leon Festinger, Henry Riecken, and Stanley Schachter's *When Prophecy Fails* (1956) claimed that disconfirmation deepens belief, and Thomas Kelly's archival study (*Journal of the History of the Behavioral Sciences*, 2025) found that the group soon abandoned its prophecy and that the researchers had shaped the events, so the atlas keeps the older rule that failed dates mostly end movements [E]. D. H. Lawrence's *Apocalypse* (1931) reads the Book of Revelation as the resentment of the weak. Ernesto de Martino's *La fine del mondo* (1977, translated 2023) sets psychopathological, religious, colonial, and modern Western apocalypses side by side under the crisis of presence, and Freud's study of Schreber (1911) reads the world-catastrophe as the withdrawal of love from the world and the delusion as an attempt to rebuild it [C]. Jung's *Answer to Job* (1952) and Edward Edinger's *Archetype of the Apocalypse* (1999) read the same imagery as the coming of the Self into consciousness, felt by the ego as catastrophe [C]. Günther Anders's bare apocalypse, an end without a kingdom (*Endzeit und Zeitenende*, 1972), and the Doomsday Clock of the *Bulletin of the Atomic Scientists*, set at seven minutes to midnight in 1947 and at 85 seconds in January 2026, mark the modern form [C/E]. Jonathan Lear's *Radical Hope* (2006), on Plenty Coups, and Kyle Whyte's work on Indigenous peoples living in their ancestors' dystopia (2017) describe the after [C]. As a ground it is a change of attractor at the scale of a world, the old basin gone before a new one has formed (framework 2.2), the release phase of the adaptive cycle (III.4) lived from inside. The substrate is FEAR, PANIC/GRIEF, and SEEKING turned to signs (I.2), self-protection (I.3), and the image schemas SURFACE in the cover lifted, CONTAINER broken, and the end of PATH (I.1), with Pluto and Uranus as its principles (II.1). ↔ Thanatos (V.7), Mortificatio (III.2), Release (III.4), and the Tower of the Major Arcana (III.8) do the same work at other levels. The bipolarity runs between doom and denial, and the flip comes when a date fails and belief turns to cynicism, or when a long denial breaks into panic.
+**Dynamics & mechanics:** As a ground it is a change of attractor at the scale of a world, the old basin gone before a new one has formed (framework 2.2), the release phase of the adaptive cycle (III.4) lived from inside. The substrate is FEAR, PANIC/GRIEF, and SEEKING turned to signs (I.2), self-protection (I.3), and the image schemas SURFACE in the cover lifted, CONTAINER broken, and the end of PATH (I.1), with Pluto and Uranus as its principles (II.1). ↔ Thanatos (V.7), Mortificatio (III.2), Release (III.4), and the Tower of the Major Arcana (III.8) do the same work at other levels. It flips between doom and denial when a date fails and belief turns to cynicism, or when a long denial breaks into panic.
 
 **Light pole:** Sight. A false world ended and seen for what it was, the powerless no longer overawed, losses mourned, what remains counted truly, and a beginning made with fewer illusions. The Apocalypse in fullness leaves people who have looked and are still here.
 
-**Shadow pole:** The inflated face is doom enjoyed - the date, the signs, the excuse from every long task, the wish to see the mighty fall, and the scapegoat named as the cause. The deflated face is the cover held down, business as usual in a world that has ended, and the bare end in which nothing is learned.
+**Shadow pole:** *Inflated* - doom enjoyed - the date, the signs, the excuse from every long task, the wish to see the mighty fall, and the scapegoat named as the cause. *Deflated* - the cover held down, business as usual in a world that has ended, and the bare end in which nothing is learned.
 
 **Task of integration:** Look, and then live after. Integration asks a person to find out which room they are in, to write down what the ending showed, to mourn the world that went, to refuse the date and the scapegoat, to ask whether the end they fear has an after, and to do the next ordinary thing.
 
 **Lines of transformation:** Before → the hour → after is the ground's own succession. Empire → empire judged is the line of Daniel and of John, the eternal shown to be temporary [M]. Prophecy → disappointment → a new church is the line of the Millerites, some of whom became the Adventists [E]. Apocalypse with a kingdom → bare apocalypse is Anders's degeneration, the end stripped of its unveiling [C]. Catastrophe within → world destroyed → world rebuilt is Freud's line of Schreber [C]. "After this nothing happened" → radical hope is Lear's maturation, a future entered before it can be pictured [C]. Ragnarök → the green earth is the Norse cycle [M], and the Tower → the Star the same passage in the Major Arcana (III.8) [M].
 
+**Sources:** John Collins's definition (*Semeia* 14, 1979) makes an apocalypse a revelation, given through an otherworldly mediator, of another world and a coming salvation, and the founding texts, Daniel (about 165 BCE) and the Revelation of John (about 95 CE), were written under foreign empires [M/C]. Norman Cohn's *The Pursuit of the Millennium* (1957) follows the mood through the medieval poor, and Frank Kermode's *The Sense of an Ending* (1967) shows why people need an end in order to give the middle a shape [C]. The Millerites' Great Disappointment of 1844 is the classic failed date. Leon Festinger, Henry Riecken, and Stanley Schachter's *When Prophecy Fails* (1956) claimed that disconfirmation deepens belief, and Thomas Kelly's archival study (*Journal of the History of the Behavioral Sciences*, 2025) found that the group soon abandoned its prophecy and that the researchers had shaped the events, so the atlas keeps the older rule that failed dates mostly end movements [E]. D. H. Lawrence's *Apocalypse* (1931) reads the Book of Revelation as the resentment of the weak. Ernesto de Martino's *La fine del mondo* (1977, translated 2023) sets psychopathological, religious, colonial, and modern Western apocalypses side by side under the crisis of presence, and Freud's study of Schreber (1911) reads the world-catastrophe as the withdrawal of love from the world and the delusion as an attempt to rebuild it [C]. Jung's *Answer to Job* (1952) and Edward Edinger's *Archetype of the Apocalypse* (1999) read the same imagery as the coming of the Self into consciousness, felt by the ego as catastrophe [C]. Günther Anders's bare apocalypse, an end without a kingdom (*Endzeit und Zeitenende*, 1972), and the Doomsday Clock of the *Bulletin of the Atomic Scientists*, set at seven minutes to midnight in 1947 and at 85 seconds in January 2026, mark the modern form [C/E]. Jonathan Lear's *Radical Hope* (2006), on Plenty Coups, and Kyle Whyte's work on Indigenous peoples living in their ancestors' dystopia (2017) describe the after [C].
+
 ### The Crisis
-*Collective era · kin - the Apocalypse, the Interregnum, the four turnings, and Acceleration (VII.9), the Eclipse (VII.8), the Trial (Judgment), the Plague (Contagion), the Siege, the Revolution (Uprising), and the Aftermath (VII.6), the Spirit of the Times (VI.4), Policy Resistance (VI.2), Release (III.4), the Initiation (III.1), the Healer and the Herald (V.9), King and Sovereign (V.2), Mars and Pluto (II.1), FEAR and CARE (I.2), the Nigredo (III.2), the Wild Card (VIII.3), the Golden Age (a personal peak) (VII.6), the Diagnosis (VII.6), CYCLIC CLIMAX (I.1), the Defeat (VII.6), the Healing Process (III.7)*
+*Collective era · kin - the Apocalypse, the Interregnum, the four turnings, and Acceleration (VII.9), the Eclipse (VII.8), the Trial (Judgment), the Plague (Contagion), the Siege, the Revolution (Uprising), and the Aftermath (VII.6), the Spirit of the Times (VI.4), Policy Resistance (VI.2), Release (III.4), the Initiation (III.1), the Healer and the Herald (V.9), King and Sovereign (V.2), Mars and Pluto (II.1), FEAR and CARE (I.2), the Nigredo (III.2), the Wild Card (VIII.3), the Golden Age (a personal peak) (VII.6), the Diagnosis (VII.6), CYCLIC CLIMAX (I.1), the Defeat (VII.6), the Healing Process (III.7), the High (VII.9)*
 
-For six days the river rose a few centimetres an hour, and by the sixth our street had learned words it never needed before, crest, levee, the gauge at the bridge. We checked the gauge on our phones the way you check a sleeping baby. Nobody went to work. The school car park became a place where strangers filled sandbags in a line, passing them hand to hand to a lorry, and the man from number twelve, whom most of us knew only as the one who never cut his hedge, turned out to know how to stack them so they would hold. Everything was happening at once. Under all of it we knew that the water would come over the bank or it would not, and that on Thursday night we would find out which.
+#### 38.1
 
-#### The night it turns
+The word is not used yet. Things that used to go wrong one at a time have begun to go wrong together, and each of them has a reason, and the reasons are good. What has happened is that every part had for a long while been leaning on some other part, and one of them was tired. So a crisis never arrives with its true size. It comes as a rather bad week.
 
-The old doctor from the corner house, retired before most of us moved in, stood on the embankment with a torch. The word on the radio was a doctor's word first, he told whoever was holding the other end of the tarpaulin. The Greeks who sat up with a fever counted its days, because on one of them the sweat would break and the patient would mend or die, and the same day served for both. You had to know which day, he said, and be in the room.
+#### 39.4
 
-The crest was due around four. Most of us were not asleep. Some sat on the stairs with the lights off, some stood on the bank in waders, and a few drove their children to grandparents in the hills and came back alone. A woman at the end of the street, who had been saying for a year that she and her husband could not go on like this, packed one bag for the two of them and found she had packed his medicine without thinking. At ten past four the water stopped climbing the gauge. It stood there, a hand's width under the top of the bank, for forty minutes, and then it began to fall.
+Now everyone uses it. It has been found out that whoever says the word first, and has a uniform or a microphone, is given things that he would not have been given on Monday, keys, money, silence. It is seldom the ones who are in it who declare it. They are busy. The doors are watched for a panic that does not come, because among people who are truly in one there is hardly ever a panic. Someone they have never spoken to is passing them sandbags. Those who lose their heads are mostly the ones in charge, a long way off, thinking about what the others might do.
 
-#### Strangers with shovels
+#### 40.6
 
-We had been told to expect looting and panic. The council kept the gauge readings off its website for a day, so as not to alarm us, and the mayor said on the radio that the situation was under control while the fire brigade was asking for volunteers on another channel. The panic never came. A family from the estate across the bypass, people we had never spoken to, arrived with three shovels and a flask of soup and stayed until the Saturday. A boy of sixteen who had not said a full sentence to his parents in a year ran the sandbag line for two days, and grown men took orders from him, and he came home taller.
+Someone changes the sheets. No one talks.
 
-One shop on the high street doubled the price of bottled water on the Wednesday. Its windows were the only ones on the street that were not cleaned for free the following week. On the first dry day the man from number twelve cut his hedge.
+#### 40.6
 
-#### Danger and the other word
+It stands still.
 
-On the third day a young man from a training company was interviewed on the morning programme and said that the Chinese write crisis with two characters, one for danger and one for opportunity. The doctor's granddaughter, who studies Chinese, laughed out loud in the sandbag line. The second character, she said, is closer to the moment when something starts to turn, like a hinge. There is no promise in it. She went back to the sandbags.
+This is the hour that the word was made for. It belonged to doctors who sat up and counted, and it meant the day on which the thing decides. It is an odd day. Nothing more can be done, and nothing is settled, and yet it was settled, by how he lived before it, by what was put aside and what was let slide, by whether there was anyone to change the sheets. All that is left to do is be in the room.
 
-#### The weeks after
+#### 37.2
 
-In the second week a counsellor set up two chairs at the back of the school hall for the families whose ground floors had gone under. Come now, she told them, not in a year, because now is when it can still go either way. The woman with one bag came with her husband, once. They are still together. She says it was decided on the Thursday night, before either of them spoke, and he says he doesn't remember the night at all.
+They are soaked. He asks what day it is.
 
-#### When it stops turning
+And for a few weeks after that, everything is soft. A person, a pair, a country that has just come through lies there without its old shape and has not got its new one, and in this time a small push does what no push could have done the year before or will do the year after. It is known to those who sell things. It is less well known to friends, who keep away, not to disturb.
 
-By the spring the street used the word for everything. The heating bills were a crisis, and so were the hospital waiting lists, the weather, the war on the news, the bins. The phone said it every morning, and we grew used to living in a turning that never turned.
+#### 38.1, for eleven years
 
-One neighbour lives in it on purpose. Something is always about to give in her house, her son, her landlord, her back, and so nobody asks her the ordinary questions, whether she has paid the gas or why she has not called her sister in two years. Her emergencies decide where the whole family spends Christmas.
+A crisis is a time with a hinge in it. It turns, one way or the other, and then it is over, and this is all that the word ever claimed. What does not turn is something else and ought to have another name, climate perhaps, or income. Yet it has been discovered that a house can be kept at thirty-eight indefinitely. There are families in which somebody is always about to be taken to hospital and so it is never the moment to ask who took the money. There are governments like that. The ordinary rules stay suspended, the ordinary questions would be in bad taste, and everyone is tired, and nobody can recall what it was that was going to be decided.
 
-When anyone says the word to the old doctor now, he asks them which day it will turn. Nobody can tell him.
+It is not always possible to know from inside which of the two it is. The doctors had a rule of thumb. They asked which day it was.
 
-#### The Crisis in a reading
+#### In a reading
 
-The ground speaks in everything is happening at once, it can't go on like this, something has to give, I'm in crisis, it's make or break, the world is ending. It is the ground of a phase in which something in a person's life or world has reached its turning, a marriage, a business, a body, a faith, a country, and the outcome is not yet decided, and it shows in dreams of fevers, of courtrooms, of judgments, and of floods rising. A reading subtracts the era's crisis from the person's, since much of what people bring as their own panic is the weather of the time running through them. A crisis in which a person speaks of ending their life, or cannot keep themselves safe, goes at once to emergency services or a crisis line, before anything else. The useful questions follow the physician. What is turning, and what would each way of turning look like? Which day is the critical one, and will you be there? Who gains by calling this an emergency? Who is helping without being asked? What decision is this crisis asking for, and who is putting it off?
+The ground speaks in the language of the turning point. Everything is happening at once, it can't go on like this, something has to give, it's make or break, the world is ending. It shows itself in a marriage, a business, a body, a faith, or a country whose outcome is not yet decided, in dreams of fevers, courtrooms, and rising water, and in lives that go from one emergency to the next. A reading takes away the era's temperature before it reads the person's. The reader asks which day it is, what was already settled before it began, and who is in the room. A crisis in which a person speaks of ending their life, or cannot keep themselves safe, goes at once to emergency services or a crisis line.
 
 #### The ground in eleven fields
 
@@ -134,21 +136,108 @@ The ground speaks in everything is happening at once, it can't go on like this, 
 - *Exit* - recovery or collapse, a new order, an interregnum when no decision comes, or a permanent emergency
 - *Mistaken for* - the Apocalypse (VII.9), the end that unveils, while the Crisis is the hinge that decides and the world can go on through it. The Interregnum (VII.9) is the waiting between two orders when no decision comes. The Trial (Judgment) (VII.6) is one judgment, and the Crisis a judging spread over a time.
 
-#### The six fields
+#### The card
 
-**Core principle:** The Crisis is the principle of the hinge that decides - a time in which a fever, a life, or a society reaches its turning and comes out on one side or the other, born in the physician's critical day, the judge's verdict, and the Last Judgment, carried since the eighteenth century as a name for history itself, and dangerous because it ends.
+**Core principle:** To come to the hour in which it turns, to one side or the other, and is over.
 
-**Purposes of appearance:** It appears when a marriage, a business, a body, a faith, or a country reaches a turning, in illness that peaks, in disasters and the communities that form in them, in emergencies declared and in the powers that come with them, in identity crises of youth and of later life, in the sense that an era is ending, and in lives lived in permanent crisis. A crisis in which a person cannot keep themselves safe goes at once to emergency services or a crisis line.
+**Seats:** The one who has the fever, the one who sits up, and the one who declares it. When the second seat is empty the third grows very large.
 
-**Dynamics & mechanics:** The ground in eleven fields above carries its pace, conditions, and exits. The Hippocratic *Prognostic* and *Epidemics* give the critical days of fever, and Galen's *On Critical Days* their tie to the moon [E/M]. Reinhart Koselleck's "Krise" (*Geschichtliche Grundbegriffe*, vol. 3, 1982, translated by Michaela Richter in the *Journal of the History of Ideas*, 2006) gives the word's three rooms and its turn into a concept of history after about 1780 [C/E]. Victor Mair's correction (2005) gives *wēijī* and Kennedy's speech of 1959 [E]. Erich Lindemann (1944), after the Cocoanut Grove fire in Boston (1942), and Gerald Caplan (1964) give crisis in a single life and its limited length [C/E], and Erik Erikson the identity crisis [C]. Charles Fritz (1961), Rebecca Solnit (2009), and Caron Chess and Lee Clarke give the community of disaster, the rarity of panic, and elite panic [E/C]. William Strauss and Neil Howe (1997) and Howe (2023) give the fourth turning [P, contested]. Edgar Morin and Anne Brigitte Kern's *Terre-Patrie* (1993), Adam Tooze (2022), and the Collins word of the year for 2022 give polycrisis and permacrisis [E]. Carl Schmitt's *Political Theology* (1922) gives the decision on the exception [C]. As a ground it is the turning of framework 2.2 at the scale of a society, a slow accumulation that releases fast (the adaptive cycle's release, III.4), and a reading that ignores it will blame a person for the era's fever [S]. The substrate is FEAR and CARE (I.2), the image schemas are BALANCE tipping, a PATH that forks, and COUNTERFORCE (I.1), and the principles are Mars, who acts in the emergency, and Pluto, who ends and remakes (II.1). ↔ The Apocalypse (VII.9) is the end that unveils, and the Crisis the turning after which the world can go on. The Interregnum (VII.9) is the waiting room when the hinge sticks. The Eclipse (VII.8) is a covered guide for a few minutes, and the Crisis a covered future for a season. Release (III.4) is the phase of the adaptive cycle in which what was bound comes loose, and the Crisis the ground on which a society goes through it. The bipolarity runs between the crisis that never ends and the crisis denied, and the flip comes when an emergency outlives its danger, or when a warning is put away on the critical day.
+**Course:** A slow climb, a standstill, a fall. That it will turn is certain, or it was not this. Which way is decided mostly by what stood before it, and in the weeks after it by whoever comes.
 
-**Light pole:** A decision taken when the hour asked for it, a fever that breaks, strangers who help without being asked, an old order seen clearly and rebuilt, and a person who comes through stronger.
+**Purposes of appearance:** Where several things have been leaning on one another. At the end of a long putting off. In a body, on about the seventh day. In a people, after about as long as it takes to forget the last one.
 
-**Shadow pole:** The inflated face is everything as crisis - the emergency as habit and tool, panic expected from others and used to rule them, the cycle believed and hastened, a permanent turning that turns nothing. The deflated face is the crisis denied - the fever unwatched, business as usual through the critical day, warnings put away, and the moment when a small push would have been enough let pass.
+**Dynamics & mechanics:** Parts that lean on each other → one gives → the others give → heat → a standstill → the turn → a soft time → a new shape [E/C]. Postponement feeds it, and so does the hiding of numbers. Nothing stops it once it is climbing, and a good deal can be done to have somebody there. It flips when it has begun to be useful. CYCLIC CLIMAX is its schema (I.1), FEAR runs the climb and CARE sits by the bed (I.2), and Mars brings it to a head and Pluto sees to what comes out (II.1) [S]. ↔ Release (Ω) (III.4) is the same hour in a forest, with nobody sitting up. The Trial (Judgment) (VII.6) has a judge. The Diagnosis (VII.6) gives it a name. The Nigredo (III.2) has no temperature. The High (VII.9) is its child, and does not like to hear about it.
 
-**Task of integration:** Know the day, and decide. Integration asks a person or a people to watch for the turning and be present at it, to make the decision the hour asks for, to help the nearest, to refuse the scapegoat and the emergency that will not end, and to tell their own crisis from the weather of the time.
+**Light pole:** He asks what day it is.
 
-**Lines of transformation:** Fever → critical day → recovery or death is the line of the Hippocratic bedside [E/M]. Verdict → turning of illness → Last Judgment → history is Koselleck's line of the word [C]. Danger and opportunity → incipient moment is the line of the correction, a wish taken out of a word [E]. Disaster → community → ordinary life is Fritz's line, and disaster → elite panic → harm its reverse [E/C]. Crisis → weeks → new balance is Caplan's line in a single life [C]. High → Awakening → Unraveling → Crisis is the line of the four turnings [P]. Crisis → polycrisis → permacrisis is the degeneration, the hinge spoken of as a house [C/S]. Emergency → exception → rule is the line of power [C].
+**Shadow pole:** A house kept at thirty-eight.
+
+**Task of integration:** Name the day by which it will have turned, and sit up for it.
+
+**Absent when:** It has been going on for as long as anyone can remember.
+
+**Lines of transformation:** Climb → standstill → turn → soft weeks → new shape is its course at a bedside [E]. Fever day → verdict → turning point of history → permanent headline is the course of the word [E/C]. Sandbags → strangers with names → spring → the hedge between them again is the line of a street [E/S].
+
+**Sources:** The hour that decides - the Hippocratic *Prognostic* [M/E], and Reinhart Koselleck on the travels of the word (1982) [C/E]. The panic that does not come below and does come above - Charles Fritz (1961), Lee Clarke and Caron Chess on elites and panic (2008) [E/C]. What is handed over on the day - Carl Schmitt on the exception (1922), who was in favour of it [C]. The soft weeks afterwards - Gerald Caplan, *Principles of Preventive Psychiatry* (1964) [C]. The house kept at thirty-eight - *permacrisis*, a word of the year in 2022 [E].
+
+### The High
+*Collective era · kin - the four turnings, the Crisis, the Interregnum, and the mythic ages (VII.9), the Golden Age (a personal peak), the Diagnosis, and the Defeat (VII.6), the Aftermath and the Long Winter (seeds, VII.6), Conservation (K), Revolt and Remember, and the Traps (III.4), the Spirit of the Times (VI.4), the Rebel (V.9), the Persona and the Father (V.1), CONTAINER (I.1), CARE and PANIC/GRIEF (I.2), Saturn and Jupiter (II.1)*
+
+Tablets are seldom given up because they failed. They are given up on the first good morning. The pain has gone, there is half a box left, and it seems a little foolish to go on taking something for nothing. Some weeks later that morning is remembered as the last good one.
+
+The High is a stretch of time with this shape, in the life of a people or a firm or a pair. Something was done together, at a price, and it worked. From then on whatever holds the roof up looks like furniture, and in the end it looks like something in the way.
+
+Every High leaves the same photograph.
+
+#### Front row
+
+Children, cross-legged, squinting. They have never been cold. What the rows behind them know about the years before, they have been told not to worry about, so that to them the rules are simply rules, hours and collars and who speaks first, with no weather attached. In about fifteen years they will be the ones to ask what it is all for. They will ask well, having been fed and taught by the thing they are asking about, and it will be taken for ingratitude, though no one ever told them what there was to be grateful for.
+
+#### Standing
+
+The men and women behind them stand shoulder to shoulder and face the same way. Later on people are struck by how easy it looks. It was not ease. They had been tired together, and people who have been tired together can build a road without needing to like each other. That is the fuel of the age. It was laid down in the years before, it cannot be made on purpose, and it is used up by being used.
+
+What they do with it is begin long things. The surest sign of a High is the length of what it dares to start, a cathedral, a dam, an avenue of oaks, a mortgage, each of them a bet that the people of the thirtieth year will still want what the people of the first year wanted.
+
+#### The edge
+
+On the left there is half a sleeve. Somebody was standing there, and the photographer asked everyone to move in a little.
+
+There is always a sleeve. The work of its owner is in the picture and the face is not, and those in the middle cannot say afterwards who it was. The end, when it comes, is a smaller surprise at that edge than anywhere else.
+
+#### The smile
+
+In bad years nobody is alone with their nerves. In good years the woman who wakes at four with her heart going has nothing to point to. The roof is sound, the children are well, there is meat, and so it must be her. In a High unhappiness becomes a private matter, and there is a brisk trade in small remedies for it, and all of this takes place behind the expression that the man with the camera has asked for.
+
+#### The back
+
+Names and a year, in pencil. It does not say there that it was a High. From inside it is called normal, and people say that things are getting back to normal, although no one there has ever lived like that before. The other word comes from whoever turns the picture over.
+
+Under the picture two lines have been running the whole time. One is the strength of what was built, and it goes up. The other is the number of people who remember why, and it goes down by the same years. Where they cross, the thing stands at its strongest and nobody in the room can say what it is for. It is rarely attacked after that. Someone proposes, in a good year and with figures, to save the expense.
+
+Whether this could go otherwise has not been shown. Being told about rain is a different thing from having been wet, and a people cannot be kept frightened for the sake of its roof. Monuments have been tried, and drills, and compulsory visits, and the front row files through them, squinting.
+
+#### In a reading
+
+The ground speaks in the language of things being fine. We've never had it so good, can't complain, everything's under control, that's how it's done here, what has she got to be unhappy about. It shows itself in the year after the debt is paid or the illness is over, in a firm after the large contract, in a marriage that everyone admires, and in grandparents' stories of a time when people still greeted each other. The reader asks what was done to get here, who here still remembers doing it, and which of the things that hold this up has lately begun to look unnecessary.
+
+#### The ground in eleven fields
+
+- *Light* - long beginnings, trust between strangers, queues that move, and the rare decade in which a child has time to be bored
+- *Shadow* - the sleeve, the smile, the question that makes the table go quiet, and a whole people taking its luck for its character
+- *Pace* - even, with a full diary, and years that cannot be told apart afterwards
+- *Prospect / refuge* - refuge everywhere, and prospect painted on the wall, since the future is expected to be the present with better roads
+- *Opportunities* - anything that needs thirty years and many hands
+- *Conditions* - an exhaustion that was shared, work for most, few channels and everybody on them, and not many questions
+- *Asks* - to write down what things are for while those who know are still alive, and to go and look for the owner of the sleeve
+- *Inhabitants* - the engineer, the headmaster, the good provider, the woman with the small remedies, the child listening on the stairs
+- *Signs* - nobody uses the word, everybody says normal, and progress is mentioned without a blush
+- *Exit* - by way of the front row, growing up, or by way of a saving
+- *Mistaken for* - the Golden Age (a personal peak) (VII.6), which is remembered and sets a bar, where a High is lived in without being noticed. Conservation (K) (III.4) is the phase of any system that has filled its ground, and a High is that phase with people in it who have agreed on what will not be mentioned. The Crisis (VII.9) is its parent, and in families with a long memory its grandchild.
+
+#### The card
+
+**Core principle:** To protect so well that no one can any longer see what the protection was for.
+
+**Seats:** Those who remember, those who were never told, the one outside the frame, and the one with the camera. The last seat settles a good deal, because whoever sits in it decides what will be missed later on.
+
+**Course:** It begins unannounced, when the tired go back to work, and lasts about as long as they do. That it will end can be counted on, and that its own success will end it. Whether this happens at a table or in the street is decided by how the first question is taken.
+
+**Purposes of appearance:** After a danger that was met together and got through. Victory alone does not bring it, and neither does money. In a single life it is the first year that needs no courage.
+
+**Dynamics & mechanics:** Danger met together → everybody tired → few questions and much building → safety → children who have known nothing else → the supports look like walls → they are cut, for economy or for freedom → weather [C, contested as a law of history, with the abandoned prescription as its everyday case, E]. Memory feeds it. A question from somebody who cannot be dismissed stops it. It flips where caution begins to pay worse than daring, since long calm is itself what teaches people to lean on the calm [C]. CONTAINER is its schema (I.1), PANIC/GRIEF is what it keeps out of sight (I.2), and Saturn and Jupiter are for once on good terms (II.1) [S]. ↔ Fixes that Fail (VI.2) has a remedy that feeds the trouble, and here the remedy cures the trouble and with it the reason for the remedy.
+
+**Light pole:** An oak planted by a man of seventy.
+
+**Shadow pole:** What has she got to be unhappy about.
+
+**Task of integration:** Go on taking it on the good mornings.
+
+**Absent when:** People inside it are told that they are living in one. That is a boom, or a campaign.
+
+**Lines of transformation:** Danger → effort → safety → impatience → danger is the line of the proverb about hard times and strong men, which flatters hardship and leaves out who paid for it [C/S]. Crisis → High → Awakening → Unraveling → Crisis is the place the turnings give it [P, contested]. Rule with a reason → rule → obstacle → repeal is the line of its furniture [S]. Taken → worked → stopped → taken again is its line in a body [E]. Sleeve → song → street is the line of the one at the edge [S].
+
+**Sources:** The name and its place in the round - William Strauss and Neil Howe, *The Fourth Turning* (1997), whose predictions historians dispute [P]. A house that lasts four generations, from the one who built it to the one who thinks it was always there - Ibn Khaldun, *Muqaddimah* (1377) [C]. Calm that breeds its own undoing - Hyman Minsky on finance (1986) [C]. The unhappiness with nothing to point to - Betty Friedan, *The Feminine Mystique* (1963) [C]. Nerves in bad years - Émile Durkheim found fewer suicides in wartime (1897), and later counts mostly agree, with exceptions [E]. The fence nobody should pull down before knowing why it was put up - G. K. Chesterton (*The Thing*, 1929) [C].
 
 ---
 

@@ -2,9 +2,9 @@
 
 > Archetypal Atlas · part 02 · [Index](00%20-%20Index%20and%20Map.md) · previous [01 Archetypal Readings - A Working Framework](01%20-%20Working%20Framework.md) · next [03 Table of Contents](03%20-%20Table%20of%20Contents.md)
 >
-> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-11-27.
+> Evidence tags [E] [C] [M] [P] [S] are explained in the [Index](00%20-%20Index%20and%20Map.md). Last updated 2026-12-22.
 
-*The tools every layer depends on (how to model an archetype's range, the lines by which one archetype turns into another, gathered entry by entry in parts 05 and 06, four checks for an image, the room, a table of what a figure does to the reader, and the hand-back sheet a person takes home) and the sequence for using the whole atlas in a life-path reading.*
+*The tools every layer depends on (how to model an archetype's range, the lines by which one archetype turns into another, kept on the card of each entry, the grammar of an archetype, five questions that carry an entry to the table, four checks for an image, the room, a table of what a figure does to the reader, and the hand-back sheet a person takes home) and the sequence for using the whole atlas in a life-path reading.*
 
 ---
 
@@ -86,6 +86,22 @@ The two worked cases (part 141) add four checks about the reader's own hand, and
 **An empty answer is recorded as empty.** A silence read as protection or as confirmation cannot be wrong, and so it teaches nothing.
 
 **A later session reading an earlier one is inference.** A reinterpretation written after the fact in a new voice is marked as such, and the original words are checked in the language they were spoken, since one word can join what translation splits, *prąd* as a current of electricity and of water in Case 2, *Panna* and *Kora* in Case 1.
+
+---
+
+## The grammar of an archetype
+
+An entry gives an archetype as a verb with empty places in it, and the person across the table brings what fills them (framework 9.1). Five questions carry it from one to the other. They take about ten minutes, and they are asked in this order.
+
+1. **What is being done here?** One verb, or a short phrase with a verb in it, in the person's own words where possible. *She keeps handing it back. He is waiting to be fetched.* If only a noun will come, a name, a type, a card, it is too early, and the reader goes on listening.
+2. **Who has to be there for that?** Handing back needs one who gives, one who hands back, and the thing. Read the *Seats* of the card and put a name to each. The seat for which no name comes is the most interesting one. Either it is empty and somebody will shortly be asked to sit in it, perhaps the reader, or it is taken by someone the person has not mentioned.
+3. **Is it once, or does it go on?** Polish asks this of every verb it uses. A deed that ought to have been done once and is being done every week has been stuck, and a thing that has no end is not failing because it has not ended. *Dałam* and *dawałam* are two readings.
+4. **How far along is it, and what may be said about the rest?** The *Course* of the card says which stretch can be counted on. Up to that point a reader may speak plainly. Beyond it there are only questions.
+5. **What would show that it is something else?** Read *Absent when* aloud, and look. This is the one that a reader is tempted to leave out on a good day.
+
+The picture comes last. The verb may be assumed, since people share what they do, and the image was handed to this person by somebody. So of an image one asks where it was first met, who gave it, and what it wants of them (framework 9.3).
+
+*An example.* Someone says that she has moved her desk three times this year and that it is still not right. The nearest figure in costume would be the Perfectionist. The verb is moving away from something without mentioning it. That needs one who moves, one who has come too close, and nobody told. It goes on, and it can be said in advance that a fourth place will not be right either. What would show it wrong is a desk that was simply in a draught. She laughs, and then says a name.
 
 ---
 

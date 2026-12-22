@@ -44,7 +44,7 @@ SPEECHY = re.compile(r"\b(I|I'm|I've|I'll|I'd|me|my|mine|we|we're|we've|us|our|y
                      r"he|she|his|her|don't|can't|won't|didn't|nobody|everyone|everything|nothing|what|why|how|who)\b", re.I)
 SUMMARY = re.compile(r"^(?:the (?:language|languages|words|sentences|grammar|voice|tongue|register|vocabulary)\b|"
                      r"sentences\b|shoulds\b|compliments\b|questions\b|a (?:language|voice|vocabulary)\b|images\b|"
-                     r"two voices\b|silence\b|riddles\b|metaphors\b|commands\b|promises\b|warnings\b|plain\b)", re.I)
+                     r"two voices\b|silence\b|riddles\b|metaphors\b|commands\b|promises\b|warnings\b|plain\b|short sentences\b)", re.I)
 SHOWS = re.compile(r"^(?:It|They|She|He) (?:shows?|show themselves|shows herself|shows himself|gathers?|comes?|appears?)\b")
 
 

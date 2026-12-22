@@ -2,7 +2,7 @@
 
 > Archetypal Atlas · part 01 · [Index](00%20-%20Index%20and%20Map.md) · previous [00 Archetypal Atlas - Index and Map](00%20-%20Index%20and%20Map.md) · next [02 Reading Tools and Method](02%20-%20Reading%20Tools%20and%20Method.md)
 >
-> The theory the whole atlas rests on. Section numbers here (Part 2.1 to 2.7, Part 6, Part 7.1 to 7.4, Part 8.1 to 8.7) are what the layer files mean by "framework section 2.5". Written 2026-09-09, last updated 2026-12-07.
+> The theory the whole atlas rests on. Section numbers here (Part 2.1 to 2.7, Part 6, Part 7.1 to 7.4, Part 8.1 to 8.7, Part 9.1 to 9.5) are what the layer files mean by "framework section 2.5". Written 2026-09-09, last updated 2026-12-22.
 
 *Where the field actually stands, 2020s through 2026, pitched for a practitioner crossing from beginner into intermediate. Post-Jungian by default, because that is where the live work is.*
 
@@ -47,7 +47,7 @@ This strand gives you the physics. It runs through Goodwyn's *The Neurobiology o
 
 The governing image is the **attractor**. Picture the space of everything a mind could possibly experience as a vast landscape of hills and valleys. A system dropped anywhere in that landscape rolls downhill and settles into a basin. Archetypes are the **deepest, widest, most-worn basins** - the shapes minds like ours fall into most reliably across cultures and centuries, because the existential terrain (birth, threat, mating, loss, authority, death) is roughly the same everywhere and wears the same grooves.
 
-The predictive-processing frame sharpens this. Your brain is a prediction engine minimizing surprise by running hierarchical generative models of the world - high abstract layers on top, raw sensation at the bottom, predictions flowing down, errors flowing up. In this frame an archetype is a **deep prior** - one of the oldest, most heavily weighted, most canalized expectations the system carries. Not learned this lifetime. Built by development and evolution into the architecture itself.
+The predictive-processing frame sharpens this. Your brain is a prediction engine minimizing surprise by running hierarchical generative models of the world - high abstract layers on top, raw sensation at the bottom, predictions flowing down, errors flowing up. In this frame an archetype is a **deep prior** - one of the oldest, most heavily weighted, most canalized expectations the system carries. Some of it is given with having a human body and much of it is learned in the first years of a life, which is where strand 2 puts the weight, so that the word prior says how heavily an expectation is held and leaves open when it was acquired.
 
 Vedor's 2023 split is worth memorizing because it cleans up a century of confusion by separating three things people kept calling by one name:
 
@@ -251,7 +251,7 @@ Not a script to follow forever. Scaffolding to internalize and then discard, the
 
 **Use image schemas as your cross-domain bridge.** This is where your stated strength - moving across subtle anatomy, biology, systems theory, aesthetics - becomes a technical advantage rather than a scatter. Image schemas are the same primitives whether you are reading a dream, a body's fascia pattern, a piece of architecture, or a person's relational stance. CONTAINER is CONTAINER in a womb, a house, a boundary, a membrane. When you feel an archetype "rhyme" across two domains, the schema is usually the actual bridge. Naming the schema turns a poetic hunch into a transferable observation - which is exactly the move your pedagogy demands, because a schema can be taught and a hunch cannot.
 
-**Constrain your readings on purpose.** Here is the discipline almost no practitioner has, and the one that will separate your work. Roesler's deepest warning, echoing Popper, is *explanatory promiscuity* - a framework that explains everything predicts nothing. A reading that could fit any life is worthless however good it feels. So build the habit of saying what the reading does *not* cover, where it might be wrong, what would count as it not fitting. This is not humility theater. A reading that draws its own boundary is more useful, more trusted, and more falsifiable than one that expands to swallow all evidence.
+**Constrain your readings on purpose.** Here is the discipline almost no practitioner has, and the one that will separate your work. The old warning of the philosophers of science holds here in full - a framework that explains everything predicts nothing. A reading that could fit any life is worthless however good it feels. So build the habit of saying what the reading does *not* cover, where it might be wrong, what would count as it not fitting. This is not humility theater. A reading that draws its own boundary is more useful, more trusted, and more falsifiable than one that expands to swallow all evidence.
 
 ---
 
@@ -348,6 +348,42 @@ The paper is worth keeping for what its own tradition offers it and it leaves ou
 They meet at the turn. Mills finds the archetype's origin in a division, Neumann sets the reversal at each pole, Dill hears the silence after which the music goes somewhere else, George finds the meaning of a dream in its twist, and the cards of the atlas have carried the flip from the start. An archetype is most legible where it changes direction, and an image held still tells less than the moment it turned. Three habits follow for a reading. Ask what happened to an image as well as what it was, where it broke off, reversed, or fell silent, and what came after. Describe what the person met in their own words before giving it a name, and keep archetypal as the reader's word. And check every perception of the receptive state against something both people can point to, as Dill checks the imagination against the score.
 
 The read-in leaves three candidates for building, none of them sown and each for Cezary's choice. The Lords of the Species, Suhrawardi's angels of each kind with their Zoroastrian names, would stand among the principles of the elements (II.3) or the subtle figures (V.11). The Imaginal World, *ʿālam al-mithāl*, would be a ground of Layer VII, the realm between spirit and body where images are real, or a fuller section of the Archetypal Image (VIII.5). And the Peripeteia, the turn in a dream or a life where something decisive happens, would be a process of III.7 beside the Metanoia, with Jung's four phases of the dream as its frame.
+
+---
+
+## Part 9 - Read in, 21 and 22 December 2026 - the verb
+
+A second reading of the folder "Interesting resources" brought one idea from grammar that changes how the atlas is written, one from systems thinking that says what a reading may foretell, and two warnings. What was read and set aside stands in the project note `reference - the infinitive`.
+
+### 9.1 The infinitive - an archetype before anyone has been put into it
+
+Ronald Langacker's last large article, "Levels of Reality" (2023), asks what a verb names. A bare verb, he answers, names a type of occurrence. Walk, give, and break have places in them for whoever walks, gives, or breaks, and the places are empty. The nouns of a sentence fill them. Then one more step, which he calls grounding, ties the type to the people who are speaking and to their time, and only then is there an event that somebody could have seen. Lucien Tesnière had put it more briefly in 1959, that a verb with its participants is a whole little play, with actors and circumstances.
+
+An archetype behaves like the bare verb. It is a type of occurrence with places in it. This is what strand 2 means by a pattern without content and what 2.1 means by a class, said in a way that can be used, because a verb can be asked how many places it has and whether it is finished in one act. And it explains two failures that had looked like opposites. An entry that tells an archetype through a woman at a sink and an entry that tells it through the Hittites have both grounded it too early. The Polish word for the infinitive says so in its own body, *bezokolicznik*, the one without circumstances.
+
+The report of Roesler's from which strand 1 is drawn points the same way from the side of evidence. Read against the framework (project note `reference - Roesler report against the framework`), it leaves the verb shared by everyone, since bodies and the needs that people have of one another are shared, and it leaves the picture to history, since pictures travelled and were handed on [S]. So in a session the verb may be assumed and the picture has to be asked about.
+
+*What would count against it* - a picture with all its particulars in somebody who can be shown never to have met it, or an archetype that cannot be said as a verb at all.
+
+### 9.2 What can be told in advance, and from where on it cannot
+
+Daniel Kim's papers on systems archetypes treat each of them as a small theory of behaviour over time. Take the company that grows until something it had not thought of holds it back. Its curve can be drawn before one knows the company, and he divides it in three. In the first two stretches the structure decides, and what will happen can be said by anyone who has recognised it. In the third the particulars take over, who the people are, what they have in the bank, whether somebody speaks. He keeps the two apart by a word from scenario planning, predetermined elements, things that have already happened and whose consequences have not arrived yet.
+
+That is the most exact answer the atlas has to the question of what a reading may foretell. It may speak of the stretch that the verb decides, and it says where that stretch ends. The fourth breath of a slow hour can be counted on, the third week of a wound can be warned of, the tenth year of a collection cannot be known. Since v3.70 the field *Course* on a card marks the point, and a reader who goes past it is guessing and should say so.
+
+A second thing comes from Kim, the delay. Between the act and its return there is a gap, and most of the pain in these patterns is made in the gap, by people who conclude that nothing is happening. Where a card says when the bill arrives, it is worth reading that line first.
+
+### 9.3 Who printed the picture
+
+Mike Sosteric's *A Short Sociology of Archetypes* puts a plain question to every image. Archetypes answer the large questions, who one is, whether one is guilty, what one is here for, and answers of that kind have always been worth owning. So he asks who had a picture made, who paid for its copies, and what it asks of the person who takes it in. His own case is the Fool sent to school by a wise authority, who has to pass his tests before he may be let up, and he traces how readily that story serves those who set the tests. The argument goes too far where it leaves the pictures no life of their own, and part 8.2 has the reply. As a question it costs nothing. Of an image that comes up in a session it can be asked where it was first met, who gives it out, and what it wants.
+
+### 9.4 Not everything answers to everything
+
+Robert Corrington, whose ecstatic naturalism was made partly out of Jung, says in an interview of 2009 that every order of nature has the relations it has, some of them very many, and that none is related to all. He adds why the opposite is so much liked. If everything were joined to everything, then whatever I do would tell on whatever I care about. The thought is flattering, and it is the one that a person with a gift for resemblance falls for first. It belongs beside the closing challenge of this part. An atlas full of kin lines ought to be able to say of two entries that they have nothing to do with each other.
+
+### 9.5 What this changes
+
+Every new or rewritten entry says what its archetype does before it says anything about who has done it (part 149, The infinitive). The card has gained four labels, *Seats*, *Course*, *Absent when*, and *Sources*. *Absent when* is the instrument this framework has been asking for since Part 6, an observation written down in advance that would show that it is something else. And part 02 has a tool of five questions for using an archetype in this form at the table.
 
 ---
 

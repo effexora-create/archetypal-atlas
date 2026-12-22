@@ -7,7 +7,8 @@ becomes "the Whale". Since v3.65 the copy is a card copy. In the parts of the
 layers (10 to 139 and 150 to 159) every entry that has a card keeps its
 heading, its kin line, its eleven fields if it is a ground, the paragraph that
 says what it speaks in, and its card, and its body is left to the full part,
-which the repository effexora-create/archetypal-atlas holds. Seeds, short
+which the repository effexora-create/archetypal-atlas holds. Since v3.70 an
+entry in the infinitive form of part 149 goes whole, body and card. Seeds, short
 entries, tables, section openings, and the front matter and reference parts
 stay whole. The folder keeps the full parts and stays the source of truth.
 
@@ -85,6 +86,7 @@ def read(path):
 
 
 REPO = "effexora-create/archetypal-atlas"
+INFINITIVE = "**Absent when:**"   # the label only the infinitive form of part 149 has (since v3.70)
 
 
 def cards(text, name):
@@ -95,6 +97,9 @@ def cards(text, name):
     out = []
     for seg in segs:
         if not seg.startswith("### ") or "**Core principle:**" not in seg:
+            out.append(seg)
+            continue
+        if INFINITIVE in seg:      # written in the infinitive form, so the body goes with the card
             out.append(seg)
             continue
         lines = seg.split("\n")
@@ -108,7 +113,7 @@ def cards(text, name):
         keep = []
         f = body.find("#### The ground in eleven fields")
         if f >= 0:
-            e = body.find("#### The six fields", f)
+            e = min((x for x in (body.find("#### The six fields", f), body.find("#### The card", f)) if x >= 0), default=-1)
             keep.append(body[f:e if e >= 0 else len(body)].strip())
         speech = [p for p in body.split("\n\n") if " speaks in " in p or " speak in " in p]
         if speech:

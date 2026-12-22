@@ -2,11 +2,11 @@
 
 > Archetypal Atlas · part 03 · [Index](00%20-%20Index%20and%20Map.md) · previous [02 Reading Tools and Method](02%20-%20Reading%20Tools%20and%20Method.md) · next [07 Concept Finder](07%20-%20Concept%20Finder.md)
 >
-> Generated from the parts by `_tools/generate_az_index.py`. Last generated 2026-12-09. Regenerate it after every addition (part 149).
+> Generated from the parts by `_tools/generate_az_index.py`. Last generated 2026-12-22. Regenerate it after every addition (part 149).
 
 *Every archetype in the atlas in one list, part by part and section by section, with each section in its own place and the parts of a section one after another. A name in bold opens its full entry. Under the full entries, the short entries of a section come first, and then the members of its families and the rows of its fixed tables, grouped by the framework or table they come from, each linked to the section where it is described. Seeds are listed in italics, as places held for entries still to be built, and a ground of Layer VII kept to its eleven fields is a seed with a link to its fields. A name written in full somewhere in the atlas is listed only there, in bold, so that each written archetype appears once, and a table row that names a different thing sharing a word keeps its place, PLAY among the affective systems beside Play (līlā), and the Five Phases, shown as phases, beside the elements.*
 
-456 entries under a heading of their own, 327 short entries, family members, and table rows, and 226 seeds.
+467 entries under a heading of their own, 326 short entries, family members, and table rows, and 223 seeds.
 
 Front and back matter - [00 Index and Map](00%20-%20Index%20and%20Map.md) · [01 Working Framework](01%20-%20Working%20Framework.md) · [02 Reading Tools and Method](02%20-%20Reading%20Tools%20and%20Method.md) · [07 Concept Finder](07%20-%20Concept%20Finder.md) · [110 Backgrounds - Theory and Method](110%20-%20Layer%20VII%20-%20Backgrounds%20-%20Theory%20and%20Method.md) · [140 Equivalence Index](140%20-%20Equivalence%20Index.md) · [141 Worked Readings](141%20-%20Worked%20Readings.md) · [142 Corpus Cross-Reference](142%20-%20Corpus%20Cross-Reference.md) · [143 Corpus Cross-Reference, Continued](143%20-%20Corpus%20Cross-Reference%20Continued.md) · [144 Worked Readings, Continued](144%20-%20Worked%20Readings%20Continued.md) · [149 Maintenance and Build Queue](149%20-%20Maintenance%20and%20Build%20Queue.md)
 
@@ -125,7 +125,9 @@ Social motives - [Affiliation](19%20-%20Substrate%20-%20Social%20Motives%20and%2
 
 ### [I.4 Elemental forces as a family - the eight trigrams [M]](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
 
-Trigrams - [☰ Qian](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☷ Kun](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☳ Zhen](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☵ Kan](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☶ Gen](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☴ Xun](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☲ Li](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☱ Dui](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
+- **[☰ Qian](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#-qian)**
+
+Trigrams - [☷ Kun](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☳ Zhen](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☵ Kan](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☶ Gen](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☴ Xun](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☲ Li](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m) · [☱ Dui](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Trigrams.md#i4-elemental-forces-as-a-family---the-eight-trigrams-m)
 
 ---
 
@@ -203,8 +205,9 @@ Trigrams - [☰ Qian](19%20-%20Substrate%20-%20Social%20Motives%20and%20the%20Tr
 - **[The Three Channels](155%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Six.md#the-three-channels)**
 - **[The Hara](155%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Six.md#the-hara)**
 - **[The Wrists](155%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Six.md#the-wrists)**
+- **[The Vibrational Medicine](155%20-%20Substrate%20-%20The%20Subtle%20Body%20Part%20Six.md#the-vibrational-medicine)**
 
-Seeds - *The Inner Ear* · *The Hands* · *The Ankles* · *The Three Cinnabar Fields* · *The Conception Vessel* · *The Five Sheaths and the Aura* · *The Tree on the Body* · *The Vibrational Medicine*
+Seeds - *The Inner Ear* · *The Hands* · *The Ankles* · *The Three Cinnabar Fields* · *The Conception Vessel* · *The Five Sheaths and the Aura* · *The Tree on the Body*
 
 ---
 
@@ -338,7 +341,7 @@ Seeds - *The 1st House* · *The 3rd House* · *The 4th House* · *The 5th House*
 - **[The Liminoid](30%20-%20Layer%20III%20-%20Processes.md#the-liminoid)**
 - **[The Self-Initiation](30%20-%20Layer%20III%20-%20Processes.md#the-self-initiation)**
 
-Short entries - [Separation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Liminality](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Incorporation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc)
+Short entries - [Separation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Liminality](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Incorporation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Place](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [Candidate](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [The one who asks why she has come](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [The one who bars the way](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [The one who cuts the hair](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc) · [The one who gives the name](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-of-passage-mc)
 
 ---
 
@@ -352,10 +355,11 @@ Short entries - [Separation](30%20-%20Layer%20III%20-%20Processes.md#iii1-rites-
 - **[The Citrinitas](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-citrinitas)**
 - **[The Rubedo](31%20-%20Processes%20-%20Alchemical%20Operations.md#the-rubedo)**
 - **[Circulatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#circulatio)**
+- **[Projectio](31%20-%20Processes%20-%20Alchemical%20Operations.md#projectio)**
 
 Short entries - [Calcinatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Solutio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Coagulatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Sublimatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Mortificatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Separatio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [Coniunctio](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c) · [The color stages](31%20-%20Processes%20-%20Alchemical%20Operations.md#iii2-alchemical-operations-c)
 
-Seeds - *Fermentatio, Multiplicatio, and Projectio*
+Seeds - *Fermentatio and Multiplicatio*
 
 ---
 
@@ -482,8 +486,10 @@ Seeds - *Death* · *Justice*
 - **[The World Parents (separation)](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#the-world-parents-separation)**
 - **[The Hieros Gamos](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#the-hieros-gamos)**
 - **[The Abortive Attempts](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#the-abortive-attempts)**
+- **[Ex nihilo (word, thought, dream)](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#ex-nihilo-word-thought-dream)**
+- **[The Dream](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#the-dream)**
 
-Short entries - [Ex nihilo (word, thought, dream)](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Cosmogonic awakening](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Emergence](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Earth-diver](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Chaos ordered](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Cosmic egg (germs and eggs)](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Two creators](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Deus faber](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Secretion and accretion](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Creation renewed and reversed](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Contraction (tzimtzum)](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Emanation](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Sound and vibration](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Dream](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m)
+Short entries - [Cosmogonic awakening](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Emergence](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Earth-diver](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Chaos ordered](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Cosmic egg (germs and eggs)](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Two creators](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Deus faber](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Secretion and accretion](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Creation renewed and reversed](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Contraction (tzimtzum)](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Emanation](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m) · [Sound and vibration](41%20-%20Creation%20-%20Cosmogonic%20Modes%20Continued.md#iv1-cosmogonic-modes-continued-m)
 
 Seeds - *The Zero-Point Field*
 
@@ -495,13 +501,14 @@ Seeds - *The Zero-Point Field*
 
 - **[The Maker](43%20-%20Creation%20-%20Creator%20Faces.md#the-maker)**
 - **[The Weaver](43%20-%20Creation%20-%20Creator%20Faces.md#the-weaver)**
+- **[The Logos and Word](43%20-%20Creation%20-%20Creator%20Faces.md#the-logos-and-word)**
 - **[The Dreamer](43%20-%20Creation%20-%20Creator%20Faces.md#the-dreamer)**
 - **[The Dancer](43%20-%20Creation%20-%20Creator%20Faces.md#the-dancer)**
 - **[The Singer](43%20-%20Creation%20-%20Creator%20Faces.md#the-singer)**
 - **[Duende](43%20-%20Creation%20-%20Creator%20Faces.md#duende)**
 - **[The Bricoleur](43%20-%20Creation%20-%20Creator%20Faces.md#the-bricoleur)**
 
-Short entries - [Smith](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Logos and Word](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Breath](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Diver](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Sacrificed One](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Fire-thief](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Trickster as culture-bringer](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Muse](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Midwife](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Gardener](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Destroyer-Renewer](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Divine Twins](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m)
+Short entries - [Smith](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Breath](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Diver](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Sacrificed One](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Fire-thief](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Trickster as culture-bringer](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Muse](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Midwife](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Gardener](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Destroyer-Renewer](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m) · [Divine Twins](43%20-%20Creation%20-%20Creator%20Faces.md#iv2-creator-faces-m)
 
 Seeds - *The Artificer* · *The Builder*
 
@@ -585,16 +592,17 @@ Boyhood forms of Moore and Gillette - [High Chair Tyrant](60%20-%20Figures%20-%2
 - **[The Dark Feminine](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#the-dark-feminine)**
 - **[The Life/Death/Life Nature (Skeleton Woman)](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#the-lifedeathlife-nature-skeleton-woman)**
 - **[Sophia](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#sophia)**
+- **[The Wild Woman](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#the-wild-woman)**
 
 Short entries - [Toni Wolff's four structural forms](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Jean Shinoda Bolen's goddesses](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Bolen's gods](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Clarissa Pinkola Estés](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Virgin, Mother, Crone, and the Dark Goddess](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c)
 
 Toni Wolff's forms - [Hetaira](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Amazon](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Medial woman](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c)
 
-Bolen's goddesses - [Artemis](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Athena](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Hera](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Demeter](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Persephone](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Aphrodite](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Hecate](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Metis](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Baubo](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Uzume](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Sekhmet](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Kuan Yin](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c)
+Bolen's goddesses - [Artemis](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Athena](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Hera](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Demeter](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Persephone](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Aphrodite](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Hecate](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Metis](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Baubo](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Uzume](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Sekhmet](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c)
 
 Bolen's gods - [Zeus](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Poseidon](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Hades](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Apollo](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Hermes](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Ares](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Hephaestus](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Dionysus](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c)
 
-Estés - [Wild Woman](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [La Loba](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c)
+Estés - [La Loba](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c)
 
 Woodman - [Virgin](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c) · [Crone](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine.md#v3-feminine-typologies-c)
 
@@ -610,6 +618,7 @@ Woodman - [Virgin](60%20-%20Figures%20-%20The%20Masculine%20and%20the%20Feminine
 - **[The Whore](61%20-%20Figures%20-%20The%20Feminine%20Continued.md#the-whore)**
 - **[The Dark Goddess](61%20-%20Figures%20-%20The%20Feminine%20Continued.md#the-dark-goddess)**
 - **[Green Tara](61%20-%20Figures%20-%20The%20Feminine%20Continued.md#green-tara)**
+- **[Kuan Yin](61%20-%20Figures%20-%20The%20Feminine%20Continued.md#kuan-yin)**
 
 Short entries - [Yama-uba](61%20-%20Figures%20-%20The%20Feminine%20Continued.md#v3-feminine-typologies-continued-mc)
 
@@ -822,8 +831,10 @@ Short entries - [The Damsel](73%20-%20Figures%20-%20The%20Classical%20Cast%20Par
 
 - **[The Zootechnician](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-zootechnician)**
 - **[The Hermit](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-hermit)**
+- **[The Dog Breeder](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-dog-breeder)**
+- **[The Ninja](75%20-%20Figures%20-%20The%20Classical%20Cast%20Part%20Six.md#the-ninja)**
 
-Seeds - *The Servant* · *The Judge* · *The Priest and Priestess* · *The Visionary* · *The Vampire* · *The Thief* · *The Devil* · *The Knight* · *The Technician* · *The Ninja* · *The Quantum Physicist* · *The Ecologist* · *The Dog Breeder* · *The Miser* · *The Seducer* · *The Avenger*
+Seeds - *The Servant* · *The Judge* · *The Priest and Priestess* · *The Visionary* · *The Vampire* · *The Thief* · *The Devil* · *The Knight* · *The Technician* · *The Quantum Physicist* · *The Ecologist* · *The Miser* · *The Seducer* · *The Avenger*
 
 ---
 
@@ -1115,10 +1126,11 @@ Weather - [Fog](118%20-%20Backgrounds%20-%20Seasons%20and%20Weather.md#vii8-weat
 
 - **[The Apocalypse](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#the-apocalypse)**
 - **[The Crisis](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#the-crisis)**
+- **[The High](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#the-high)**
 
 Short entries - [The mythic ages](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [The four turnings](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Integrative and disintegrative phases](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [The Interregnum](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Acceleration](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Renaissance](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe)
 
-Collective eras - [Golden, Silver, Bronze, Heroic, and Iron ages](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Yugas](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [High](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Awakening](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Unraveling](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe)
+Collective eras - [Golden, Silver, Bronze, Heroic, and Iron ages](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Yugas](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Awakening](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe) · [Unraveling](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii9-collective-eras-mpe)
 
 ### [VII.10 The sixty-four situations of the I Ching [M]](119%20-%20Backgrounds%20-%20Eras%20and%20the%20I%20Ching.md#vii10-the-sixty-four-situations-of-the-i-ching-m)
 
